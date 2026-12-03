@@ -107,6 +107,8 @@ tr.station td.dim{color:var(--yellow-tx)}
 .out{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; border-top:1px solid var(--border2); padding-top:18px}
 .out .cell strong{font-size:24px}
 @media (max-width:760px){.out{grid-template-columns:1fr 1fr}}
+#roi td.tier{min-width:190px}
+.subh{margin:28px 0 10px; font-size:19px; color:var(--text)}
 .sub{display:block; font-weight:400; font-size:13px; color:var(--muted)}
 /* Callouts */
 .points{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:16px}
@@ -319,7 +321,23 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
   </section>
 
   <section id="roi">
-    <h2><span class="n">5</span>حاسبة الإيرادات المطلوبة</h2>
+    <h2><span class="n">5</span>العائد على الاستثمار (ROI)</h2>
+    <p>يوضح الجدول تكلفة كل خيار، والربح الذي تحتاج كاشن أن تحققه من عقود المؤتمر لتسترد التكلفة أو تحقق عائدًا. العائد = (الربح − التكلفة) ÷ التكلفة.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>الخيار</th><th>التكلفة = ربح التعادل (ريال)</th><th class="c">التكلفة لكل مشارك</th><th>الربح المطلوب لعائد <bdi>100%</bdi></th><th>الربح المطلوب لعائد <bdi>200%</bdi></th></tr></thead>
+        <tbody>
+<tr><td class="tier">جناح فقط (السعر العادي)<span class="sub">مساحة العرض وحدها</span></td><td class="num"><bdi>634,800</bdi></td><td class="c"><bdi>35</bdi></td><td class="num"><bdi>1,269,600</bdi></td><td class="num"><bdi>1,904,400</bdi></td></tr>
+<tr><td class="tier">البرونزية<span class="sub">لا تشمل مساحة عرض</span></td><td class="num"><bdi>646,875</bdi></td><td class="c"><bdi>36</bdi></td><td class="num"><bdi>1,293,750</bdi></td><td class="num"><bdi>1,940,625</bdi></td></tr>
+<tr><td class="tier">الفضية<span class="sub">لا تشمل مساحة عرض</span></td><td class="num"><bdi>1,078,125</bdi></td><td class="c"><bdi>60</bdi></td><td class="num"><bdi>2,156,250</bdi></td><td class="num"><bdi>3,234,375</bdi></td></tr>
+<tr><td class="tier">الذهبية<span class="sub">لا تشمل مساحة عرض</span></td><td class="num"><bdi>1,509,375</bdi></td><td class="c"><bdi>84</bdi></td><td class="num"><bdi>3,018,750</bdi></td><td class="num"><bdi>4,528,125</bdi></td></tr>
+<tr><td class="tier">البلاتينية<span class="sub">لا تشمل مساحة عرض</span></td><td class="num"><bdi>2,156,250</bdi></td><td class="c"><bdi>120</bdi></td><td class="num"><bdi>4,312,500</bdi></td><td class="num"><bdi>6,468,750</bdi></td></tr>
+<tr><td class="tier">شريك المؤتمر<span class="sub">لا تشمل مساحة عرض</span></td><td class="num"><bdi>3,750,000</bdi></td><td class="c"><bdi>208</bdi></td><td class="num"><bdi>7,500,000</bdi></td><td class="num"><bdi>11,250,000</bdi></td></tr>
+<tr><td class="tier">شريك المؤتمر + الجناح<span class="sub">بعد خصم 15% على المساحة</span></td><td class="num"><bdi>4,289,580</bdi></td><td class="c"><bdi>238</bdi></td><td class="num"><bdi>8,579,160</bdi></td><td class="num"><bdi>12,868,740</bdi></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 class="subh">حاسبة الإيرادات المطلوبة</h3>
     <p>اختر خيار المشاركة، وأدخل هامش الربح ومتوسط إيراد العقد، لتعرف كم عقدًا تحتاج كاشن من المؤتمر لتغطية التكلفة أو تحقيق العائد المستهدف.</p>
     <div class="calc">
       <label class="fld"><span>خيار المشاركة</span>
