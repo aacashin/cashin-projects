@@ -93,6 +93,21 @@ tr.group td{background:var(--alt); color:var(--muted); font-size:14px; font-weig
 .star{color:#D4A20A; font-size:1.05em}
 tr.station td{background:var(--yellow-bg) !important}
 tr.station td.dim{color:var(--yellow-tx)}
+.calc{background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:22px; display:grid; gap:18px}
+.fld{display:grid; gap:8px; color:var(--muted); font-size:15px}
+.fld .row{display:flex; justify-content:space-between}
+.fld b{color:var(--text); font-weight:600}
+.calc select,.calc input[type=text]{font:inherit; color:var(--text); background:var(--page); border:1px solid var(--border); border-radius:999px; padding:12px 18px; width:100%}
+.calc input[type=range]{width:100%; accent-color:var(--navy)}
+.lists{display:grid; grid-template-columns:1fr 1fr; gap:18px; border-top:1px solid var(--border2); padding-top:16px}
+.lists h3{margin:0 0 8px; font-size:16px; color:var(--text)}
+.lists ul{margin:0; padding-right:20px; font-size:15px; color:var(--text); line-height:1.9}
+.lists ul.miss{color:var(--muted)}
+@media (max-width:760px){.lists{grid-template-columns:1fr}}
+.out{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; border-top:1px solid var(--border2); padding-top:18px}
+.out .cell strong{font-size:24px}
+@media (max-width:760px){.out{grid-template-columns:1fr 1fr}}
+.sub{display:block; font-weight:400; font-size:13px; color:var(--muted)}
 /* Callouts */
 .points{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:16px}
 .point{background:var(--surface); border:1px solid var(--border); border-right:4px solid var(--teal); border-radius:12px; padding:14px 18px; color:var(--text); font-size:16px}
@@ -303,6 +318,61 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <p class="note" style="margin-top:12px">الحالة مأخوذة من لون الجناح في المخطط: الأخضر مؤكد، والأصفر محجوز مبدئيًا ولا يعني مشاركة مؤكدة. الأسماء مكتوبة في المخطط بالإنجليزية، والأسماء العربية هنا ترجمة. لم تُدرج الأجنحة المكتوب عليها «RESERVED» دون اسم جهة، ولا مناطق الفعاليات.</p>
   </section>
 
+  <section id="roi">
+    <h2><span class="n">5</span>حاسبة الإيرادات المطلوبة</h2>
+    <p>اختر خيار المشاركة، وأدخل هامش الربح ومتوسط إيراد العقد، لتعرف كم عقدًا تحتاج كاشن من المؤتمر لتغطية التكلفة أو تحقيق العائد المستهدف.</p>
+    <div class="calc">
+      <label class="fld"><span>خيار المشاركة</span>
+        <select id="opt"><option value="634800">جناح فقط (السعر العادي)</option>
+<option value="646875">البرونزية</option>
+<option value="1078125">الفضية</option>
+<option value="1509375">الذهبية</option>
+<option value="2156250">البلاتينية</option>
+<option value="3750000">شريك المؤتمر</option>
+<option value="4289580">شريك المؤتمر + الجناح (بعد خصم 15%)</option></select></label>
+      <label class="fld"><span class="row"><span>هامش الربح</span><b id="mval">50%</b></span>
+        <input type="range" id="margin" min="5" max="100" step="5" value="50"></label>
+      <label class="fld"><span>متوسط إيراد العقد الواحد (ريال)</span>
+        <input type="text" id="deal" inputmode="numeric" value="100,000"></label>
+      <label class="fld"><span>العائد المستهدف</span>
+        <select id="target"><option value="0">التعادل (استرداد التكلفة)</option><option value="1">عائد 100%</option><option value="2">عائد 200%</option></select></label>
+      <div class="out">
+        <div class="cell"><small>تكلفة الخيار</small><strong id="o-cost">—</strong><span>ريال</span></div>
+        <div class="cell key"><small>الإيراد المطلوب</small><strong id="o-rev">—</strong><span>ريال</span></div>
+        <div class="cell key"><small>عدد العقود المطلوب</small><strong id="o-deals">—</strong><span id="o-dealnote">عقد</span></div>
+        <div class="cell"><small>التكلفة لكل مشارك</small><strong id="o-reach">—</strong><span>ريال، على أساس 18,000 مشارك</span></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:12px">طريقة الحساب: الربح المطلوب = التكلفة × (1 + العائد المستهدف)، والإيراد المطلوب = الربح المطلوب ÷ هامش الربح، وعدد العقود = الإيراد المطلوب ÷ متوسط إيراد العقد. تكلفة الجناح لا تشمل التصميم والتنفيذ والمطبوعات والفريق، وهي بالسعر العادي لأن السعر المبكر انتهى في <bdi>30</bdi> نوفمبر <bdi>2026</bdi>. كل باقة رعاية تشمل تصاريح حضور قيمة الواحد منها <bdi>14,625</bdi> ريال.</p>
+  </section>
+
+  <section id="brand">
+    <h2><span class="n">6</span>العائد التسويقي</h2>
+    <p>اختر الباقة لتعرف ما تحصل عليه كاشن من حضور وظهور ووصول لصنّاع القرار، حسب كتيّب الرعاية. القيمة النقدية المؤكدة هي قيمة التصاريح فقط، أما بنود الظهور فتُعرض كأعداد ومزايا دون تقدير إعلاني بالريال.</p>
+    <div class="calc">
+      <label class="fld"><span>الباقة</span>
+        <select id="tier">
+          <option value="booth">جناح فقط</option>
+          <option value="bronze">البرونزية</option>
+          <option value="silver" selected>الفضية</option>
+          <option value="gold">الذهبية</option>
+          <option value="platinum">البلاتينية</option>
+          <option value="partner">شريك المؤتمر</option>
+        </select></label>
+      <div class="out">
+        <div class="cell key"><small>الحضور</small><strong id="b-pass">—</strong><span id="b-passv">—</span></div>
+        <div class="cell"><small>الظهور الرقمي</small><strong id="b-digi">—</strong><span>إعلان رعاية + رسالة بريدية للحضور</span></div>
+        <div class="cell"><small>الظهور في المكان</small><strong id="b-site">—</strong><span id="b-siten">موقعًا للشعار</span></div>
+        <div class="cell"><small>الوصول للقرار</small><strong id="b-speak">—</strong><span>فرص تحدث للقيادات</span></div>
+      </div>
+      <div class="lists">
+        <div><h3>ما تحصل عليه</h3><ul id="b-list"></ul></div>
+        <div><h3>غير مشمول</h3><ul id="b-miss" class="miss"></ul></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:12px">قيمة التصريح <bdi>14,625</bdi> ريال (<bdi>3,900</bdi> دولار، سعر الحضور العادي في كتيّب المؤتمر)، وتُحتسب قيمة فعلية إذا كانت كاشن ستحضر في كل الأحوال. الجمهور المتوقع أكثر من <bdi>18,000</bdi> مشارك من <bdi>150</bdi> دولة، منهم أكثر من <bdi>100</bdi> وزير. مزايا الجناح الفردي من غير رعاية غير مفصّلة في الكتيّبات.</p>
+  </section>
+
   <section class="sources" id="sources">
     <h2>المصادر</h2>
     <ul>
@@ -321,5 +391,81 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
   </div>
 </footer>
 
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)};
+ var nf=new Intl.NumberFormat('en-US',{maximumFractionDigits:0});
+ function num(s){s=String(s).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}).replace(/[^0-9.]/g,'');return parseFloat(s)||0}
+ function calc(){
+  var cost=+$('opt').value, m=+$('margin').value/100, deal=num($('deal').value), tg=+$('target').value;
+  $('mval').textContent=$('margin').value+'%';
+  var rev=cost*(1+tg)/m;
+  $('o-cost').textContent=nf.format(cost);
+  $('o-rev').textContent=nf.format(rev);
+  $('o-reach').textContent=nf.format(cost/18000);
+  if(deal>0){var d=rev/deal;$('o-deals').textContent=nf.format(Math.ceil(d));$('o-dealnote').textContent='عقد (الدقيق: '+d.toFixed(1)+')';}
+  else{$('o-deals').textContent='—';$('o-dealnote').textContent='أدخل متوسط إيراد العقد';}
+ }
+ ['opt','margin','deal','target'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});
+ $('deal').addEventListener('blur',function(){var v=num(this.value);if(v)this.value=nf.format(v)});
+ calc();
+})();
+</script>
+<script>
+(function(){
+ var $=function(i){return document.getElementById(i)}, nf=new Intl.NumberFormat('en-US');
+ var common=['الشعار في الكتيّبات والمواد التسويقية والموقع والنشرات البريدية','الشعار وملف الشركة في تطبيق المؤتمر','الإشارة في البيانات الصحفية للمؤتمر','الشعار في رسائل الشكر لجميع الحضور بعد المؤتمر','قائمة الحضور (المسمى والجهة والدولة) قبل المؤتمر وبعده، وقائمة الإعلام','الشعار على الواجهة الخارجية والممرات والمداخل والتسجيل والشاشات الرقمية وأعمدة المعرض','الشعار في حفل الافتتاح والجلسات العامة والقاعات','صالة الرعاة، ومقاعد مميزة في الحفلات، ودرع تذكاري'];
+ var all={
+  lunch:function(n){return 'الغداء التنفيذي ومواقف الرعاة لـ '+(n==2?'شخصين':n+(n<=10?' أشخاص':' شخصًا'))},
+  emails:'رسائل بريدية للحضور باسم كاشن',
+  speak:'فرص تحدث في برنامج المؤتمر',
+  ceo:'مقابلة أو جلسة حوار للرئيس التنفيذي',
+  round:'دعوات طاولة الرؤساء التنفيذيين والطاولة الوزارية',
+  room:'غرفة اجتماعات خاصة طوال المؤتمر',
+  flags:'الشعار على الأعلام الخارجية',
+  wall:'الشعار على الجدار المقابل لقاعة 8A',
+  lunchent:'الشعار عند مدخل الغداء التنفيذي',
+  pillars:'أعمدة عرض حصرية في الممر الرئيسي',
+  disc:'خصم 15% على سعر مساحة العرض'
+ };
+ var T={
+  booth:{pass:0,lunch:0,social:0,emails:0,speak:0,ceo:0,round:0,room:0,flags:0,wall:0,lunchent:0,pillars:0,disc:0,sites:0},
+  bronze:{pass:6,lunch:2,social:1,emails:0,speak:0,ceo:0,round:0,room:0,flags:0,wall:0,lunchent:0,pillars:0,disc:0,sites:10},
+  silver:{pass:10,lunch:4,social:1,emails:0,speak:1,ceo:0,round:0,room:'مشتركة',flags:0,wall:0,lunchent:0,pillars:0,disc:0,sites:10},
+  gold:{pass:16,lunch:6,social:3,emails:1,speak:2,ceo:0,round:0,room:1,flags:1,wall:0,lunchent:0,pillars:0,disc:0,sites:11},
+  platinum:{pass:20,lunch:8,social:3,emails:2,speak:2,ceo:1,round:1,room:1,flags:1,wall:1,lunchent:0,pillars:1,disc:0,sites:12},
+  partner:{pass:40,lunch:15,social:6,emails:3,speak:2,ceo:1,round:2,room:1,flags:1,wall:1,lunchent:1,pillars:2,disc:1,sites:13}
+ };
+ function li(a,el){el.innerHTML=a.map(function(x){return '<li>'+x+'</li>'}).join('')}
+ function run(){
+  var k=$('tier').value,d=T[k],got=[],miss=[];
+  if(k==='booth'){
+   $('b-pass').textContent='—';$('b-passv').textContent='تصاريح العارضين غير مذكورة في الكتيّبات';
+   $('b-digi').textContent='0';$('b-site').textContent='الجناح';$('b-siten').textContent='ظهور داخل المعرض فقط';$('b-speak').textContent='0';
+   li(['جناح في المعرض أمام الزوار طوال 4 أيام','دخول قاعة المعرض والتواصل المباشر مع الزوار'],$('b-list'));
+   li(['جميع مزايا الرعاية: الشعار، والتصاريح، وفرص التحدث، والإعلانات'],$('b-miss'));return;
+  }
+  $('b-pass').textContent=d.pass+(d.pass<=10?' تصاريح':' تصريحًا');
+  $('b-passv').textContent='قيمتها '+nf.format(d.pass*14625)+' ريال';
+  $('b-digi').textContent=(d.social+d.emails);
+  $('b-site').textContent=d.sites+(d.pillars?' + '+d.pillars:'');
+  $('b-siten').textContent=d.pillars?'موقعًا للشعار + أعمدة حصرية':'موقعًا للشعار';
+  $('b-speak').textContent=d.speak;
+  got.push(d.pass+(d.pass<=10?' تصاريح':' تصريح')+' حضور كامل (قيمتها '+nf.format(d.pass*14625)+' ريال)');
+  got.push(all.lunch(d.lunch));
+  got.push(d.social+' إعلان رعاية على الأقل في وسائل التواصل');
+  d.emails?got.push(d.emails+' '+all.emails):miss.push(all.emails);
+  d.speak?got.push(d.speak+' '+all.speak):miss.push(all.speak);
+  d.ceo?got.push(all.ceo):miss.push(all.ceo);
+  d.round?got.push(all.round+' ('+d.round+' لكل منهما)'):miss.push(all.round);
+  if(d.room===1)got.push(all.room);else if(d.room)got.push('الوصول لغرف اجتماعات مشتركة حسب التوفر');else miss.push('غرفة اجتماعات');
+  ['flags','wall','lunchent'].forEach(function(x){d[x]?got.push(all[x]):miss.push(all[x])});
+  d.pillars?got.push(d.pillars+' '+all.pillars):miss.push(all.pillars);
+  d.disc?got.push(all.disc):miss.push(all.disc);
+  li(got.concat(common),$('b-list'));li(miss.length?miss:['لا شيء، الباقة تشمل كل المزايا'],$('b-miss'));
+ }
+ $('tier').addEventListener('change',run);run();
+})();
+</script>
 </body>
 </html>
