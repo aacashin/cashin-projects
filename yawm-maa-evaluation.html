@@ -133,6 +133,40 @@ footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wr
   th,td{padding:12px 14px}
 }
 @media (prefers-reduced-motion: reduce){ .bar .fill{transition:none} }
+
+/* Reply section */
+.update{display:inline-block; margin-top:16px; color:var(--teal); font-weight:600; font-size:16px; text-decoration:none; border-bottom:1px solid var(--teal)}
+.update:focus-visible{outline:3px solid var(--blue); outline-offset:4px}
+#reply{padding-top:48px}
+.tally{display:flex; flex-wrap:wrap; gap:12px; margin:0 0 22px}
+.tally div{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:12px 20px; display:flex; align-items:center; gap:12px}
+.tally b{font-size:28px; color:var(--text); font-weight:700; line-height:1.3}
+.tally span{font-size:15px}
+table.reply thead th{background:var(--navy2); color:#fff; font-weight:600; font-size:15px; border-bottom:0}
+table.reply td{font-size:15.5px; line-height:1.75}
+table.reply td:first-child{width:20%; white-space:normal}
+table.reply td:nth-child(3){width:118px; white-space:nowrap}
+table.reply td:last-child{width:30%}
+.st{display:inline-block; font-size:14px; font-weight:600; padding:3px 12px; border-radius:999px; white-space:nowrap}
+.st.full{background:#FFFFFF; color:#166534; border:1px solid #16A34A}
+.st.part{background:#FEF3C7; color:#92400E; border:1px solid #FEF3C7}
+.flag{margin-top:22px; background:var(--surface); border:1px solid var(--border); border-right:5px solid var(--teal); border-radius:14px; padding:22px 26px}
+.flag h3{margin:0 0 8px; color:var(--text); font-size:20px; font-weight:700}
+.flag p{margin:0}
+.flag p + p{margin-top:8px}
+.nextup{margin-top:22px; background:var(--navy); color:var(--onnavy); border-radius:14px; padding:24px 30px}
+.nextup h3{margin:0 0 10px; color:#fff; font-size:20px; font-weight:700}
+.nextup ul{margin:0; padding:0 20px 0 0}
+.nextup li{margin-bottom:8px}
+.nextup strong{color:#fff; font-weight:600}
+@media (max-width:640px){
+  table.reply thead{display:none}
+  table.reply tr{display:grid; padding:10px 0}
+  table.reply td, table.reply td:first-child, table.reply td:nth-child(3), table.reply td:last-child{width:auto; white-space:normal; border:0; padding:4px 16px}
+  table.reply td::before{content:attr(data-l); display:block; font-size:13px; color:var(--muted); font-weight:500}
+  table.reply tr{border-bottom:1px solid var(--border)}
+  table.reply tr:last-child{border-bottom:0}
+}
 </style>
 </head>
 <body>
@@ -149,6 +183,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wr
       <span class="chip">مجدٍ بشروط</span>
       <p>لا ننصح بقبول العرض بصيغته الحالية. يستحق المضي فيه إذا وافقت صفر لواحد على أغلب الطلبات الخمسة في آخر الصفحة.</p>
     </div>
+    <a class="update" href="#reply">تحديث <bdi>6</bdi> ديسمبر <bdi>2026</bdi>: ردّ صفر لواحد على طلباتنا</a>
     <div class="facts">
       <div class="fact"><b><bdi>140,000</bdi> ر.س</b><span>التكلفة، غير شاملة الضريبة</span></div>
       <div class="fact"><b><bdi>161,000</bdi> ر.س</b><span>شاملة ضريبة القيمة المضافة <bdi>15%</bdi></span></div>
@@ -159,6 +194,78 @@ footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wr
 </header>
 
 <main>
+  <section id="reply">
+    <div class="wrap">
+      <h2>ردّ صفر لواحد على طلباتنا</h2>
+      <p class="intro">أرسلنا الطلبات الخمسة بعد موافقة الإدارة، وهذا ردّهم عليها بندًا بندًا.</p>
+      <div class="tally">
+        <div><b><bdi>2</bdi></b><span class="st full">وافقوا بالكامل</span></div>
+        <div><b><bdi>3</bdi></b><span class="st part">وافقوا جزئيًا</span></div>
+        <div><b><bdi>0</bdi></b><span>رفضوا</span></div>
+      </div>
+      <div class="tbl">
+      <table class="reply">
+        <thead>
+          <tr><th>طلبنا</th><th>ردّ صفر لواحد</th><th>الحالة</th><th>ما لم يتحقق من طلبنا</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-l="طلبنا">بيانات أداء حلقات «يوم مع» السابقة، بحيث تكون مشاهدات الحلقة الكاملة (بما فيها متوسط مدة المشاهدة على يوتيوب) منفصلة عن مشاهدات المقاطع القصيرة لكل منصة.</td>
+            <td data-l="ردّ صفر لواحد">أرقام يوتيوب لأربع حلقات منشورة: <bdi>4.7</bdi> مليون مشاهدة (قرابة <bdi>1.18</bdi> مليون للحلقة)، و<bdi>53,800</bdi> ساعة مشاهدة، و<bdi>70–95%</bdi> من المشاهدة من السعودية، ومتوسط مدة المشاهدة العضوية قرابة <bdi>6</bdi> دقائق.</td>
+            <td data-l="الحالة"><span class="st part">جزئيًا</span></td>
+            <td data-l="ما لم يتحقق من طلبنا">اقتصرت الأرقام على يوتيوب، ولم تتضمن مشاهدات المقاطع القصيرة لكل منصة، ولا أرقام كل حلقة على حدة. كما تتضمن تعارضًا موضّحًا أسفل الجدول.</td>
+          </tr>
+          <tr>
+            <td data-l="طلبنا">حد أدنى مضمون لعدد المشاهدات، مع تقرير أداء بعد <bdi>30</bdi> يومًا من النشر.</td>
+            <td data-l="ردّ صفر لواحد">ضمان <bdi>500,000</bdi> مشاهدة مجمّعة للحلقة والمقاطع خلال <bdi>30</bdi> يومًا من النشر، وتقرير أداء لكل منصة بعد <bdi>30</bdi> يومًا، ثم تقرير نهائي بعد انتهاء التوزيع.</td>
+            <td data-l="الحالة"><span class="st full">بالكامل</span></td>
+            <td data-l="ما لم يتحقق من طلبنا">تحقق الطلب. ويُلاحظ أن الحد المضمون يعادل قرابة <bdi>22%</bdi> من <bdi>2.3</bdi> مليون مشاهدة الواردة في العرض، ويجمع الحلقة والمقاطع في رقم واحد، دون تحديد الإجراء المتّبع في حال عدم تحققه.</td>
+          </tr>
+          <tr>
+            <td data-l="طلبنا">حقوق كاملة لكاشن لإعادة نشر الحلقة وجميع المقاطع القصيرة على قنواتها، مع تسليم المادة الخام.</td>
+            <td data-l="ردّ صفر لواحد">لكاشن حق نشر المقاطع الست على قنواتها، ومشاركة رابط الحلقة الأصلي. المادة الخام عند الطلب بتكلفة إضافية.</td>
+            <td data-l="الحالة"><span class="st part">جزئيًا</span></td>
+            <td data-l="ما لم يتحقق من طلبنا">اقتصر حق النشر على المقاطع القصيرة دون الحلقة الكاملة، التي تُشارَك عبر رابطها على قناة صفر لواحد. كما لم يُشمل تسليم المادة الخام في السعر، إذ يُتاح بتكلفة إضافية.</td>
+          </tr>
+          <tr>
+            <td data-l="طلبنا">نطاق عمل محدد بوضوح: عدد المقاطع القصيرة، وجدول زمني يشمل التصوير والتسليم والنشر.</td>
+            <td data-l="ردّ صفر لواحد">حلقة كاملة على يوتيوب، و<bdi>6</bdi> مقاطع قصيرة على <bdi>10</bdi> قنوات. التحضير والتصوير خلال <bdi>10</bdi> أيام من الاعتماد، والمونتاج خلال <bdi>15</bdi> يومًا من التصوير، وتوزيع المقاطع تدريجيًا على <bdi>6</bdi> أسابيع بعد النشر.</td>
+            <td data-l="الحالة"><span class="st full">بالكامل</span></td>
+            <td data-l="ما لم يتحقق من طلبنا">تحقق الطلب، مع ارتباط الجدول الزمني بسرعة التنسيق والاعتمادات من الطرفين.</td>
+          </tr>
+          <tr>
+            <td data-l="طلبنا">سعر معدّل، أو قيمة إضافية مقابله، مثل خبر في النشرة البريدية أو مقال على الموقع أو ترويج مدفوع على لينكد إن.</td>
+            <td data-l="ردّ صفر لواحد">السعر الحالي هو حدّهم الأدنى لهذا النطاق. يضيفون مجانًا فقرة مخصصة عن كاشن في نشرة صفر لواحد البريدية للأعمال.</td>
+            <td data-l="الحالة"><span class="st part">جزئيًا</span></td>
+            <td data-l="ما لم يتحقق من طلبنا">لم يُعدَّل السعر، واقتصرت القيمة الإضافية على فقرة في النشرة البريدية، دون المقال على الموقع أو الترويج المدفوع على لينكد إن.</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+
+      <div class="flag">
+        <h3>تعارض في أرقام يوتيوب</h3>
+        <p><bdi>53,800</bdi> ساعة مشاهدة موزعة على <bdi>4.7</bdi> مليون مشاهدة تعني قرابة <bdi>41</bdi> ثانية للمشاهدة الواحدة، بينما يذكرون متوسط <bdi>6</bdi> دقائق للمشاهدة العضوية.</p>
+        <p>لو كان متوسط الست دقائق صحيحًا، فالمشاهدات العضوية لا تتجاوز قرابة <bdi>540</bdi> ألفًا للحلقات الأربع، أي نحو <bdi>135</bdi> ألفًا للحلقة. والأرجح أن أغلب الباقي مشاهدات إعلانية مدفوعة قصيرة.</p>
+        <p class="est">تقديرات مبدئية — للمراجعة. الحساب من أرقام ردّهم نفسه.</p>
+      </div>
+
+      <div class="flag">
+        <h3>بند جديد في ردّهم: الفكرة الإبداعية بعد الاعتماد</h3>
+        <p>في مراسلتهم السابقة ذكروا أنهم سيرسلون ملخص الفكرة قبل اجتماع ما قبل الإنتاج. أما في هذا الرد، فالفكرة تُطوَّر بعد الاعتماد الرسمي، أي أن الاعتماد يأتي قبل أن نرى الفكرة.</p>
+      </div>
+
+      <div class="nextup">
+        <h3>نقاط تستحق التوضيح قبل التوقيع</h3>
+        <ul>
+          <li><strong>فصل مشاهدات يوتيوب</strong> بين العضوية والمدفوعة، لفهم التعارض أعلاه.</li>
+          <li><strong>ماذا يحدث إن لم يتحقق ضمان الـ<bdi>500</bdi> ألف</strong>: تمديد التوزيع، أو ترويج إضافي، أو استرداد جزئي.</li>
+          <li><strong>حق كاشن في اعتماد الفكرة والمحاور</strong> قبل التصوير، ونصّ ذلك في العقد.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <h2>ملخص العرض</h2>
