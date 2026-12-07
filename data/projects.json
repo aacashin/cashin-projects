@@ -1,18 +1,6 @@
 {
   "projects": [
     {
-      "title": "Showroom Enhancement — Investment Dashboard",
-      "description": "The full proposal for the physical showroom upgrade: LED screen pricing, floor plan, reference videos, and final investment total.",
-      "link": "showroom-dashboard.html",
-      "status": "concept",
-      "status_label": "Concept",
-      "cta_label": "Open concept",
-      "title_ar": "تطوير صالة العرض — لوحة الاستثمار",
-      "description_ar": "المقترح الكامل لتطوير صالة العرض: أسعار شاشات LED، ومخطط المساحة، وفيديوهات مرجعية، وإجمالي الاستثمار النهائي.",
-      "status_label_ar": "تصوّر مبدئي",
-      "cta_label_ar": "افتح التصوّر"
-    },
-    {
       "title": "Full-Screen Showroom Concept",
       "description": "An alternative, LED-only showroom design: curved screen, floor plan, specs, pricing, and the case against the original build-out.",
       "link": "fullscreen-concept.html",
