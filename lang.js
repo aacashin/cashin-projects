@@ -21,6 +21,13 @@
   }
   function store(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
+  root.setAttribute('data-page', page);
+  (function () {
+    var head = document.head || root;
+    if (!document.querySelector('link[href$="site.css"]')) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'site.css'; head.appendChild(l); }
+    if (!document.querySelector('link[href*="family=Alexandria"]')) { var g = document.createElement('link'); g.rel = 'stylesheet'; g.href = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap'; head.appendChild(g); }
+  })();
+
   var want = saved() || BASE;
   var current = BASE;
 
@@ -28,7 +35,6 @@
   var css = document.createElement('style');
   css.textContent =
     'html.i18n-wait body{opacity:0}' +
-    'html[lang=ar].i18n-swapped body, html[lang=ar].i18n-swapped body *:not(svg):not(svg *):not(i):not(.material-icons){font-family:Gellix,Alexandria,system-ui,sans-serif!important}' +
     '.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(6,16,41,.86);border:1px solid rgba(255,255,255,.18);box-shadow:0 6px 20px rgba(0,0,0,.18);font:600 13px/1 Gellix,Alexandria,system-ui,sans-serif!important;direction:ltr;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}' +
     '.lang-switch button{all:unset;cursor:pointer;min-width:44px;height:34px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;color:#C7D4EE;font:inherit!important;box-sizing:border-box}' +
     '.lang-switch button[aria-pressed=true]{background:#32D8D4;color:#001B4D}' +
@@ -41,10 +47,6 @@
 
   if (want !== BASE) {
     root.classList.add('i18n-wait');
-    var font = document.createElement('link');
-    font.rel = 'stylesheet';
-    font.href = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap';
-    (document.head || root).appendChild(font);
     setTimeout(function () { root.classList.remove('i18n-wait'); }, 2500);
   }
 
@@ -88,7 +90,7 @@
     for (var i = 0; i < all.length; i++) if (!INLINE[all[i].tagName] || all[i].id) return false;
     return true;
   }
-  function inSwitch(n) { return n.closest && n.closest('.lang-switch'); }
+  function inSwitch(n) { return n.closest && n.closest('.lang-switch, .site-bar'); }
 
   function translateTree(node) {
     if (!dict) return;
@@ -156,6 +158,8 @@
     if (mo) mo.takeRecords(); /* drop the change records our own edits just made */
     busy = false;
     document.querySelectorAll('.lang-switch button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    var back = document.querySelector('.site-bar .back');
+    if (back) { var lbl = lang === 'ar' ? 'كل المشاريع' : 'All projects'; back.querySelector('span').textContent = lbl; back.setAttribute('aria-label', lbl); }
     root.classList.remove('i18n-wait');
     try { document.dispatchEvent(new CustomEvent('langchange', { detail: { lang: lang, base: BASE } })); } catch (e) {}
   }
@@ -163,11 +167,6 @@
   function setLang(lang) {
     store(lang);
     if (lang === current) return;
-    if (lang !== BASE && !document.querySelector('link[href*="Alexandria"]')) {
-      var f = document.createElement('link'); f.rel = 'stylesheet';
-      f.href = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap';
-      document.head.appendChild(f);
-    }
     if (lang === BASE) apply(lang); else load().then(function () { apply(lang); });
   }
 
@@ -179,8 +178,18 @@
     box.innerHTML = '<button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="ar" lang="ar">عربي</button>';
     box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) setLang(b.dataset.lang); });
     var slot = document.querySelector('[data-lang-switch]');
-    if (slot) slot.appendChild(box); else { box.classList.add('floating'); document.body.appendChild(box); }
+    if (!slot) {
+      var bar = document.createElement('header');
+      bar.className = 'site-bar';
+      bar.innerHTML = '<div class="in"><a class="logo" href="/" aria-label="CASHIN"><img src="img/logo-white.png" alt="CASHIN"></a>' +
+        '<div class="end"><a class="back" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span></span></a><span data-lang-switch></span></div></div>';
+      document.body.insertBefore(bar, document.body.firstChild);
+      slot = bar.querySelector('[data-lang-switch]');
+    }
+    slot.appendChild(box);
     box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === current)); });
+    var bk = document.querySelector('.site-bar .back');
+    if (bk) { var t0 = current === 'ar' ? 'كل المشاريع' : 'All projects'; bk.querySelector('span').textContent = t0; bk.setAttribute('aria-label', t0); }
   }
 
   var mo = null;

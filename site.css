@@ -1,0 +1,43 @@
+/* CASHIN Projects — shared identity for every page (loaded by lang.js)
+   Fonts: Gellix for Latin, Alexandria for Arabic. Gellix has no Arabic letters,
+   so Arabic text falls through to Alexandria automatically. */
+@font-face{font-family:Gellix;src:url(fonts/Gellix-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Gellix;src:url(fonts/Gellix-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Gellix;src:url(fonts/Gellix-SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Gellix;src:url(fonts/Gellix-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Gellix;src:url(fonts/Gellix-Bold.woff2) format('woff2');font-weight:800 900;font-display:swap}
+
+html body,
+html body *:not(svg):not(svg *):not(i):not(code):not(pre):not(.material-icons){font-family:Gellix,Alexandria,system-ui,-apple-system,"Segoe UI",sans-serif!important}
+html body svg text,html body svg tspan{font-family:Gellix,Alexandria,system-ui,sans-serif!important}
+
+/* Shared top bar: logo always on the left, back to projects and language on the right */
+.site-bar{position:sticky;top:0;z-index:2147482000;background:rgba(0,27,77,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.12);color:#fff}
+.site-bar .in{max-width:1200px;margin:0 auto;height:60px;padding:0 max(4vw,16px);display:flex;align-items:center;gap:14px;direction:ltr}
+.site-bar .logo{display:block;line-height:0}
+.site-bar .logo img{height:22px;width:auto;display:block}
+.site-bar .end{margin-left:auto;display:flex;align-items:center;gap:10px}
+.site-bar .back{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:999px;color:#C7D4EE;text-decoration:none;font-size:14px;font-weight:500;border:1px solid rgba(255,255,255,.14)}
+.site-bar .back:hover,.site-bar .back:focus-visible{color:#fff;border-color:#32D8D4;outline:none}
+.site-bar .back svg{width:15px;height:15px;flex:none}
+.site-bar .lang-switch{box-shadow:none;background:rgba(255,255,255,.06)}
+@media(max-width:480px){.site-bar .back span{display:none}.site-bar .back{width:38px;padding:0;justify-content:center}}
+@media print{.site-bar{display:none!important}}
+
+/* Each page already carries its own CASHIN logo; the shared bar now holds it, so the page's own copy is hidden */
+html[data-page=aramco-stadium] header.top{display:none}
+html[data-page=aramco-stadium] .hero .logo{display:none}
+html[data-page=events-conference-hall] .topbar .brand{display:none}
+html[data-page=fullscreen-concept] header>img.logo{display:none}
+html[data-page=nextfuel-financial-comparison-] .topbar .brand img,
+html[data-page=nextfuel-financial-comparison-] .topbar .brand .rule{display:none}
+html[data-page=van-360] .brand-mark{display:none}
+html[data-page=wec-2027] .masthead .topline img{display:none}
+html[data-page=yawm-maa-evaluation] .hero .top img{display:none}
+html[data-page=showroom-dashboard] .sidebar>svg:first-child{display:none}
+
+/* Pages whose body is a row layout (sidebar + content): the bar takes its own full-width row */
+.site-bar{width:100%;flex:0 0 100%}
+html[data-page=showroom-dashboard] body{flex-wrap:wrap}
+html[data-page=showroom-dashboard] .sidebar{top:60px;height:calc(100vh - 60px)}
+@media(max-width:860px){html[data-page=showroom-dashboard] .sidebar{top:0;height:auto}}
