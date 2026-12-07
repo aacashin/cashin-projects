@@ -33,3 +33,7 @@ collections:
                   - { label: "Coming soon", value: "soon" }
               - { name: "status_label", label: "Status Badge Text", widget: "string" }
               - { name: "cta_label", label: "Button Text", widget: "string" }
+              - { name: "title_ar", label: "العنوان (عربي)", widget: "string", required: false }
+              - { name: "description_ar", label: "الوصف (عربي)", widget: "text", required: false }
+              - { name: "status_label_ar", label: "نص الشارة (عربي)", widget: "string", required: false }
+              - { name: "cta_label_ar", label: "نص الزر (عربي)", widget: "string", required: false }

@@ -6,7 +6,11 @@
       "link": "showroom-dashboard.html",
       "status": "concept",
       "status_label": "Concept",
-      "cta_label": "Open concept"
+      "cta_label": "Open concept",
+      "title_ar": "تطوير صالة العرض — لوحة الاستثمار",
+      "description_ar": "المقترح الكامل لتطوير صالة العرض: أسعار شاشات LED، ومخطط المساحة، وفيديوهات مرجعية، وإجمالي الاستثمار النهائي.",
+      "status_label_ar": "تصوّر مبدئي",
+      "cta_label_ar": "افتح التصوّر"
     },
     {
       "title": "Full-Screen Showroom Concept",
@@ -14,7 +18,11 @@
       "link": "fullscreen-concept.html",
       "status": "concept",
       "status_label": "Concept · Recommended",
-      "cta_label": "Open concept"
+      "cta_label": "Open concept",
+      "title_ar": "تصوّر صالة العرض بالشاشة الكاملة",
+      "description_ar": "تصميم بديل لصالة العرض يعتمد على شاشات LED فقط: شاشة منحنية، ومخطط المساحة، والمواصفات، والأسعار، ومبررات تفضيله على التجهيز الأصلي.",
+      "status_label_ar": "تصوّر مبدئي · موصى به",
+      "cta_label_ar": "افتح التصوّر"
     },
     {
       "title": "Events — Conference Hall Pricing Comparison",
@@ -22,7 +30,11 @@
       "link": "events-conference-hall.html",
       "status": "live",
       "status_label": "ready for review",
-      "cta_label": "Open comparison"
+      "cta_label": "Open comparison",
+      "title_ar": "الفعاليات — مقارنة أسعار قاعات المؤتمرات",
+      "description_ar": "عروض أسعار ست قاعات في الرياض لفعالية كاشن جنبًا إلى جنب: السعة، والأسعار، وما يشمله كل عرض، والخيار الموصى به.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح المقارنة"
     },
     {
       "title": "Social Media Content Calendar",
@@ -30,7 +42,11 @@
       "status": "live",
       "status_label": "Live ",
       "cta_label": "Open calendar",
-      "description": "Twenty bilingual posts for July 2026 — AI, digital transformation, automation, and growth. Ready to post."
+      "description": "Twenty bilingual posts for July 2026 — AI, digital transformation, automation, and growth. Ready to post.",
+      "title_ar": "تقويم محتوى وسائل التواصل",
+      "description_ar": "عشرون منشورًا ثنائي اللغة لشهر يوليو 2026 عن الذكاء الاصطناعي والتحول الرقمي والأتمتة والنمو. جاهزة للنشر.",
+      "status_label_ar": "منشور",
+      "cta_label_ar": "افتح التقويم"
     },
     {
       "title": "Events —  Financial Comparison",
@@ -38,7 +54,11 @@
       "link": "nextfuel-financial-comparison-.html",
       "status": "live",
       "status_label": "Ready for review",
-      "cta_label": "Open comparison"
+      "cta_label": "Open comparison",
+      "title_ar": "الفعاليات — المقارنة المالية",
+      "description_ar": "مقارنة بندًا ببند بين عرضَي وكالتين لفعالية الإطلاق: عوامل التكلفة، ونقاط القوة، والفجوات في النطاق، والترسية الموصى بها مع شروط التفاوض.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح المقارنة"
     },
     {
       "title": "Van Branding — 360° Preview",
@@ -46,7 +66,11 @@
       "link": "van-360.html",
       "status": "concept",
       "status_label": "Concept · For approval",
-      "cta_label": "Open 360° preview"
+      "cta_label": "Open 360° preview",
+      "title_ar": "تغليف الفان — عرض 360°",
+      "description_ar": "خياران للتغليف الجزئي لفان بيجو بوكسر 2025، في عارض تفاعلي بزاوية 360° مع ثماني زوايا لكل خيار.",
+      "status_label_ar": "تصوّر مبدئي · للاعتماد",
+      "cta_label_ar": "افتح عرض 360°"
     },
     {
       "title": "WEC 2027 — Sponsorship & Exhibiting Report",
@@ -54,7 +78,11 @@
       "link": "wec-2027.html",
       "status": "live",
       "status_label": "Ready for review",
-      "cta_label": "Open report"
+      "cta_label": "Open report",
+      "title_ar": "WEC 2027 — تقرير الرعاية والمشاركة",
+      "description_ar": "مستويات الرعاية، وأسعار الأجنحة، وكل العارضين في مخطط المعرض، مع تمييز مشغّلي محطات الوقود.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح التقرير"
     },
     {
       "title": "\"A Day With Omar Alrammah\" Episode Evaluation",
@@ -62,7 +90,11 @@
       "link": "yawm-maa-evaluation.html",
       "status": "live",
       "status_label": "Ready for review",
-      "cta_label": "Open evaluation"
+      "cta_label": "Open evaluation",
+      "title_ar": "تقييم حلقة «يوم مع عمر الرماح»",
+      "description_ar": "مقترح صفر لواحد لحلقة خاصة من «يوم مع» مع عمر الرماح: المخرجات، والإيجابيات والسلبيات، والتكلفة الفعلية لكل مشاهد، والشروط قبل الاعتماد.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح التقييم"
     },
     {
       "title": "Aramco Stadium — Official Partnership Review",
@@ -70,7 +102,11 @@
       "link": "aramco-stadium.html",
       "status": "live",
       "status_label": "Ready for review",
-      "cta_label": "Open review"
+      "cta_label": "Open review",
+      "title_ar": "ملعب أرامكو — مراجعة الشراكة الرسمية",
+      "description_ar": "اتفاقية الشريك الرسمي المقترحة مع ملعب أرامكو لمدة 3 سنوات: الحقوق والمزايا، والضيافة، وجدول الرسوم كاملًا، والنقاط التي تحتاج إلى توضيح قبل اتخاذ القرار.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح المراجعة"
     }
   ]
 }
