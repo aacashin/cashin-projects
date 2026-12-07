@@ -153,6 +153,7 @@
       root.classList.add('i18n-swapped');
     }
     current = lang;
+    if (mo) mo.takeRecords(); /* drop the change records our own edits just made */
     busy = false;
     document.querySelectorAll('.lang-switch button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     root.classList.remove('i18n-wait');
@@ -182,17 +183,20 @@
     box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === current)); });
   }
 
+  var mo = null;
   function start() {
     buildSwitch();
-    new MutationObserver(function (list) {
+    mo = new MutationObserver(function (list) {
       if (busy || current === BASE || !dict) return;
       busy = true;
       list.forEach(function (m) {
         if (m.type === 'characterData') { origText.delete(m.target); translateText(m.target); }
         else m.addedNodes.forEach(translateTree);
       });
+      mo.takeRecords();
       busy = false;
-    }).observe(document.body, { childList: true, subtree: true, characterData: true });
+    });
+    mo.observe(document.body, { childList: true, subtree: true, characterData: true });
     if (want !== BASE) setLang(want);
     else root.classList.remove('i18n-wait');
   }
