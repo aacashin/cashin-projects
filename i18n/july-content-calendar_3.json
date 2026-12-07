@@ -303,6 +303,94 @@
   [
    "CASHIN · Marketing Projects — July 2026 Content Calendar",
    "كاشن · مشاريع التسويق — تقويم محتوى يوليو 2026"
+  ],
+  [
+   "Your Fleet, Optimized",
+   "من الأسطول إلى الكفاءة"
+  ],
+  [
+   "For Peak Efficiency",
+   "أسطولك بأعلى كفاءة"
+  ],
+  [
+   "Smarter Operations",
+   "تشغيل أذكى"
+  ],
+  [
+   "Powered by Sharper Decisions",
+   "بقرارات أدق"
+  ],
+  [
+   "Turn Your Data Into Growth",
+   "من البيانات إلى نمو أكبر"
+  ],
+  [
+   "On a Bigger Scale",
+   "نمو على نطاق أوسع"
+  ],
+  [
+   "Operations Built for Today",
+   "تشغيل اليوم"
+  ],
+  [
+   "And Ready for Tomorrow",
+   "بجاهزية الغد"
+  ],
+  [
+   "Your Station Store Is More Than a Service",
+   "متجرك في المحطة مو مجرد خدمة"
+  ],
+  [
+   "It's a Growing Revenue Stream",
+   "بل مصدر إيراد متنامٍ"
+  ],
+  [
+   "More Than a Fuel Station",
+   "أكثر من محطة وقود"
+  ],
+  [
+   "A Complete Experience",
+   "تجربة متكاملة"
+  ],
+  [
+   "Turn Every Fill-Up Into an Experience Worth Coming Back For",
+   "حوّل التعبئة إلى تجربة تستحق العودة"
+  ],
+  [
+   "Loyalty & Rewards",
+   "الولاء والمكافآت"
+  ],
+  [
+   "Close the Shift in One Tap",
+   "إغلاق الشفت بضغطة زر"
+  ],
+  [
+   "No Paperwork, No Waiting",
+   "بلا أوراق ولا انتظار"
+  ],
+  [
+   "Your Tanks, Always in Sight",
+   "خزاناتك تحت عينك"
+  ],
+  [
+   "Even When You're Far Away",
+   "حتى وأنت بعيد"
+  ],
+  [
+   "All Your Stations on One Screen",
+   "محطاتك كلها في شاشة واحدة"
+  ],
+  [
+   "One Dashboard for Every Station",
+   "لوحة واحدة لكل محطاتك"
+  ],
+  [
+   "November 2026 · Posts 1–10",
+   "نوفمبر 2026 · المنشورات 1–10"
+  ],
+  [
+   "Station Operations & Growth",
+   "تشغيل المحطات والنمو"
   ]
  ],
  "html": [
@@ -467,5 +555,10 @@
    "The future doesn't happen on its own.<br>It's built through smarter decisions, every single day.<br>CASHIN helps you build what's next."
   ]
  ],
- "patterns": []
+ "patterns": [
+  [
+   "Post #(\\d+) · November 2026",
+   "المنشور #$1 · نوفمبر 2026"
+  ]
+ ]
 }
