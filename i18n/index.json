@@ -13,20 +13,40 @@
    "كاشن · التسويق"
   ],
   [
-   "A living archive of every marketing project at CASHIN — housed in one place and kept continuously up to date.",
-   "أرشيف حيّ لكل مشاريع التسويق في كاشن، في مكان واحد ويتحدّث باستمرار."
+   "Marketing project control room",
+   "غرفة التحكم في مشاريع التسويق"
   ],
   [
-   "Live projects",
-   "مشاريع منشورة"
+   "A living archive of every marketing project at CASHIN, housed in one place and kept continuously up to date.",
+   "أرشيف حيّ لكل مشاريع التسويق في كاشن، في مكان واحد ويتحدّث باستمرار."
   ],
   [
    "Projects",
    "المشاريع"
   ],
   [
-   "Click a tile to open the full project.",
-   "اضغط على أي بطاقة لفتح المشروع كاملًا."
+   "Ready for review",
+   "جاهز للمراجعة"
+  ],
+  [
+   "Concepts",
+   "تصوّرات مبدئية"
+  ],
+  [
+   "Click a project to open it in full.",
+   "اضغط على أي مشروع لفتحه كاملًا."
+  ],
+  [
+   "All",
+   "الكل"
+  ],
+  [
+   "Filter",
+   "تصفية"
+  ],
+  [
+   "Loading projects…",
+   "جارٍ تحميل المشاريع…"
   ],
   [
    "Could not load projects right now.",
@@ -35,21 +55,8 @@
   [
    "CASHIN · Marketing Projects — maintained by Ahmed",
    "كاشن · مشاريع التسويق — يديرها أحمد"
-  ],
-  [
-   "Loading projects…",
-   "جارٍ تحميل المشاريع…"
-  ],
-  [
-   "Not yet available",
-   "غير متاح بعد"
   ]
  ],
- "html": [
-  [
-   "Marketing project <span>control room.</span>",
-   "غرفة التحكم في <span>مشاريع التسويق.</span>"
-  ]
- ],
+ "html": [],
  "patterns": []
 }

@@ -28,8 +28,8 @@
   var css = document.createElement('style');
   css.textContent =
     'html.i18n-wait body{opacity:0}' +
-    'html[lang=ar].i18n-swapped body, html[lang=ar].i18n-swapped body *:not(svg):not(svg *):not(i):not(.material-icons){font-family:"IBM Plex Sans Arabic",system-ui,sans-serif!important}' +
-    '.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(6,16,41,.86);border:1px solid rgba(255,255,255,.18);box-shadow:0 6px 20px rgba(0,0,0,.18);font:600 13px/1 "IBM Plex Sans Arabic",Inter,system-ui,sans-serif!important;direction:ltr;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}' +
+    'html[lang=ar].i18n-swapped body, html[lang=ar].i18n-swapped body *:not(svg):not(svg *):not(i):not(.material-icons){font-family:Gellix,Alexandria,system-ui,sans-serif!important}' +
+    '.lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(6,16,41,.86);border:1px solid rgba(255,255,255,.18);box-shadow:0 6px 20px rgba(0,0,0,.18);font:600 13px/1 Gellix,Alexandria,system-ui,sans-serif!important;direction:ltr;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}' +
     '.lang-switch button{all:unset;cursor:pointer;min-width:44px;height:34px;padding:0 12px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;color:#C7D4EE;font:inherit!important;box-sizing:border-box}' +
     '.lang-switch button[aria-pressed=true]{background:#32D8D4;color:#001B4D}' +
     '.lang-switch button:focus-visible{outline:2px solid #32D8D4;outline-offset:2px}' +
@@ -43,7 +43,7 @@
     root.classList.add('i18n-wait');
     var font = document.createElement('link');
     font.rel = 'stylesheet';
-    font.href = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap';
+    font.href = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap';
     (document.head || root).appendChild(font);
     setTimeout(function () { root.classList.remove('i18n-wait'); }, 2500);
   }
@@ -162,9 +162,9 @@
   function setLang(lang) {
     store(lang);
     if (lang === current) return;
-    if (lang !== BASE && !document.querySelector('link[href*="IBM+Plex+Sans+Arabic"]')) {
+    if (lang !== BASE && !document.querySelector('link[href*="Alexandria"]')) {
       var f = document.createElement('link'); f.rel = 'stylesheet';
-      f.href = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap';
+      f.href = 'https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap';
       document.head.appendChild(f);
     }
     if (lang === BASE) apply(lang); else load().then(function () { apply(lang); });
