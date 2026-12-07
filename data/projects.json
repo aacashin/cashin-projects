@@ -63,6 +63,14 @@
       "status": "live",
       "status_label": "Ready for review",
       "cta_label": "Open evaluation"
+    },
+    {
+      "title": "Aramco Stadium — Official Partnership Review",
+      "description": "The proposed 3-year Official Partner agreement with Aramco Stadium: rights and benefits, hospitality, the full fee schedule, and the points to clarify before a decision.",
+      "link": "aramco-stadium.html",
+      "status": "live",
+      "status_label": "Ready for review",
+      "cta_label": "Open review"
     }
   ]
 }
