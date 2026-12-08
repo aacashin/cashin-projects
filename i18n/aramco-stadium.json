@@ -175,6 +175,114 @@
   [
    "استكشاف التكامل التجاري والتقني بمؤشرات أداء قابلة للقياس",
    "Explore commercial and technology integration with measurable KPIs"
+  ],
+  [
+   "المؤشر",
+   "Indicator"
+  ],
+  [
+   "المستهدف المقترح",
+   "Proposed target"
+  ],
+  [
+   "نوع العائد",
+   "Return type"
+  ],
+  [
+   "التموضع",
+   "Positioning"
+  ],
+  [
+   "التموضع والعائد المتوقع",
+   "Positioning and expected return"
+  ],
+  [
+   "الجمهور",
+   "Audience"
+  ],
+  [
+   "الإثبات",
+   "Proof"
+  ],
+  [
+   "العائد المتوقع",
+   "Expected return"
+  ],
+  [
+   "علامة",
+   "Brand"
+  ],
+  [
+   "تجاري",
+   "Commercial"
+  ],
+  [
+   "شراكات",
+   "Partnerships"
+  ],
+  [
+   "محتوى",
+   "Content"
+  ],
+  [
+   "سمعة القيادة",
+   "Leadership reputation"
+  ],
+  [
+   "علامة + شراكة",
+   "Brand + partnership"
+  ],
+  [
+   "شراكة + تجاري",
+   "Partnership + commercial"
+  ],
+  [
+   "تجاري + علاقات",
+   "Commercial + relationships"
+  ],
+  [
+   "علاقات تنظيمية",
+   "Regulatory relationships"
+  ],
+  [
+   "كاشن شريك أرامكو التقني في قطاع الوقود، وعلامة سعودية حاضرة في حياة الناس اليومية عند كل تعبئة وقود.",
+   "CASHIN is Aramco’s technology partner in the fuel sector, and a Saudi brand present in people’s daily lives every time they refuel."
+  ],
+  [
+   "الصورة التي نريد أن يحملها جمهور الشراكة عن كاشن، وما نتوقعه منها",
+   "The image we want the partnership’s audience to hold of CASHIN, and what we expect from it"
+  ],
+  [
+   "جمهور الملعب والمباريات، وأرامكو وشركاؤها، وضيوف الضيافة من أصحاب المحطات والأساطيل والجهات.",
+   "Stadium and match audiences, Aramco and its partners, and hospitality guests: station owners, fleet owners and public bodies."
+  ],
+  [
+   "حضور العلامة وتعزيز العلاقة مع أرامكو أولًا، ثم فرص تجارية من الضيافة.",
+   "Brand presence and a stronger relationship with Aramco first, then commercial opportunities from hospitality."
+  ],
+  [
+   "ظهور العلامة في الملعب (لوحات وفترات LED)",
+   "Brand visibility in the stadium (signage and LED slots)"
+  ],
+  [
+   "كامل الحقوق في ورقة الشروط",
+   "All rights in the term sheet"
+  ],
+  [
+   "الوصول عبر منشورات الرعاية في حسابات كاشن وأرامكو",
+   "Reach of sponsorship posts on CASHIN and Aramco accounts"
+  ],
+  [
+   "اجتماعات مع ضيوف الضيافة من عملاء وشركاء",
+   "Meetings with hospitality guests (clients and partners)"
+  ],
+  [
+   "تغطيات إعلامية تذكر كاشن مع أرامكو",
+   "Media coverage mentioning CASHIN with Aramco"
+  ],
+  [
+   "مشروع جديد أو توسعة مع أرامكو",
+   "A new project or expansion with Aramco"
   ]
  ],
  "html": [
@@ -245,6 +353,30 @@
   [
    "≈ <bdi>20.39</bdi> مليون ريال",
    "≈ SAR <bdi>20.39</bdi>M"
+  ],
+  [
+   "الشراكة القائمة مع أرامكو، وأكثر من <bdi>500</bdi> مليون عملية، وأكثر من <bdi>15</bdi> ألف عميل نشط.",
+   "The existing partnership with Aramco, more than <bdi>500</bdi> million transactions and more than <bdi>15,000</bdi> active clients."
+  ],
+  [
+   "<bdi>500</bdi> ألف+ سنويًا",
+   "<bdi>500K+</bdi> per year"
+  ],
+  [
+   "<bdi>3–5</bdi> لكل فعالية رئيسية",
+   "<bdi>3–5</bdi> per major event"
+  ],
+  [
+   "<bdi>3+</bdi> سنويًا",
+   "<bdi>3+</bdi> per year"
+  ],
+  [
+   "خطوة واحدة على الأقل خلال <bdi>12</bdi> شهرًا",
+   "At least one step within <bdi>12</bdi> months"
+  ],
+  [
+   "رسوم السنة الأولى <bdi>5,625,000</bdi> ريال، لذلك يُقاس العائد سنويًا مقابل الرسوم. المستهدفات مقترحة للنقاش، وحجم العائد يعتمد على الحقوق النهائية المتفق عليها.",
+   "First-year fees are SAR <bdi>5,625,000</bdi>, so the return is measured yearly against the fees. Targets are proposed for discussion; the size of the return depends on the final agreed rights."
   ]
  ],
  "patterns": []

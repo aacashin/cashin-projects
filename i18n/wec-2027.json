@@ -691,6 +691,106 @@
   [
    "لا شيء، الباقة تشمل كل المزايا",
    "Nothing — the package includes every benefit"
+  ],
+  [
+   "المؤشر",
+   "Indicator"
+  ],
+  [
+   "المستهدف المقترح",
+   "Proposed target"
+  ],
+  [
+   "نوع العائد",
+   "Return type"
+  ],
+  [
+   "التموضع",
+   "Positioning"
+  ],
+  [
+   "التموضع والعائد المتوقع",
+   "Positioning and expected return"
+  ],
+  [
+   "الجمهور",
+   "Audience"
+  ],
+  [
+   "الإثبات",
+   "Proof"
+  ],
+  [
+   "العائد المتوقع",
+   "Expected return"
+  ],
+  [
+   "علامة",
+   "Brand"
+  ],
+  [
+   "تجاري",
+   "Commercial"
+  ],
+  [
+   "شراكات",
+   "Partnerships"
+  ],
+  [
+   "محتوى",
+   "Content"
+  ],
+  [
+   "سمعة القيادة",
+   "Leadership reputation"
+  ],
+  [
+   "علامة + شراكة",
+   "Brand + partnership"
+  ],
+  [
+   "شراكة + تجاري",
+   "Partnership + commercial"
+  ],
+  [
+   "تجاري + علاقات",
+   "Commercial + relationships"
+  ],
+  [
+   "علاقات تنظيمية",
+   "Regulatory relationships"
+  ],
+  [
+   "وزارة الطاقة والجهات التنظيمية والحكومية، شركات الطاقة والوقود الكبرى، المستثمرون، والوفود الدولية.",
+   "The Ministry of Energy and regulatory and government bodies, major energy and fuel companies, investors and international delegations."
+  ],
+  [
+   "أكثر من 500 مليون عملية، وأكثر من 15 ألف عميل نشط، وشراكات قائمة مع وزارة الطاقة وأرامكو وZATCA وSDAIA.",
+   "More than 500 million transactions, more than 15,000 active clients, and existing partnerships with the Ministry of Energy, Aramco, ZATCA and SDAIA."
+  ],
+  [
+   "علاقات تنظيمية وحضور للعلامة أولًا، ثم فرص تجارية تظهر خلال 3 إلى 12 شهرًا بعد المؤتمر.",
+   "Regulatory relationships and brand presence first, then commercial opportunities that emerge 3 to 12 months after the congress."
+  ],
+  [
+   "اجتماعات مع جهات تنظيمية وحكومية",
+   "Meetings with regulatory and government bodies"
+  ],
+  [
+   "اجتماعات مؤهلة مع شركات طاقة ومشغّلين",
+   "Qualified meetings with energy companies and operators"
+  ],
+  [
+   "فرص بيع موثّقة في نظام CRM",
+   "Sales opportunities logged in the CRM"
+  ],
+  [
+   "مذكرات تفاهم أو مبادرات مشتركة خلال 12 شهرًا",
+   "MoUs or joint initiatives within 12 months"
+  ],
+  [
+   "تغطيات إعلامية ومقابلات تذكر كاشن",
+   "Media coverage and interviews mentioning CASHIN"
   ]
  ],
  "html": [
@@ -865,6 +965,30 @@
   [
    "<span>سري وخاص — للاستخدام الداخلي</span> <span>كاشن <bdi>2026</bdi></span>",
    "<span>Confidential — for internal use only</span> <span>CASHIN <bdi>2026</bdi></span>"
+  ],
+  [
+   "<b>التموضع:</b> كاشن الشريك التقني الوطني لقطاع محطات الوقود، والجهة التي تمثّل القطاع أمام الجهات التنظيمية وصنّاع القرار في الطاقة.",
+   "<b>Positioning:</b> CASHIN is the national technology partner for the fuel station sector, and the company that represents the sector before regulators and energy decision-makers."
+  ],
+  [
+   "<bdi>5+</bdi> جهات",
+   "<bdi>5+</bdi> bodies"
+  ],
+  [
+   "<bdi>20–30</bdi> اجتماعًا",
+   "<bdi>20–30</bdi> meetings"
+  ],
+  [
+   "<bdi>8–12</bdi> فرصة",
+   "<bdi>8–12</bdi> opportunities"
+  ],
+  [
+   "<bdi>3–5</bdi> تغطيات",
+   "<bdi>3–5</bdi> pieces"
+  ],
+  [
+   "المستهدفات مقترحة للنقاش، وتُراجع بعد 30 يومًا ثم بعد 6 و12 شهرًا من المؤتمر. العائد المالي لكل خيار في القسم <bdi>5</bdi>.",
+   "Targets are proposed for discussion and are reviewed 30 days, then 6 and 12 months after the congress. The financial return for each option is in section <bdi>5</bdi>."
   ]
  ],
  "patterns": [

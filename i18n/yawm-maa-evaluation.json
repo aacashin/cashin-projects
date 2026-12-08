@@ -231,6 +231,102 @@
   [
    "خمسة طلبات تحوّل العرض من وعود إلى التزامات.",
    "Five requests that turn the offer from promises into commitments."
+  ],
+  [
+   "المؤشر",
+   "Indicator"
+  ],
+  [
+   "المستهدف المقترح",
+   "Proposed target"
+  ],
+  [
+   "نوع العائد",
+   "Return type"
+  ],
+  [
+   "التموضع",
+   "Positioning"
+  ],
+  [
+   "التموضع والعائد المتوقع",
+   "Positioning and expected return"
+  ],
+  [
+   "الإثبات",
+   "Proof"
+  ],
+  [
+   "العائد المتوقع",
+   "Expected return"
+  ],
+  [
+   "علامة",
+   "Brand"
+  ],
+  [
+   "تجاري",
+   "Commercial"
+  ],
+  [
+   "شراكات",
+   "Partnerships"
+  ],
+  [
+   "محتوى",
+   "Content"
+  ],
+  [
+   "سمعة القيادة",
+   "Leadership reputation"
+  ],
+  [
+   "علامة + شراكة",
+   "Brand + partnership"
+  ],
+  [
+   "شراكة + تجاري",
+   "Partnership + commercial"
+  ],
+  [
+   "تجاري + علاقات",
+   "Commercial + relationships"
+  ],
+  [
+   "علاقات تنظيمية",
+   "Regulatory relationships"
+  ],
+  [
+   "التنفيذيون وصناع القرار، والمستثمرون والصناديق، والجهات التنظيمية والشركاء، ورواد الأعمال والمواهب.",
+   "Executives and decision-makers, investors and funds, regulators and partners, and entrepreneurs and talent."
+  ],
+  [
+   "عمر الرماح نفسه وحكايته المباشرة، ولقطات من مقر كاشن ومواقع عملها، وأرقام كاشن الرئيسية.",
+   "Omar Alrammah himself telling his story first-hand, footage from CASHIN’s headquarters and work sites, and CASHIN’s key figures."
+  ],
+  [
+   "مشاهدات الحلقة الكاملة على يوتيوب خلال 90 يومًا",
+   "Full-episode YouTube views within 90 days"
+  ],
+  [
+   "متوسط مدة المشاهدة",
+   "Average view duration"
+  ],
+  [
+   "نمو متابعي حسابات كاشن في شهر النشر",
+   "Follower growth on CASHIN accounts in the release month"
+  ],
+  [
+   "زيارات الموقع من روابط الحلقة (UTM)",
+   "Website visits from episode links (UTM)"
+  ],
+  [
+   "مقاطع قصيرة تعيد كاشن استخدامها",
+   "Short clips CASHIN reuses"
+  ],
+  [
+   "دعوات لعمر لمنصات وفعاليات، أو تواصل مستثمرين يذكر الحلقة",
+   "Invitations for Omar to platforms and events, or investor contacts citing the episode"
   ]
  ],
  "html": [
@@ -401,6 +497,34 @@
   [
    "<span>المصدر: عرض صفر لواحد «يوم مع عمر الرماح»</span>",
    "<span>Source: Zero to One’s offer, “A Day With Omar Alrammah”</span>"
+  ],
+  [
+   "<strong>التموضع:</strong> قصة شركة سعودية بُنيت من الصفر وحوّلت قطاعًا تقليديًا، بقيادة رئيس تنفيذي صاحب رؤية واضحة.",
+   "<strong>Positioning:</strong> the story of a Saudi company built from zero that transformed a traditional sector, led by a CEO with a clear vision."
+  ],
+  [
+   "<strong>نوع العائد:</strong> علامة وسمعة للقيادة، ومحتوى يُعاد استخدامه لأشهر. العائد التجاري غير مباشر.",
+   "<strong>Return type:</strong> brand and leadership reputation, plus content reused for months. The commercial return is indirect."
+  ],
+  [
+   "قرابة مليون مشاهدة (متوسط حلقات «يوم مع» <bdi>1.18</bdi> مليون)",
+   "About one million views (“A Day With” episodes average <bdi>1.18</bdi> million)"
+  ],
+  [
+   "<bdi>6</bdi> دقائق أو أكثر (متوسط البرنامج)",
+   "<bdi>6</bdi> minutes or more (the show’s average)"
+  ],
+  [
+   "<bdi>1,000+</bdi> زيارة",
+   "<bdi>1,000+</bdi> visits"
+  ],
+  [
+   "<bdi>8–10</bdi> مقاطع",
+   "<bdi>8–10</bdi> clips"
+  ],
+  [
+   "بتكلفة <bdi>140,000</bdi> ريال قبل الضريبة ومليون مشاهدة، تكون تكلفة الألف مشاهدة قرابة <bdi>140</bdi> ريالًا. المستهدفات مقترحة للنقاش.",
+   "At SAR <bdi>140,000</bdi> before VAT and one million views, the cost per thousand views is about SAR <bdi>140</bdi>. Targets are proposed for discussion."
   ]
  ],
  "patterns": []
