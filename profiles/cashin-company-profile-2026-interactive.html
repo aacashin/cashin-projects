@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mode="site">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -662,12 +662,8 @@ body.print .eco-ctl{display:none!important}
  <button id="bBack">Back</button><button id="bNext" class="pri">Next</button>
  <div id="pos"><b></b><span></span></div>
  <div id="prog"><i></i></div>
- <div id="tmr">0:00</div><button id="bTimer">Start</button>
- <button id="bO" title="All slides (O)">Slides · O</button>
- <button id="bN" title="Notes (N)">Notes · N</button>
- <button id="bP" title="Presenter console (P)">Presenter console · P</button>
- <button id="bH" title="Guide (H)">Guide · H</button>
- <button id="bF" title="Fullscreen (F)">Fullscreen · F</button>
+ <button id="bO" title="All slides">Slides</button>
+ <button id="bN" title="Notes">Notes</button>
 
 </div>
 
@@ -791,6 +787,7 @@ setInterval(poll,250);poll();
 'use strict';
 var PRINT=/[?&]print/.test(location.search);
 var WEB=document.documentElement.getAttribute('data-mode')==='web';
+var SITE=document.documentElement.getAttribute('data-mode')==='site';
 var STACK=WEB&&!PRINT&&window.matchMedia&&matchMedia('(max-width: 820px) and (orientation: portrait)').matches;
 var S=[].slice.call(document.querySelectorAll('.slide'));
 var N=S.length, cur=0, step=0, anim=null;
@@ -941,7 +938,7 @@ function ui(){if(PRINT)return;var s=S[cur],m=maxStep(s);
  var nd=$('#notesD');if(nd&&nd.classList.contains('open'))nd.innerHTML=notesHtml(cur,step);
  if(document.body.classList.contains('pview'))pside();
  tmr()}
-function tmr(){if(PRINT||WEB)return;var e=elapsed(),st=timerStatus();var t=$('#tmr');t.textContent=mmss(e);t.classList.toggle('late',st.late);$('#bTimer').textContent=T.run?'Pause':'Start';
+function tmr(){if(PRINT||WEB||!document.getElementById('tmr'))return;var e=elapsed(),st=timerStatus();var t=$('#tmr');t.textContent=mmss(e);t.classList.toggle('late',st.late);$('#bTimer').textContent=T.run?'Pause':'Start';
  if(document.body.classList.contains('pview')){var x=$('#psTimer');if(x){x.textContent=mmss(e)+' · '+st.t;x.style.color=st.late?'#ff8a8a':'#fff'}}}
 function notesHtml(i,k){var n=NOTES[i]||{},s=S[i],h='<div class="nt"><div class="nh"><b>'+(i+1)+' · '+s.dataset.title+'</b><span>'+mmss(START[i]*60)+'–'+mmss((START[i]+MIN[i])*60)+' · '+MIN[i]+' min · '+s.dataset.act+'</span></div>';
  h+='<h4>Purpose</h4><div>'+n.p+'</div><h4>Clicks</h4><ol>';
@@ -1014,6 +1011,7 @@ document.addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKe
  else if(k==='Home'){go(0,-1,0)}else if(k==='End'){go(N-1,1)}
  else if(k==='o'||k==='O'){$('#ovO').classList.contains('open')?closeOv():openOv('#ovO')}
  else if(WEB){if(k==='f'||k==='F')fs()}
+ else if(SITE){if(k==='n'||k==='N')toggleNotes()}
  else if(k==='n'||k==='N'){toggleNotes()}else if(k==='p'||k==='P'){openConsole()}
  else if(k==='h'||k==='H'){$('#ovH').classList.contains('open')?closeOv():openGuide()}
  else if(k==='f'||k==='F'){fs()}else if(k==='v'||k==='V'){setPview(!document.body.classList.contains('pview'))}});
@@ -1028,7 +1026,7 @@ if(WEB){stage.addEventListener('click',function(e){if(e.target.closest('button,a
 $$('[data-close]').forEach(function(b){b.onclick=closeOv});
 $('#prog').onclick=function(e){var r=this.getBoundingClientRect(),i=Math.floor((e.clientX-r.left)/r.width*N);go(i)};
 document.addEventListener('mousemove',function(e){var r=vp.getBoundingClientRect();$('#eL').classList.toggle('show',e.clientX-r.left<140&&e.clientY<r.bottom);$('#eR').classList.toggle('show',r.right-e.clientX<140&&e.clientX<r.right&&e.clientY<r.bottom)});
-if(!WEB)try{if(!localStorage.getItem('cashin-profile-guide')){localStorage.setItem('cashin-profile-guide','1');openGuide()}}catch(e){}
+if(!WEB&&!SITE)try{if(!localStorage.getItem('cashin-profile-guide')){localStorage.setItem('cashin-profile-guide','1');openGuide()}}catch(e){}
 })();
 </script>
 </body>
