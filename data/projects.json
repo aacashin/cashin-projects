@@ -1,6 +1,30 @@
 {
   "projects": [
     {
+      "title": "Company Profile",
+      "description": "The CASHIN company profile redesigned on the 2026 brand guidelines — view the PDF or download the editable PowerPoint.",
+      "link": "company-profile.html",
+      "status": "live",
+      "status_label": "Ready to share",
+      "cta_label": "Open files",
+      "title_ar": "الملف التعريفي للشركة",
+      "description_ar": "الملف التعريفي لكاشن بعد إعادة تصميمه على دليل الهوية 2026 — اعرض ملف PDF أو نزّل نسخة PowerPoint القابلة للتعديل.",
+      "status_label_ar": "جاهز للمشاركة",
+      "cta_label_ar": "افتح الملفات"
+    },
+    {
+      "title": "Product Profiles",
+      "description": "All eight CASHIN product profiles — Fleet, Platform and Petro, in Arabic and English — on one unified template, as PDF and PowerPoint.",
+      "link": "product-profiles.html",
+      "status": "live",
+      "status_label": "Ready to share",
+      "cta_label": "Open files",
+      "title_ar": "ملفات البرودكت بروفايل",
+      "description_ar": "ملفات منتجات كاشن الثمانية — فليت والمنصة وبترو، بالعربي والإنجليزي — على قالب موحّد، بصيغة PDF وPowerPoint.",
+      "status_label_ar": "جاهز للمشاركة",
+      "cta_label_ar": "افتح الملفات"
+    },
+    {
       "title": "Full-Screen Showroom Concept",
       "description": "An alternative, LED-only showroom design: curved screen, floor plan, specs, pricing, and the case against the original build-out.",
       "link": "fullscreen-concept.html",
