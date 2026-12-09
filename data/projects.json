@@ -29,11 +29,11 @@
       "description": "An alternative, LED-only showroom design: curved screen, floor plan, specs, pricing, and the case against the original build-out.",
       "link": "fullscreen-concept.html",
       "status": "concept",
-      "status_label": "Concept · Recommended",
+      "status_label": "Concept · In progress",
       "cta_label": "Open concept",
       "title_ar": "تصوّر صالة العرض بالشاشة الكاملة",
       "description_ar": "تصميم بديل لصالة العرض يعتمد على شاشات LED فقط: شاشة منحنية، ومخطط المساحة، والمواصفات، والأسعار، ومبررات تفضيله على التجهيز الأصلي.",
-      "status_label_ar": "تصوّر مبدئي · موصى به",
+      "status_label_ar": "تصوّر مبدئي · قيد الإجراء",
       "cta_label_ar": "افتح التصوّر"
     },
     {
@@ -77,11 +77,11 @@
       "description": "Two partial-wrap options for the Peugeot Boxer 2025 van, shown in an interactive 360° viewer — eight angles per option.",
       "link": "van-360.html",
       "status": "concept",
-      "status_label": "Concept · For approval",
+      "status_label": "Concept · 2/4 Ready",
       "cta_label": "Open 360° preview",
       "title_ar": "تغليف الفان — عرض 360°",
       "description_ar": "خياران للتغليف الجزئي لفان بيجو بوكسر 2025، في عارض تفاعلي بزاوية 360° مع ثماني زوايا لكل خيار.",
-      "status_label_ar": "تصوّر مبدئي · للاعتماد",
+      "status_label_ar": "تصوّر مبدئي · جاهز ⁦2/4⁩",
       "cta_label_ar": "افتح عرض 360°"
     },
     {
