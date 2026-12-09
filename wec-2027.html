@@ -116,6 +116,8 @@ tr.station td.dim{color:var(--yellow-tx)}
 #summary td.tier{min-width:96px; white-space:nowrap}
 .summary .lead{font-size:18px; color:var(--text); max-width:none}
 .point b{display:block; color:var(--text); margin-bottom:4px}
+.links{margin:4px 0 12px; padding-right:20px; line-height:2; color:var(--text)}
+.links a,.sources a{color:var(--blue); text-decoration:underline; text-underline-offset:3px}
 /* Callouts */
 .points{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:16px}
 .point{background:var(--surface); border:1px solid var(--border); border-right:4px solid var(--teal); border-radius:12px; padding:14px 18px; color:var(--text); font-size:16px}
@@ -184,7 +186,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <h2>الملخص التنفيذي: أثر المشاركة على العلامة وعلى صورة كاشن لدى الجهات التنظيمية</h2>
     <p class="lead">الهدف الرئيسي من المشاركة ليس بيع عقود داخل المعرض، بل ترسيخ صورة كاشن شريكًا تقنيًا وطنيًا لقطاع محطات الوقود أمام الجهات التنظيمية وصنّاع القرار في قطاع الطاقة. لذلك يُقاس العائد هنا بمدى الوصول إلى الجهات التنظيمية وحضور العلامة، لا بالإيراد المباشر.</p>
     <div class="points">
-      <div class="point"><b>الجهات التنظيمية في مكان واحد</b>جناح وزارة الطاقة مؤكد بمساحة <bdi>1,000</bdi> م²، ويحضر المؤتمر أكثر من <bdi>100</bdi> وزير. ومن الجهات الحكومية المحجوزة مبدئيًا: وزارة النقل، ووزارة الاقتصاد، ووزارة البيئة والمياه والزراعة، وصندوق الاستثمارات العامة، والهيئة الملكية لمدينة الرياض.</div>
+      <div class="point"><b>الجهات التنظيمية في مكان واحد</b>وزارة الطاقة هي المستضيف المشارك للمؤتمر مع مجلس الطاقة العالمي، وجناحها مؤكد بمساحة <bdi>1,000</bdi> م²، ويحضر المؤتمر أكثر من <bdi>100</bdi> وزير. ومن الجهات الحكومية المحجوزة مبدئيًا: وزارة النقل، ووزارة الاقتصاد، ووزارة البيئة والمياه والزراعة، وصندوق الاستثمارات العامة، والهيئة الملكية لمدينة الرياض.</div>
       <div class="point"><b>منصة لإظهار شراكة قائمة</b>وزارة الطاقة من شركاء كاشن، والمؤتمر يتيح إبراز هذه الشراكة على منصة دولية أمام <bdi>18,000+</bdi> مشارك من <bdi>150</bdi> دولة.</div>
       <div class="point"><b>قطاع المحطات شبه غائب</b>المشغّلان الوحيدان لمحطات الوقود في المخطط هما ساسكو وشل، وكلاهما محجوز مبدئيًا. حضور كاشن يجعلها من أبرز من يمثّل قطاع المحطات في المؤتمر.</div>
       <div class="point"><b>بجوار كبرى جهات الطاقة</b>ظهور علامة كاشن ضمن رعاة المؤتمر وعارضيه، إلى جانب أرامكو وسابك وأكوا ووزارة الطاقة، يعزّز صورتها جهةً موثوقة في القطاع.</div>
@@ -231,7 +233,33 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <p class="note">المستهدفات مقترحة للنقاش، وتُراجع بعد 30 يومًا ثم بعد 6 و12 شهرًا من المؤتمر. العائد المالي لكل خيار في القسم <bdi>5</bdi>.</p>
   </section>
 
-<section id="packages">
+<section id="previous">
+    <h2>عن المؤتمر ونسخته السابقة</h2>
+    <div class="points">
+      <div class="point"><b>المستضيفون</b>يستضيف المؤتمر مجلس الطاقة العالمي ووزارة الطاقة السعودية، أي أن الجهة التنظيمية الأولى لقطاع المحطات هي المستضيف المشارك للفعالية.</div>
+      <div class="point"><b>تاريخ المؤتمر</b>هذه النسخة <bdi>27</bdi> من مؤتمر يُعقد كل سنتين منذ أكثر من <bdi>100</bdi> عام، وشعارها «إلهام التحولات وتحقيق الانتقال» (<bdi>Inspiring Transformations, Delivering Transitions</bdi>).</div>
+    </div>
+    <h3 class="subh">النسخة السابقة: روتردام، <bdi>22</bdi>–<bdi>25</bdi> أبريل <bdi>2024</bdi></h3>
+    <div class="booth">
+      <div class="cell"><small>المشاركون</small><strong>نحو <bdi>18,000</bdi></strong><span>إجمالي الحضور</span></div>
+      <div class="cell"><small>المندوبون</small><strong><bdi>7,000</bdi></strong><span>حاملو تصاريح المؤتمر</span></div>
+      <div class="cell"><small>الوزراء</small><strong>نحو <bdi>70</bdi></strong><span>وزيرًا مشاركًا</span></div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>الراعي</th><th>الفئة</th><th>ملاحظة</th></tr></thead>
+        <tbody>
+          <tr><td class="tier">أرامكو السعودية</td><td>بلاتيني</td><td class="dim">—</td></tr>
+          <tr><td class="tier">وزارة الطاقة السعودية</td><td>بلاتيني</td><td class="dim">—</td></tr>
+          <tr><td class="tier">PwC</td><td>بلاتيني</td><td>شاركت على المنصة طوال أيام المؤتمر الأربعة</td></tr>
+          <tr><td class="tier">EY</td><td>راعٍ</td><td>الفئة غير معلنة</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="confirm" style="margin-top:14px"><b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية فقط: البلاتينية والذهبية والفضية والبرونزية، و«شريك المؤتمر» فئة جديدة في نسخة الرياض. واختارت أرامكو ووزارة الطاقة الفئة البلاتينية، وهي في نسخة <bdi>2027</bdi> أقل باقة تتيح مقعدًا على الطاولة الوزارية.</p>
+</section>
+
+  <section id="packages">
     <h2><span class="n">1</span>باقات الرعاية: الأسعار والمميزات</h2>
     <p>الأسعار بالريال محوّلة من الدولار بسعر <bdi>3.75</bdi>، والكتيّب ينص على أنها شاملة لضريبة القيمة المضافة.</p>
     <div class="table-scroll">
@@ -454,6 +482,10 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <li>كتيّب المؤتمر: <bdi>WEC2027_Event_Brochure_6.11.26.pdf</bdi> (تحديث <bdi>6</bdi> نوفمبر <bdi>2026</bdi>)</li>
       <li>كتيّب الرعاية: <bdi>WEC2027_General_Sponsorship_Brochure_6.11.26.pdf</bdi> (تحديث <bdi>6</bdi> نوفمبر <bdi>2026</bdi>)</li>
       <li>مخطط المعرض: <bdi>WEC (11-11-2026)-V.40.pdf</bdi></li>
+      <li><a href="https://worldenergycongress.org/welcome/world-energy-congress" target="_blank" rel="noopener">الموقع الرسمي للمؤتمر: صفحة «About us»</a></li>
+      <li><a href="https://www.worldenergy.org/assets/downloads/World_Energy_Congress_2024_Event_at_a_glance.pdf" target="_blank" rel="noopener">مجلس الطاقة العالمي: ملخص مؤتمر <bdi>2024</bdi></a></li>
+      <li><a href="https://english.aawsat.com/business/4978366-world-energy-congress-convenes-rotterdam-saudi-arabia-host-27th-edition" target="_blank" rel="noopener">الشرق الأوسط: تغطية مؤتمر روتردام <bdi>2024</bdi></a></li>
+      <li><a href="https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html" target="_blank" rel="noopener">PwC: المشاركة في مؤتمر <bdi>2024</bdi></a></li>
     </ul>
   </section>
 

@@ -791,6 +791,54 @@
   [
    "تغطيات إعلامية ومقابلات تذكر كاشن",
    "Media coverage and interviews mentioning CASHIN"
+  ],
+  [
+   "عن المؤتمر ونسخته السابقة",
+   "About the congress and its previous edition"
+  ],
+  [
+   "الراعي",
+   "Sponsor"
+  ],
+  [
+   "الفئة",
+   "Tier"
+  ],
+  [
+   "ملاحظة",
+   "Note"
+  ],
+  [
+   "أرامكو السعودية",
+   "Saudi Aramco"
+  ],
+  [
+   "بلاتيني",
+   "Platinum"
+  ],
+  [
+   "وزارة الطاقة السعودية",
+   "Saudi Ministry of Energy"
+  ],
+  [
+   "بلاتيني",
+   "Platinum"
+  ],
+  [
+   "بلاتيني",
+   "Platinum"
+  ],
+  [
+   "شاركت على المنصة طوال أيام المؤتمر الأربعة",
+   "Took part on stage across all four days of the congress"
+  ],
+  [
+   "راعٍ",
+   "Sponsor"
+  ],
+  [
+   "الفئة غير معلنة",
+   "Tier not disclosed"
   ]
  ],
  "html": [
@@ -811,8 +859,8 @@
    "<small>CASHIN booth referenced</small><strong><bdi>#4330</bdi> — <bdi>184</bdi> m²</strong>"
   ],
   [
-   "<b>الجهات التنظيمية في مكان واحد</b>جناح وزارة الطاقة مؤكد بمساحة <bdi>1,000</bdi> م²، ويحضر المؤتمر أكثر من <bdi>100</bdi> وزير. ومن الجهات الحكومية المحجوزة مبدئيًا: وزارة النقل، ووزارة الاقتصاد، ووزارة البيئة والمياه والزراعة، وصندوق الاستثمارات العامة، والهيئة الملكية لمدينة الرياض.",
-   "<b>Regulators in one place</b>The Ministry of Energy pavilion is confirmed at <bdi>1,000</bdi> m², and more than <bdi>100</bdi> ministers attend the congress. Government bodies with provisional bookings include the Ministry of Transport, the Ministry of Economy, the Ministry of Environment, Water and Agriculture, the Public Investment Fund, and the Royal Commission for Riyadh City."
+   "<b>الجهات التنظيمية في مكان واحد</b>وزارة الطاقة هي المستضيف المشارك للمؤتمر مع مجلس الطاقة العالمي، وجناحها مؤكد بمساحة <bdi>1,000</bdi> م²، ويحضر المؤتمر أكثر من <bdi>100</bdi> وزير. ومن الجهات الحكومية المحجوزة مبدئيًا: وزارة النقل، ووزارة الاقتصاد، ووزارة البيئة والمياه والزراعة، وصندوق الاستثمارات العامة، والهيئة الملكية لمدينة الرياض.",
+   "<b>Regulators in one place</b>The Ministry of Energy co-hosts the congress with the World Energy Council, and its pavilion is confirmed at <bdi>1,000</bdi> m², and more than <bdi>100</bdi> ministers attend the congress. Government bodies with provisional bookings include the Ministry of Transport, the Ministry of Economy, the Ministry of Environment, Water and Agriculture, the Public Investment Fund, and the Royal Commission for Riyadh City."
   ],
   [
    "<b>منصة لإظهار شراكة قائمة</b>وزارة الطاقة من شركاء كاشن، والمؤتمر يتيح إبراز هذه الشراكة على منصة دولية أمام <bdi>18,000+</bdi> مشارك من <bdi>150</bdi> دولة.",
@@ -989,6 +1037,50 @@
   [
    "المستهدفات مقترحة للنقاش، وتُراجع بعد 30 يومًا ثم بعد 6 و12 شهرًا من المؤتمر. العائد المالي لكل خيار في القسم <bdi>5</bdi>.",
    "Targets are proposed for discussion and are reviewed 30 days, then 6 and 12 months after the congress. The financial return for each option is in section <bdi>5</bdi>."
+  ],
+  [
+   "<b>المستضيفون</b>يستضيف المؤتمر مجلس الطاقة العالمي ووزارة الطاقة السعودية، أي أن الجهة التنظيمية الأولى لقطاع المحطات هي المستضيف المشارك للفعالية.",
+   "<b>Hosts</b>The congress is co-hosted by the World Energy Council and the Saudi Ministry of Energy, so the main regulator of the fuel station sector is a co-host of the event."
+  ],
+  [
+   "<b>تاريخ المؤتمر</b>هذه النسخة <bdi>27</bdi> من مؤتمر يُعقد كل سنتين منذ أكثر من <bdi>100</bdi> عام، وشعارها «إلهام التحولات وتحقيق الانتقال» (<bdi>Inspiring Transformations, Delivering Transitions</bdi>).",
+   "<b>Track record</b>This is the <bdi>27</bdi>th edition of a congress held every two years for more than <bdi>100</bdi> years, under the theme “<bdi>Inspiring Transformations, Delivering Transitions</bdi>”."
+  ],
+  [
+   "النسخة السابقة: روتردام، <bdi>22</bdi>–<bdi>25</bdi> أبريل <bdi>2024</bdi>",
+   "Previous edition: Rotterdam, <bdi>22</bdi>–<bdi>25</bdi> April <bdi>2024</bdi>"
+  ],
+  [
+   "<small>المشاركون</small><strong>نحو <bdi>18,000</bdi></strong><span>إجمالي الحضور</span>",
+   "<small>Attendees</small><strong>About <bdi>18,000</bdi></strong><span>Total attendance</span>"
+  ],
+  [
+   "<small>المندوبون</small><strong><bdi>7,000</bdi></strong><span>حاملو تصاريح المؤتمر</span>",
+   "<small>Delegates</small><strong><bdi>7,000</bdi></strong><span>Congress pass holders</span>"
+  ],
+  [
+   "<small>الوزراء</small><strong>نحو <bdi>70</bdi></strong><span>وزيرًا مشاركًا</span>",
+   "<small>Ministers</small><strong>About <bdi>70</bdi></strong><span>Participating ministers</span>"
+  ],
+  [
+   "<b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية فقط: البلاتينية والذهبية والفضية والبرونزية، و«شريك المؤتمر» فئة جديدة في نسخة الرياض. واختارت أرامكو ووزارة الطاقة الفئة البلاتينية، وهي في نسخة <bdi>2027</bdi> أقل باقة تتيح مقعدًا على الطاولة الوزارية.",
+   "<b>What this means for CASHIN:</b> The <bdi>2024</bdi> edition used only four sponsorship tiers: Platinum, Gold, Silver and Bronze. “Congress Partner” is a new tier for the Riyadh edition. Aramco and the Ministry of Energy chose Platinum, which in <bdi>2027</bdi> is the lowest package that includes a seat at the ministerial roundtable."
+  ],
+  [
+   "<a href=\"https://worldenergycongress.org/welcome/world-energy-congress\" target=\"_blank\" rel=\"noopener\">الموقع الرسمي للمؤتمر: صفحة «About us»</a>",
+   "<a href=\"https://worldenergycongress.org/welcome/world-energy-congress\" target=\"_blank\" rel=\"noopener\">Official congress website: “About us” page</a>"
+  ],
+  [
+   "<a href=\"https://www.worldenergy.org/assets/downloads/World_Energy_Congress_2024_Event_at_a_glance.pdf\" target=\"_blank\" rel=\"noopener\">مجلس الطاقة العالمي: ملخص مؤتمر <bdi>2024</bdi></a>",
+   "<a href=\"https://www.worldenergy.org/assets/downloads/World_Energy_Congress_2024_Event_at_a_glance.pdf\" target=\"_blank\" rel=\"noopener\">World Energy Council: <bdi>2024</bdi> Congress at a glance</a>"
+  ],
+  [
+   "<a href=\"https://english.aawsat.com/business/4978366-world-energy-congress-convenes-rotterdam-saudi-arabia-host-27th-edition\" target=\"_blank\" rel=\"noopener\">الشرق الأوسط: تغطية مؤتمر روتردام <bdi>2024</bdi></a>",
+   "<a href=\"https://english.aawsat.com/business/4978366-world-energy-congress-convenes-rotterdam-saudi-arabia-host-27th-edition\" target=\"_blank\" rel=\"noopener\">Asharq Al-Awsat: coverage of the Rotterdam <bdi>2024</bdi> congress</a>"
+  ],
+  [
+   "<a href=\"https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html\" target=\"_blank\" rel=\"noopener\">PwC: المشاركة في مؤتمر <bdi>2024</bdi></a>",
+   "<a href=\"https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html\" target=\"_blank\" rel=\"noopener\">PwC: participation in the <bdi>2024</bdi> congress</a>"
   ]
  ],
  "patterns": [
