@@ -839,6 +839,342 @@
   [
    "الفئة غير معلنة",
    "Tier not disclosed"
+  ],
+  [
+   "دراسة النسخ السابقة من المؤتمر",
+   "Study of previous congress editions"
+  ],
+  [
+   "المشاركون",
+   "Attendees"
+  ],
+  [
+   "الحضور المعلن قبل المؤتمر",
+   "Announced before the congress"
+  ],
+  [
+   "المندوبون",
+   "Delegates"
+  ],
+  [
+   "مندوب في المؤتمر",
+   "Congress delegates"
+  ],
+  [
+   "الوزراء",
+   "Ministers"
+  ],
+  [
+   "وزيرًا",
+   "Ministers"
+  ],
+  [
+   "الزوار",
+   "Visitors"
+  ],
+  [
+   "أعلى حضور في تاريخ المؤتمر",
+   "Highest attendance in the congress’s history"
+  ],
+  [
+   "الدول",
+   "Countries"
+  ],
+  [
+   "دولة مشاركة",
+   "Participating countries"
+  ],
+  [
+   "الإعلام",
+   "Media"
+  ],
+  [
+   "ممثلًا إعلاميًا",
+   "Media representatives"
+  ],
+  [
+   "مقارنة النسخ",
+   "Edition comparison"
+  ],
+  [
+   "النسخة",
+   "Edition"
+  ],
+  [
+   "العارضون",
+   "Exhibitors"
+  ],
+  [
+   "مساحة المعرض",
+   "Exhibition area"
+  ],
+  [
+   "تكرار المشاركة",
+   "Repeat participation"
+  ],
+  [
+   "حضور كبير بعقد مع المنظمين",
+   "Large presence under a contract with the organisers"
+  ],
+  [
+   "راعٍ بلاتيني",
+   "Platinum sponsor"
+  ],
+  [
+   "غير متوفر",
+   "Not available"
+  ],
+  [
+   "غير ظاهر في المخطط",
+   "Not on the floor plan"
+  ],
+  [
+   "قوائم الرعاة والعارضين الكاملة للنسخ السابقة غير منشورة، لذلك لا يمكن حساب نسبة تكرار دقيقة. الجهات السعودية الكبرى عادت في كل نسخة، وتوسّع حضورها مع انتقال المؤتمر إلى الرياض.",
+   "Full sponsor and exhibitor lists for previous editions are not published, so an exact repeat rate cannot be calculated. The major Saudi organisations returned at every edition, and their presence grows with the move to Riyadh."
+  ],
+  [
+   "المخرجات الفعلية ومدى استفادة شركات مشابهة لكاشن",
+   "Actual outcomes and benefit to companies similar to CASHIN"
+  ],
+  [
+   "مراجعة المساحة المقترحة",
+   "Review of the proposed space"
+  ],
+  [
+   "للمقارنة",
+   "Reference"
+  ],
+  [
+   "تكلفة المساحة بعد الخصم (ريال)",
+   "Space cost after discount (SAR)"
+  ],
+  [
+   "الإجمالي مع باقة الشريك (ريال)",
+   "Total with Partner package (SAR)"
+  ],
+  [
+   "مثل جناح ساسكو",
+   "Same as SASCO’s booth"
+  ],
+  [
+   "المساحة المشار إليها لكاشن",
+   "The space referenced for CASHIN"
+  ],
+  [
+   "مثل جناح شل",
+   "Same as Shell’s booth"
+  ],
+  [
+   "التكلفة الإجمالية للمشاركة",
+   "Total cost of participation"
+  ],
+  [
+   "باقة شريك المؤتمر",
+   "Congress Partner package"
+  ],
+  [
+   "ريال، شاملة الضريبة",
+   "SAR, VAT included"
+  ],
+  [
+   "ريال، بالسعر العادي",
+   "SAR, standard rate"
+  ],
+  [
+   "الإجمالي",
+   "Total"
+  ],
+  [
+   "لا يشمل الإجمالي تصميم الجناح وتنفيذه والمطبوعات والفريق.",
+   "The total excludes booth design and build, printing and staff."
+  ],
+  [
+   "فعالية كاشن",
+   "CASHIN Event"
+  ],
+  [
+   "مؤتمر WEC 2027",
+   "WEC 2027 congress"
+  ],
+  [
+   "حلقة صفر لواحد (توصية)",
+   "Zero to One episode (recommended)"
+  ],
+  [
+   "رعاية ملعب أرامكو",
+   "Aramco Stadium sponsorship"
+  ],
+  [
+   "توزيع المبادرات الكبرى على السنوات الثلاث القادمة، حتى لا تتركز في فترة واحدة ويستمر حضور كاشن.",
+   "The major initiatives spread across the next three years, so they are not concentrated in one period and CASHIN stays visible."
+  ],
+  [
+   "الفترة",
+   "Period"
+  ],
+  [
+   "المبادرة",
+   "Initiative"
+  ],
+  [
+   "النوع",
+   "Type"
+  ],
+  [
+   "فعالية خاصة",
+   "Private event"
+  ],
+  [
+   "مخطط لها",
+   "Planned"
+  ],
+  [
+   "مؤتمر دولي",
+   "International congress"
+  ],
+  [
+   "بانتظار القرار",
+   "Awaiting decision"
+  ],
+  [
+   "حلقة «يوم مع عمر الرماح» مع صفر لواحد",
+   "“A Day With Omar Alrammah” episode with Zero to One"
+  ],
+  [
+   "محتوى إعلامي",
+   "Media content"
+  ],
+  [
+   "توصية",
+   "Recommendation"
+  ],
+  [
+   "رعاية مستمرة",
+   "Ongoing sponsorship"
+  ],
+  [
+   "تاريخ البدء يُحدد لاحقًا",
+   "Start date to be confirmed"
+  ],
+  [
+   "خط رعاية الملعب في الشكل تقريبي، لأن تاريخ بدء العقد لم يُحدد بعد.",
+   "The stadium sponsorship bar is approximate, as the contract start date is not yet confirmed."
+  ],
+  [
+   "تقويم التسويق والفعاليات",
+   "Marketing & Events Calendar"
+  ],
+  [
+   "لكل مبادرة أولوية وهدف وميزانية ومخرجات مستهدفة، حتى تُقاس كل مبادرة بما وُضعت له.",
+   "Each initiative has a priority, goal, budget and target outputs, so each is measured against what it was meant to achieve."
+  ],
+  [
+   "الأولوية",
+   "Priority"
+  ],
+  [
+   "الهدف",
+   "Goal"
+  ],
+  [
+   "الميزانية (ريال)",
+   "Budget (SAR)"
+  ],
+  [
+   "المخرجات المستهدفة",
+   "Target outputs"
+  ],
+  [
+   "عالية",
+   "High"
+  ],
+  [
+   "الوصول للجهات التنظيمية وصنّاع القرار في الطاقة",
+   "Access to regulators and energy decision-makers"
+  ],
+  [
+   "حضور مستمر للعلامة لدى الجمهور الواسع",
+   "Continuous brand presence with the wider public"
+  ],
+  [
+   "تُحدد لاحقًا",
+   "To be confirmed"
+  ],
+  [
+   "مؤشرات الظهور والوعي بالعلامة سنويًا",
+   "Annual visibility and brand-awareness indicators"
+  ],
+  [
+   "متوسطة",
+   "Medium"
+  ],
+  [
+   "تعزيز العلاقة مع العملاء والشركاء، والتمهيد للمؤتمر",
+   "Strengthen client and partner relationships, and set up the congress"
+  ],
+  [
+   "حضور العملاء، والفرص البيعية بعد الفعالية",
+   "Client attendance and sales opportunities after the event"
+  ],
+  [
+   "حلقة صفر لواحد",
+   "Zero to One episode"
+  ],
+  [
+   "قصة كاشن وقيادتها للجمهور الأوسع",
+   "CASHIN’s story and leadership for a broader audience"
+  ],
+  [
+   "المشاهدات والتفاعل",
+   "Views and engagement"
+  ],
+  [
+   "الأولويات والمخرجات مقترحة للنقاش، والميزانيات غير المحددة تُستكمل مع الإدارة.",
+   "Priorities and outputs are proposed for discussion; budgets not yet set will be completed with management."
+  ],
+  [
+   "الإطار الاستراتيجي متعدد السنوات",
+   "Multi-year strategic framework"
+  ],
+  [
+   "التوصية",
+   "Recommendation"
+  ],
+  [
+   "مجلس الطاقة العالمي: صفحة المؤتمر السادس والعشرين",
+   "World Energy Council: 26th Congress page"
+  ],
+  [
+   "عرب نيوز: الحضور المتوقع لمؤتمر أبوظبي 2019",
+   "Arab News: expected attendance at Abu Dhabi 2019"
+  ],
+  [
+   "مجلس الطاقة العالمي: عرض المؤتمر ونتائج أبوظبي 2019 الإعلامية",
+   "World Energy Council: congress presentation and Abu Dhabi 2019 media results"
+  ],
+  [
+   "زاوية: عقد وزارة الطاقة السعودية للمشاركة في أبوظبي 2019",
+   "Zawya: Saudi Ministry of Energy contract for Abu Dhabi 2019"
+  ],
+  [
+   "زاوية: SENAAT راعٍ مستضيف مشارك لنسخة 2019",
+   "Zawya: SENAAT as co-host sponsor of the 2019 edition"
+  ],
+  [
+   "تغطية افتتاح مؤتمر أبوظبي 2019",
+   "Coverage of the Abu Dhabi 2019 opening"
+  ],
+  [
+   "مجلس الطاقة العالمي: اليوم الأول في أبوظبي 2019",
+   "World Energy Council: Abu Dhabi 2019 day 1"
+  ],
+  [
+   "الشرق الأوسط: حضور مؤتمر WPC في الرياض 2026",
+   "Asharq Al-Awsat: WPC Riyadh 2026 attendance"
+  ],
+  [
+   "Petroleum Economist: رعاة مؤتمر WPC 2026",
+   "Petroleum Economist: WPC 2026 sponsors"
   ]
  ],
  "html": [
@@ -875,10 +1211,6 @@
    "<b>Alongside the biggest names in energy</b>Having the CASHIN brand among the congress sponsors and exhibitors, next to Aramco, SABIC, ACWA, and the Ministry of Energy, reinforces its image as a trusted player in the sector."
   ],
   [
-   "<b>الخلاصة:</b> البلاتينية هي أقل باقة تتيح مقعدًا على الطاولة الوزارية ومقابلة للرئيس التنفيذي، وهما القناتان المباشرتان للوصول إلى الجهات التنظيمية. أما الجناح وحده فلا يحقق هذا الهدف، لأنه لا يشمل أي ظهور أو وصول خارج قاعة المعرض.",
-   "<b>Bottom line:</b> Platinum is the lowest package that includes a seat at the ministerial table and a CEO interview, the two direct channels to regulators. A booth on its own does not meet this goal, because it includes no visibility or access outside the exhibition hall."
-  ],
-  [
    "<b>كيف يُقاس هذا العائد بعد المؤتمر:</b> عدد الاجتماعات مع الجهات التنظيمية، والإشارات الإعلامية لكاشن، والمتابعات من قائمة الحضور، وأي مذكرات تفاهم أو مبادرات مشتركة تنتج عن المشاركة. التفاصيل المالية في القسمين <bdi>5</bdi> و<bdi>6</bdi>.",
    "<b>How this return is measured after the congress:</b> the number of meetings with regulators, media mentions of CASHIN, follow-ups from the attendee list, and any MoUs or joint initiatives that come out of participating. Financial details are in sections <bdi>5</bdi> and <bdi>6</bdi>."
   ],
@@ -905,10 +1237,6 @@
   [
    "تكلفة جناح كاشن <bdi>184</bdi> م² (ريال)",
    "Cost of CASHIN’s <bdi>184</bdi> m² booth (SAR)"
-  ],
-  [
-   "السعر المبكر — حتى <bdi>30</bdi> نوفمبر <bdi>2026</bdi>",
-   "Early-bird rate — until <bdi>30</bdi> November <bdi>2026</bdi>"
   ],
   [
    "الجناح المشار إليه في بيانات كاشن هو <bdi>#4330</bdi> بمساحة <bdi>184</bdi> م²، ولا يظهر بهذا الرقم في مخطط المعرض. رقم الجناح ومساحته وسعره النهائي بحاجة إلى تأكيد المنظّم.",
@@ -1081,6 +1409,214 @@
   [
    "<a href=\"https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html\" target=\"_blank\" rel=\"noopener\">PwC: المشاركة في مؤتمر <bdi>2024</bdi></a>",
    "<a href=\"https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html\" target=\"_blank\" rel=\"noopener\">PwC: participation in the <bdi>2024</bdi> congress</a>"
+  ],
+  [
+   "<b>الخلاصة:</b> الباقة الموصى بها هي «شريك المؤتمر»، أعلى فئات الرعاية. تتيح مقعدين على الطاولة الوزارية ومقعدين على طاولة الرؤساء التنفيذيين ومقابلة للرئيس التنفيذي، وأعلى ظهور للعلامة، وخصم <bdi>15%</bdi> على مساحة العرض. أما الجناح وحده فلا يحقق هذا الهدف، لأنه لا يشمل أي ظهور أو وصول خارج قاعة المعرض.",
+   "<b>Bottom line:</b> The recommended package is Congress Partner, the highest sponsorship tier. It includes two seats at the ministerial table, two at the CEO roundtable, a CEO interview, the strongest brand visibility, and a <bdi>15%</bdi> discount on exhibition space. A booth on its own does not meet this goal, because it includes no visibility or access outside the exhibition hall."
+  ],
+  [
+   "تجمع هذه الدراسة المنشور عن النسختين السابقتين (أبوظبي <bdi>2019</bdi> وروتردام <bdi>2024</bdi>)، وعن مؤتمر WPC للطاقة الذي أقيم في الرياض في أكتوبر <bdi>2026</bdi> بالمكان نفسه، لتوضيح نوعية الحضور والرعاة، والمخرجات الفعلية، وتكرار المشاركة، ومدى استفادة شركات تشبه كاشن.",
+   "This study brings together what has been published about the two previous editions (Abu Dhabi <bdi>2019</bdi> and Rotterdam <bdi>2024</bdi>) and about the WPC Energy Congress held at the same Riyadh venue in October <bdi>2026</bdi>. It covers the calibre of attendees and sponsors, actual outcomes, repeat participation, and how far companies similar to CASHIN have benefited."
+  ],
+  [
+   "أبوظبي، <bdi>9</bdi>–<bdi>12</bdi> سبتمبر <bdi>2019</bdi>",
+   "Abu Dhabi, <bdi>9</bdi>–<bdi>12</bdi> September <bdi>2019</bdi>"
+  ],
+  [
+   "أكثر من <bdi>15,000</bdi>",
+   "<bdi>15,000</bdi>+"
+  ],
+  [
+   "<b>المعرض</b>معرض على مساحة <bdi>35,000</bdi> م² بأكثر من <bdi>200</bdi> عارض حسب إعلان المنظمين، وتحدثت تغطية الافتتاح عن أكثر من <bdi>300</bdi> عارض.",
+   "<b>Exhibition</b>A <bdi>35,000</bdi> m² exhibition with more than <bdi>200</bdi> exhibitors according to the organisers; coverage of the opening reported more than <bdi>300</bdi>."
+  ],
+  [
+   "<b>الأثر الإعلامي</b>تصدّرت وسوم المؤتمر تويتر في كل أيامه، وحقق <bdi>178,000</bdi> ظهور عضوي على لينكدإن خلال أسبوع المؤتمر.",
+   "<b>Media impact</b>The congress hashtags trended on Twitter every day of the event, and it generated <bdi>178,000</bdi> organic LinkedIn impressions during congress week."
+  ],
+  [
+   "<b>الحضور السعودي</b>وقّعت وزارة الطاقة السعودية عقدًا مع اللجنة المنظمة لحضور كبير للمملكة في نسخة أبوظبي.",
+   "<b>Saudi presence</b>The Saudi Ministry of Energy signed a contract with the organising committee for a large Saudi presence at the Abu Dhabi edition."
+  ],
+  [
+   "<b>الرعاة</b>رعاة مستضيفون من الجهات الحكومية والصناعية المحلية، منها دائرة الطاقة في أبوظبي وشركة صناعات (SENAAT).",
+   "<b>Sponsors</b>Host sponsors came from local government and industry, including the Abu Dhabi Department of Energy and SENAAT."
+  ],
+  [
+   "مقارنة سعودية: مؤتمر WPC للطاقة، الرياض، <bdi>11</bdi>–<bdi>15</bdi> أكتوبر <bdi>2026</bdi>",
+   "Saudi benchmark: WPC Energy Congress, Riyadh, <bdi>11</bdi>–<bdi>15</bdi> October <bdi>2026</bdi>"
+  ],
+  [
+   "أكثر من <bdi>33,000</bdi>",
+   "<bdi>33,000</bdi>+"
+  ],
+  [
+   "<b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. كان الحضور المتوقع <bdi>25,000</bdi>، وتجاوزه الحضور الفعلي. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.",
+   "<b>Same venue, same audience</b>It was held at the same Riyadh Front venue as part of Riyadh Energy Week. Expected attendance was <bdi>25,000</bdi>, and actual attendance exceeded it. Its sponsors included SABIC, Saudi Energy, GASCO, Shell, Baker Hughes, Halliburton and TAQA."
+  ],
+  [
+   "<b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب حضورًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.",
+   "<b>What this means for CASHIN</b>Energy congresses in Riyadh draw more attendees than expected, and most WPC sponsors are also reserved on the WEC 2027 floor plan, so the same target audience will be there."
+  ],
+  [
+   "أبوظبي <bdi>2019</bdi>",
+   "Abu Dhabi <bdi>2019</bdi>"
+  ],
+  [
+   "<bdi>15,000+</bdi> (معلن مسبقًا)",
+   "<bdi>15,000+</bdi> (announced)"
+  ],
+  [
+   "<bdi>35,000</bdi> م²",
+   "<bdi>35,000</bdi> m²"
+  ],
+  [
+   "روتردام <bdi>2024</bdi>",
+   "Rotterdam <bdi>2024</bdi>"
+  ],
+  [
+   "نحو <bdi>18,000</bdi>",
+   "About <bdi>18,000</bdi>"
+  ],
+  [
+   "نحو <bdi>70</bdi>",
+   "About <bdi>70</bdi>"
+  ],
+  [
+   "نحو <bdi>100</bdi>",
+   "About <bdi>100</bdi>"
+  ],
+  [
+   "<bdi>30,000</bdi> م²",
+   "<bdi>30,000</bdi> m²"
+  ],
+  [
+   "الرياض <bdi>2027</bdi> (المستهدف)",
+   "Riyadh <bdi>2027</bdi> (target)"
+  ],
+  [
+   "WPC الرياض <bdi>2026</bdi> (للمقارنة)",
+   "WPC Riyadh <bdi>2026</bdi> (benchmark)"
+  ],
+  [
+   "<bdi>50,000</bdi> م²",
+   "<bdi>50,000</bdi> m²"
+  ],
+  [
+   "الرياض <bdi>2027</bdi>",
+   "Riyadh <bdi>2027</bdi>"
+  ],
+  [
+   "مستضيف مشارك، وجناح مؤكد <bdi>1,000</bdi> م²",
+   "Co-host, with a confirmed <bdi>1,000</bdi> m² pavilion"
+  ],
+  [
+   "محجوز مبدئيًا <bdi>552</bdi> م²",
+   "Provisionally reserved, <bdi>552</bdi> m²"
+  ],
+  [
+   "<b>المخرجات المنشورة</b>تركز المواد المنشورة عن النسخ السابقة على الحضور والجلسات والتغطية الإعلامية، مثل إطلاق سيناريوهات الطاقة العالمية في أبوظبي <bdi>2019</bdi>. لا توجد أرقام منشورة عن صفقات أو شراكات وقّعها العارضون.",
+   "<b>Published outcomes</b>Published material on previous editions focuses on attendance, sessions and media coverage, such as the launch of the World Energy Scenarios in Abu Dhabi <bdi>2019</bdi>. No figures have been published on deals or partnerships signed by exhibitors."
+  ],
+  [
+   "<b>تجربة الرعاة</b>استثمرت PwC رعايتها البلاتينية في <bdi>2024</bdi> بالحضور على المنصة وفي المعرض وفي فعاليات جانبية طوال الأيام الأربعة، مع جناح خاص لاستقبال اللقاءات والجلسات.",
+   "<b>Sponsor experience</b>PwC used its <bdi>2024</bdi> Platinum sponsorship to appear on stage, at the exhibition and at side events across all four days, with its own space for meetings and sessions."
+  ],
+  [
+   "<b>شركات مشابهة لكاشن</b>لم نجد في المصادر المنشورة تجربة موثقة لشركة تقنية مالية أو تقنية لمحطات الوقود في النسخ السابقة. الرعاة الظاهرون شركات طاقة كبرى وجهات حكومية وشركات استشارية، فكاشن ستكون من القلة في فئتها.",
+   "<b>Companies similar to CASHIN</b>Published sources show no documented experience of a fintech or fuel-station technology company at previous editions. Visible sponsors are major energy companies, government bodies and consultancies, so CASHIN would be one of very few in its category."
+  ],
+  [
+   "<b>المطلوب من المنظم</b>تقرير ما بعد الحدث لنسخة روتردام <bdi>2024</bdi> (Post-show report)، وقوائم الرعاة والعارضين السابقين، ونتائج قياس رضا العارضين، لاستكمال الدراسة قبل القرار.",
+   "<b>To request from the organiser</b>The post-show report for Rotterdam <bdi>2024</bdi>, past sponsor and exhibitor lists, and exhibitor satisfaction results, to complete the study before the decision."
+  ],
+  [
+   "السعر المبكر — انتهى في <bdi>30</bdi> نوفمبر <bdi>2026</bdi>",
+   "Early-bird rate — ended <bdi>30</bdi> November <bdi>2026</bdi>"
+  ],
+  [
+   "انتهى عرض السعر المبكر للجناح في <bdi>30</bdi> نوفمبر <bdi>2026</bdi>، ويمكننا مخاطبة المنظم لطلب تمديده.",
+   "The early-bird booth rate ended on <bdi>30</bdi> November <bdi>2026</bdi>; we can contact the organiser to request an extension."
+  ],
+  [
+   "تحصل باقة «شريك المؤتمر» على خصم <bdi>15%</bdi> على مساحة العرض. يقارن الجدول المساحة المقترحة بمساحات بديلة، بالسعر العادي بعد الخصم.",
+   "The Congress Partner package gets a <bdi>15%</bdi> discount on exhibition space. The table compares the proposed space with alternatives, at the standard rate after the discount."
+  ],
+  [
+   "<bdi>150</bdi> م²",
+   "<bdi>150</bdi> m²"
+  ],
+  [
+   "<bdi>184</bdi> م²",
+   "<bdi>184</bdi> m²"
+  ],
+  [
+   "إذا وافق المنظم على تمديد السعر المبكر، تنخفض تكلفة <bdi>184</bdi> م² بعد الخصم إلى <bdi>472,133</bdi> ريال.",
+   "If the organiser agrees to extend the early-bird rate, the cost of <bdi>184</bdi> m² after the discount falls to SAR <bdi>472,133</bdi>."
+  ],
+  [
+   "جناح <bdi>184</bdi> م² بعد خصم <bdi>15%</bdi>",
+   "<bdi>184</bdi> m² booth after <bdi>15%</bdi> discount"
+  ],
+  [
+   "<b>التفاوض:</b> يمكن التفاوض مع المنظم للحصول على مزايا إضافية ضمن باقة الشريك.",
+   "<b>Negotiation:</b> We can negotiate with the organiser for additional benefits within the Partner package."
+  ],
+  [
+   "يناير <bdi>2027</bdi>",
+   "January <bdi>2027</bdi>"
+  ],
+  [
+   "<bdi>26</bdi>–<bdi>29</bdi> أبريل <bdi>2027</bdi>",
+   "<bdi>26</bdi>–<bdi>29</bdi> April <bdi>2027</bdi>"
+  ],
+  [
+   "نهاية <bdi>2027</bdi>",
+   "Late <bdi>2027</bdi>"
+  ],
+  [
+   "رعاية ملعب أرامكو (عقد <bdi>3</bdi> سنوات)",
+   "Aramco Stadium sponsorship (<bdi>3</bdi>-year contract)"
+  ],
+  [
+   "<b>تركّز في بداية <bdi>2027</bdi></b>فعالية كاشن في يناير ومؤتمر WEC في أبريل يفصل بينهما نحو ثلاثة أشهر. نوصي بأن تمهّد الفعالية للمؤتمر، بالإعلان عن المشاركة وإطلاق رسائل كاشن، ليكونا حملة واحدة متصلة بدل مبادرتين منفصلتين.",
+   "<b>Concentration in early <bdi>2027</bdi></b>The CASHIN Event in January and WEC in April are about three months apart. We recommend the event pave the way for the congress, announcing the participation and launching CASHIN’s messages, so the two work as one connected campaign rather than two separate initiatives."
+  ],
+  [
+   "<b>حضور مستمر</b>رعاية ملعب أرامكو تضمن ظهورًا ثابتًا لكاشن طوال <bdi>2027</bdi>–<bdi>2029</bdi>، وتملأ الفترات بين المبادرات الكبرى.",
+   "<b>Continuous presence</b>The Aramco Stadium sponsorship keeps CASHIN visible throughout <bdi>2027</bdi>–<bdi>2029</bdi> and fills the gaps between major initiatives."
+  ],
+  [
+   "<b><bdi>2028</bdi> و<bdi>2029</bdi></b>لا توجد مبادرات كبرى مخططة لهما حتى الآن. نقترح توزيع المبادرات الجديدة عليهما بدل إضافتها إلى <bdi>2027</bdi>.",
+   "<b><bdi>2028</bdi> and <bdi>2029</bdi></b>No major initiatives are planned for these years yet. We suggest placing new initiatives there rather than adding them to <bdi>2027</bdi>."
+  ],
+  [
+   "<bdi>5+</bdi> اجتماعات تنظيمية، و<bdi>20–30</bdi> اجتماعًا مؤهلًا، و<bdi>1–3</bdi> مذكرات تفاهم",
+   "<bdi>5+</bdi> regulator meetings, <bdi>20–30</bdi> qualified meetings, <bdi>1–3</bdi> MoUs"
+  ],
+  [
+   "الموافقة على المشاركة في WEC 2027 بباقة «شريك المؤتمر» مع جناح العرض، بتكلفة إجمالية <bdi>4,289,580</bdi> ريال، على أن يُستكمل قبل التوقيع ما يلي:",
+   "Approve participation in WEC 2027 with the Congress Partner package and an exhibition booth, at a total cost of SAR <bdi>4,289,580</bdi>, subject to completing the following before signing:"
+  ],
+  [
+   "<b>تأكيد الجناح</b>رقم الجناح ومساحته وسعره النهائي مع المنظم، وحسم المساحة المناسبة.",
+   "<b>Confirm the booth</b>Confirm the booth number, size and final price with the organiser, and settle on the right size."
+  ],
+  [
+   "<b>التفاوض</b>طلب تمديد السعر المبكر، والتفاوض على مزايا إضافية ضمن باقة الشريك.",
+   "<b>Negotiate</b>Request an extension of the early-bird rate and negotiate additional benefits within the Partner package."
+  ],
+  [
+   "<b>استكمال الدراسة</b>طلب تقرير ما بعد الحدث لنسخة <bdi>2024</bdi> وقوائم الرعاة السابقين من المنظم.",
+   "<b>Complete the study</b>Request the <bdi>2024</bdi> post-show report and past sponsor lists from the organiser."
+  ],
+  [
+   "<b>الربط بالتقويم</b>اعتماد المؤتمر ضمن تقويم <bdi>2027</bdi>–<bdi>2029</bdi>، وربطه بفعالية كاشن في يناير كحملة واحدة.",
+   "<b>Link to the calendar</b>Adopt the congress within the <bdi>2027</bdi>–<bdi>2029</bdi> calendar and link it to the January CASHIN Event as one campaign."
+  ],
+  [
+   "<b>القياس</b>متابعة النتائج مقابل المستهدفات بعد <bdi>30</bdi> يومًا ثم بعد <bdi>6</bdi> و<bdi>12</bdi> شهرًا من المؤتمر.",
+   "<b>Measure</b>Track results against targets at <bdi>30</bdi> days, then <bdi>6</bdi> and <bdi>12</bdi> months after the congress."
   ]
  ],
  "patterns": [

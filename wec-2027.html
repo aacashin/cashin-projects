@@ -161,6 +161,21 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
   thead th, .fact, .chip, .confirm{-webkit-print-color-adjust:exact; print-color-adjust:exact}
   section{break-inside:avoid}
 }
+.gantt{background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px; margin-top:16px; overflow-x:auto}
+.g-row{display:grid; grid-template-columns:200px 1fr; align-items:center; gap:12px; min-width:620px; padding:6px 0}
+.g-row + .g-row{border-top:1px solid var(--border2)}
+.g-head{padding:2px 0}
+.g-label{font-size:15px; color:var(--text); font-weight:500}
+.g-track{display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:4px}
+.g-year{text-align:center; font-weight:700; color:var(--text); font-size:15px}
+.g-q{text-align:center; font-size:12px; color:var(--muted)}
+.g-bar{height:16px; border-radius:6px}
+.g-bar.ev{background:var(--blue)}
+.g-bar.wec{background:var(--navy)}
+:root[data-theme="dark"] .g-bar.wec{background:#5B8DEF}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-bar.wec{background:#5B8DEF}}
+.g-bar.rec{background:transparent; border:2px dashed var(--teal)}
+.g-bar.stad{background:var(--teal); opacity:.55}
 </style>
 </head>
 <body>
@@ -200,12 +215,12 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
 <tr><td class="tier">البرونزية</td><td>—</td><td>—</td><td>الشعار في مواقع المؤتمر ومواده، وإعلان رعاية واحد</td><td class="num"><bdi>646,875</bdi></td></tr>
 <tr><td class="tier">الفضية</td><td>فرصة تحدث واحدة</td><td>غرفة اجتماعات مشتركة</td><td>مواقع الشعار نفسها، وإعلان رعاية واحد</td><td class="num"><bdi>1,078,125</bdi></td></tr>
 <tr><td class="tier">الذهبية</td><td>فرصتا تحدث</td><td>غرفة اجتماعات خاصة</td><td>إضافة الأعلام الخارجية، و3 إعلانات ورسالة بريدية للحضور</td><td class="num"><bdi>1,509,375</bdi></td></tr>
-<tr class="top"><td class="tier">البلاتينية</td><td>فرصتا تحدث + مقابلة أو جلسة حوار للرئيس التنفيذي</td><td>مقعد على الطاولة الوزارية + مقعد على طاولة الرؤساء التنفيذيين + غرفة خاصة</td><td>إضافة الجدار المقابل لقاعة 8A وعمود عرض حصري</td><td class="num"><bdi>2,156,250</bdi></td></tr>
+<tr><td class="tier">البلاتينية</td><td>فرصتا تحدث + مقابلة أو جلسة حوار للرئيس التنفيذي</td><td>مقعد على الطاولة الوزارية + مقعد على طاولة الرؤساء التنفيذيين + غرفة خاصة</td><td>إضافة الجدار المقابل لقاعة 8A وعمود عرض حصري</td><td class="num"><bdi>2,156,250</bdi></td></tr>
 <tr class="top"><td class="tier">شريك المؤتمر</td><td>فرصتا تحدث + مقابلة أو جلسة حوار للرئيس التنفيذي</td><td>مقعدان على الطاولة الوزارية + مقعدان على طاولة الرؤساء التنفيذيين + غرفة خاصة</td><td>أعلى ظهور: 6 إعلانات، و3 رسائل، وعمودان حصريان</td><td class="num"><bdi>3,750,000</bdi></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="confirm" style="margin-top:14px"><b>الخلاصة:</b> البلاتينية هي أقل باقة تتيح مقعدًا على الطاولة الوزارية ومقابلة للرئيس التنفيذي، وهما القناتان المباشرتان للوصول إلى الجهات التنظيمية. أما الجناح وحده فلا يحقق هذا الهدف، لأنه لا يشمل أي ظهور أو وصول خارج قاعة المعرض.</p>
+    <p class="confirm" style="margin-top:14px"><b>الخلاصة:</b> الباقة الموصى بها هي «شريك المؤتمر»، أعلى فئات الرعاية. تتيح مقعدين على الطاولة الوزارية ومقعدين على طاولة الرؤساء التنفيذيين ومقابلة للرئيس التنفيذي، وأعلى ظهور للعلامة، وخصم <bdi>15%</bdi> على مساحة العرض. أما الجناح وحده فلا يحقق هذا الهدف، لأنه لا يشمل أي ظهور أو وصول خارج قاعة المعرض.</p>
     <p class="note"><b>كيف يُقاس هذا العائد بعد المؤتمر:</b> عدد الاجتماعات مع الجهات التنظيمية، والإشارات الإعلامية لكاشن، والمتابعات من قائمة الحضور، وأي مذكرات تفاهم أو مبادرات مشتركة تنتج عن المشاركة. التفاصيل المالية في القسمين <bdi>5</bdi> و<bdi>6</bdi>.</p>
   </section>
 
@@ -234,11 +249,13 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
   </section>
 
 <section id="previous">
-    <h2>عن المؤتمر ونسخته السابقة</h2>
+    <h2>دراسة النسخ السابقة من المؤتمر</h2>
+    <p>تجمع هذه الدراسة المنشور عن النسختين السابقتين (أبوظبي <bdi>2019</bdi> وروتردام <bdi>2024</bdi>)، وعن مؤتمر WPC للطاقة الذي أقيم في الرياض في أكتوبر <bdi>2026</bdi> بالمكان نفسه، لتوضيح نوعية الحضور والرعاة، والمخرجات الفعلية، وتكرار المشاركة، ومدى استفادة شركات تشبه كاشن.</p>
     <div class="points">
       <div class="point"><b>المستضيفون</b>يستضيف المؤتمر مجلس الطاقة العالمي ووزارة الطاقة السعودية، أي أن الجهة التنظيمية الأولى لقطاع المحطات هي المستضيف المشارك للفعالية.</div>
       <div class="point"><b>تاريخ المؤتمر</b>هذه النسخة <bdi>27</bdi> من مؤتمر يُعقد كل سنتين منذ أكثر من <bdi>100</bdi> عام، وشعارها «إلهام التحولات وتحقيق الانتقال» (<bdi>Inspiring Transformations, Delivering Transitions</bdi>).</div>
     </div>
+    <h3 class="subh">أبوظبي، <bdi>9</bdi>–<bdi>12</bdi> سبتمبر <bdi>2019</bdi></h3><div class="booth"><div class="cell"><small>المشاركون</small><strong>أكثر من <bdi>15,000</bdi></strong><span>الحضور المعلن قبل المؤتمر</span></div><div class="cell"><small>المندوبون</small><strong><bdi>4,000</bdi></strong><span>مندوب في المؤتمر</span></div><div class="cell"><small>الوزراء</small><strong><bdi>66</bdi></strong><span>وزيرًا</span></div></div><div class="points"><div class="point"><b>المعرض</b>معرض على مساحة <bdi>35,000</bdi> م² بأكثر من <bdi>200</bdi> عارض حسب إعلان المنظمين، وتحدثت تغطية الافتتاح عن أكثر من <bdi>300</bdi> عارض.</div><div class="point"><b>الأثر الإعلامي</b>تصدّرت وسوم المؤتمر تويتر في كل أيامه، وحقق <bdi>178,000</bdi> ظهور عضوي على لينكدإن خلال أسبوع المؤتمر.</div><div class="point"><b>الحضور السعودي</b>وقّعت وزارة الطاقة السعودية عقدًا مع اللجنة المنظمة لحضور كبير للمملكة في نسخة أبوظبي.</div><div class="point"><b>الرعاة</b>رعاة مستضيفون من الجهات الحكومية والصناعية المحلية، منها دائرة الطاقة في أبوظبي وشركة صناعات (SENAAT).</div></div>
     <h3 class="subh">النسخة السابقة: روتردام، <bdi>22</bdi>–<bdi>25</bdi> أبريل <bdi>2024</bdi></h3>
     <div class="booth">
       <div class="cell"><small>المشاركون</small><strong>نحو <bdi>18,000</bdi></strong><span>إجمالي الحضور</span></div>
@@ -257,6 +274,19 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       </table>
     </div>
     <p class="confirm" style="margin-top:14px"><b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية فقط: البلاتينية والذهبية والفضية والبرونزية، و«شريك المؤتمر» فئة جديدة في نسخة الرياض. واختارت أرامكو ووزارة الطاقة الفئة البلاتينية، وهي في نسخة <bdi>2027</bdi> أقل باقة تتيح مقعدًا على الطاولة الوزارية.</p>
+    <h3 class="subh">مقارنة سعودية: مؤتمر WPC للطاقة، الرياض، <bdi>11</bdi>–<bdi>15</bdi> أكتوبر <bdi>2026</bdi></h3><div class="booth"><div class="cell"><small>الزوار</small><strong>أكثر من <bdi>33,000</bdi></strong><span>أعلى حضور في تاريخ المؤتمر</span></div><div class="cell"><small>الدول</small><strong><bdi>135</bdi></strong><span>دولة مشاركة</span></div><div class="cell"><small>الإعلام</small><strong><bdi>489</bdi></strong><span>ممثلًا إعلاميًا</span></div></div><div class="points"><div class="point"><b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. كان الحضور المتوقع <bdi>25,000</bdi>، وتجاوزه الحضور الفعلي. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.</div><div class="point"><b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب حضورًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.</div></div>
+    <h3 class="subh">مقارنة النسخ</h3><div class="table-scroll"><table><thead><tr><th>النسخة</th><th>الحضور</th><th>الوزراء</th><th>العارضون</th><th>مساحة المعرض</th></tr></thead><tbody>
+<tr><td class="tier">أبوظبي <bdi>2019</bdi></td><td><bdi>15,000+</bdi> (معلن مسبقًا)</td><td class="num"><bdi>66</bdi></td><td class="num"><bdi>200+</bdi></td><td><bdi>35,000</bdi> م²</td></tr>
+<tr><td class="tier">روتردام <bdi>2024</bdi></td><td>نحو <bdi>18,000</bdi></td><td>نحو <bdi>70</bdi></td><td>نحو <bdi>100</bdi></td><td><bdi>30,000</bdi> م²</td></tr>
+<tr><td class="tier">الرياض <bdi>2027</bdi> (المستهدف)</td><td class="num"><bdi>18,000+</bdi></td><td class="num"><bdi>100+</bdi></td><td>—</td><td>—</td></tr>
+<tr><td class="tier">WPC الرياض <bdi>2026</bdi> (للمقارنة)</td><td class="num"><bdi>33,000+</bdi></td><td>—</td><td>—</td><td><bdi>50,000</bdi> م²</td></tr>
+</tbody></table></div>
+    <h3 class="subh">تكرار المشاركة</h3><div class="table-scroll"><table><thead><tr><th>الجهة</th><th>أبوظبي <bdi>2019</bdi></th><th>روتردام <bdi>2024</bdi></th><th>الرياض <bdi>2027</bdi></th></tr></thead><tbody>
+<tr><td class="tier">وزارة الطاقة السعودية</td><td>حضور كبير بعقد مع المنظمين</td><td>راعٍ بلاتيني</td><td>مستضيف مشارك، وجناح مؤكد <bdi>1,000</bdi> م²</td></tr>
+<tr><td class="tier">أرامكو السعودية</td><td class="dim">غير متوفر</td><td>راعٍ بلاتيني</td><td>محجوز مبدئيًا <bdi>552</bdi> م²</td></tr>
+<tr><td class="tier">PwC</td><td class="dim">غير متوفر</td><td>راعٍ بلاتيني</td><td class="dim">غير ظاهر في المخطط</td></tr>
+</tbody></table></div><p class="note" style="margin-top:12px">قوائم الرعاة والعارضين الكاملة للنسخ السابقة غير منشورة، لذلك لا يمكن حساب نسبة تكرار دقيقة. الجهات السعودية الكبرى عادت في كل نسخة، وتوسّع حضورها مع انتقال المؤتمر إلى الرياض.</p>
+    <h3 class="subh">المخرجات الفعلية ومدى استفادة شركات مشابهة لكاشن</h3><div class="points"><div class="point"><b>المخرجات المنشورة</b>تركز المواد المنشورة عن النسخ السابقة على الحضور والجلسات والتغطية الإعلامية، مثل إطلاق سيناريوهات الطاقة العالمية في أبوظبي <bdi>2019</bdi>. لا توجد أرقام منشورة عن صفقات أو شراكات وقّعها العارضون.</div><div class="point"><b>تجربة الرعاة</b>استثمرت PwC رعايتها البلاتينية في <bdi>2024</bdi> بالحضور على المنصة وفي المعرض وفي فعاليات جانبية طوال الأيام الأربعة، مع جناح خاص لاستقبال اللقاءات والجلسات.</div><div class="point"><b>شركات مشابهة لكاشن</b>لم نجد في المصادر المنشورة تجربة موثقة لشركة تقنية مالية أو تقنية لمحطات الوقود في النسخ السابقة. الرعاة الظاهرون شركات طاقة كبرى وجهات حكومية وشركات استشارية، فكاشن ستكون من القلة في فئتها.</div><div class="point"><b>المطلوب من المنظم</b>تقرير ما بعد الحدث لنسخة روتردام <bdi>2024</bdi> (Post-show report)، وقوائم الرعاة والعارضين السابقين، ونتائج قياس رضا العارضين، لاستكمال الدراسة قبل القرار.</div></div>
 </section>
 
   <section id="packages">
@@ -301,12 +331,19 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <table>
         <thead><tr><th>الفئة</th><th>سعر المتر (ريال)</th><th>سعر المتر (دولار)</th><th>تكلفة جناح كاشن <bdi>184</bdi> م² (ريال)</th></tr></thead>
         <tbody>
-          <tr class="top"><td class="tier">السعر المبكر — حتى <bdi>30</bdi> نوفمبر <bdi>2026</bdi></td><td class="num"><bdi>3,018.75</bdi></td><td class="usd"><bdi>805</bdi></td><td class="num"><bdi>555,450</bdi></td></tr>
+          <tr><td class="tier">السعر المبكر — انتهى في <bdi>30</bdi> نوفمبر <bdi>2026</bdi></td><td class="num"><bdi>3,018.75</bdi></td><td class="usd"><bdi>805</bdi></td><td class="num"><bdi>555,450</bdi></td></tr>
           <tr><td class="tier">السعر العادي</td><td class="num"><bdi>3,450</bdi></td><td class="usd"><bdi>920</bdi></td><td class="num"><bdi>634,800</bdi></td></tr>
         </tbody>
       </table>
     </div>
     <p class="confirm" style="margin-top:14px">الجناح المشار إليه في بيانات كاشن هو <bdi>#4330</bdi> بمساحة <bdi>184</bdi> م²، ولا يظهر بهذا الرقم في مخطط المعرض. رقم الجناح ومساحته وسعره النهائي بحاجة إلى تأكيد المنظّم.</p>
+    <p class="note" style="margin-top:12px">انتهى عرض السعر المبكر للجناح في <bdi>30</bdi> نوفمبر <bdi>2026</bdi>، ويمكننا مخاطبة المنظم لطلب تمديده.</p>
+    <h3 class="subh">مراجعة المساحة المقترحة</h3><p>تحصل باقة «شريك المؤتمر» على خصم <bdi>15%</bdi> على مساحة العرض. يقارن الجدول المساحة المقترحة بمساحات بديلة، بالسعر العادي بعد الخصم.</p><div class="table-scroll"><table><thead><tr><th>المساحة</th><th>للمقارنة</th><th>تكلفة المساحة بعد الخصم (ريال)</th><th>الإجمالي مع باقة الشريك (ريال)</th></tr></thead><tbody>
+<tr><td class="tier"><bdi>100</bdi> م²</td><td>مثل جناح ساسكو</td><td class="num"><bdi>293,250</bdi></td><td class="num"><bdi>4,043,250</bdi></td></tr>
+<tr><td class="tier"><bdi>150</bdi> م²</td><td>—</td><td class="num"><bdi>439,875</bdi></td><td class="num"><bdi>4,189,875</bdi></td></tr>
+<tr class="top"><td class="tier"><bdi>184</bdi> م²</td><td>المساحة المشار إليها لكاشن</td><td class="num"><bdi>539,580</bdi></td><td class="num"><bdi>4,289,580</bdi></td></tr>
+<tr><td class="tier"><bdi>213.75</bdi> م²</td><td>مثل جناح شل</td><td class="num"><bdi>626,822</bdi></td><td class="num"><bdi>4,376,822</bdi></td></tr>
+</tbody></table></div><p class="note" style="margin-top:12px">إذا وافق المنظم على تمديد السعر المبكر، تنخفض تكلفة <bdi>184</bdi> م² بعد الخصم إلى <bdi>472,133</bdi> ريال.</p>
   </section>
 
   <section id="fuel">
@@ -457,10 +494,10 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
         <select id="tier">
           <option value="booth">جناح فقط</option>
           <option value="bronze">البرونزية</option>
-          <option value="silver" selected>الفضية</option>
+          <option value="silver">الفضية</option>
           <option value="gold">الذهبية</option>
           <option value="platinum">البلاتينية</option>
-          <option value="partner">شريك المؤتمر</option>
+          <option value="partner" selected>شريك المؤتمر</option>
         </select></label>
       <div class="out">
         <div class="cell key"><small>الحضور</small><strong id="b-pass">—</strong><span id="b-passv">—</span></div>
@@ -476,6 +513,45 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <p class="note" style="margin-top:12px">قيمة التصريح <bdi>14,625</bdi> ريال (<bdi>3,900</bdi> دولار، سعر الحضور العادي في كتيّب المؤتمر)، وتُحتسب قيمة فعلية إذا كانت كاشن ستحضر في كل الأحوال. الجمهور المتوقع أكثر من <bdi>18,000</bdi> مشارك من <bdi>150</bdi> دولة، منهم أكثر من <bdi>100</bdi> وزير. مزايا الجناح الفردي من غير رعاية غير مفصّلة في الكتيّبات.</p>
   </section>
 
+  <section id="total">
+    <h2><span class="n">7</span>التكلفة الإجمالية للمشاركة</h2>
+    <div class="booth"><div class="cell"><small>باقة شريك المؤتمر</small><strong><bdi>3,750,000</bdi></strong><span>ريال، شاملة الضريبة</span></div><div class="cell"><small>جناح <bdi>184</bdi> م² بعد خصم <bdi>15%</bdi></small><strong><bdi>539,580</bdi></strong><span>ريال، بالسعر العادي</span></div><div class="cell key"><small>الإجمالي</small><strong><bdi>4,289,580</bdi></strong><span>ريال</span></div></div>
+    <p class="note">لا يشمل الإجمالي تصميم الجناح وتنفيذه والمطبوعات والفريق.</p>
+    <p class="confirm"><b>التفاوض:</b> يمكن التفاوض مع المنظم للحصول على مزايا إضافية ضمن باقة الشريك.</p>
+  </section>
+
+  <section id="calendar">
+    <h2><span class="n">8</span>تقويم التسويق والفعاليات <bdi>2027</bdi>–<bdi>2029</bdi></h2>
+    <p>توزيع المبادرات الكبرى على السنوات الثلاث القادمة، حتى لا تتركز في فترة واحدة ويستمر حضور كاشن.</p>
+    <div class="table-scroll"><table><thead><tr><th>الفترة</th><th>المبادرة</th><th>النوع</th><th>الحالة</th></tr></thead><tbody>
+<tr><td class="tier">يناير <bdi>2027</bdi></td><td>فعالية كاشن</td><td>فعالية خاصة</td><td>مخطط لها</td></tr>
+<tr><td class="tier"><bdi>26</bdi>–<bdi>29</bdi> أبريل <bdi>2027</bdi></td><td>مؤتمر WEC 2027</td><td>مؤتمر دولي</td><td>بانتظار القرار</td></tr>
+<tr><td class="tier">نهاية <bdi>2027</bdi></td><td>حلقة «يوم مع عمر الرماح» مع صفر لواحد</td><td>محتوى إعلامي</td><td>توصية</td></tr>
+<tr><td class="tier"><bdi>2027</bdi>–<bdi>2029</bdi></td><td>رعاية ملعب أرامكو (عقد <bdi>3</bdi> سنوات)</td><td>رعاية مستمرة</td><td>تاريخ البدء يُحدد لاحقًا</td></tr>
+</tbody></table></div>
+    <div class="gantt"><div class="g-row g-head"><div class="g-label"></div><div class="g-track"><span class="g-year" style="grid-column:1 / span 4">2027</span><span class="g-year" style="grid-column:5 / span 4">2028</span><span class="g-year" style="grid-column:9 / span 4">2029</span></div></div><div class="g-row g-head"><div class="g-label"></div><div class="g-track"><span class="g-q">Q1</span><span class="g-q">Q2</span><span class="g-q">Q3</span><span class="g-q">Q4</span><span class="g-q">Q1</span><span class="g-q">Q2</span><span class="g-q">Q3</span><span class="g-q">Q4</span><span class="g-q">Q1</span><span class="g-q">Q2</span><span class="g-q">Q3</span><span class="g-q">Q4</span></div></div><div class="g-row"><div class="g-label">فعالية كاشن</div><div class="g-track"><span class="g-bar ev" style="grid-column:1 / span 1"></span></div></div><div class="g-row"><div class="g-label">مؤتمر WEC 2027</div><div class="g-track"><span class="g-bar wec" style="grid-column:2 / span 1"></span></div></div><div class="g-row"><div class="g-label">حلقة صفر لواحد (توصية)</div><div class="g-track"><span class="g-bar rec" style="grid-column:4 / span 1"></span></div></div><div class="g-row"><div class="g-label">رعاية ملعب أرامكو</div><div class="g-track"><span class="g-bar stad" style="grid-column:1 / span 12"></span></div></div></div>
+    <p class="note" style="margin-top:8px">خط رعاية الملعب في الشكل تقريبي، لأن تاريخ بدء العقد لم يُحدد بعد.</p>
+    <div class="points"><div class="point"><b>تركّز في بداية <bdi>2027</bdi></b>فعالية كاشن في يناير ومؤتمر WEC في أبريل يفصل بينهما نحو ثلاثة أشهر. نوصي بأن تمهّد الفعالية للمؤتمر، بالإعلان عن المشاركة وإطلاق رسائل كاشن، ليكونا حملة واحدة متصلة بدل مبادرتين منفصلتين.</div><div class="point"><b>حضور مستمر</b>رعاية ملعب أرامكو تضمن ظهورًا ثابتًا لكاشن طوال <bdi>2027</bdi>–<bdi>2029</bdi>، وتملأ الفترات بين المبادرات الكبرى.</div><div class="point"><b><bdi>2028</bdi> و<bdi>2029</bdi></b>لا توجد مبادرات كبرى مخططة لهما حتى الآن. نقترح توزيع المبادرات الجديدة عليهما بدل إضافتها إلى <bdi>2027</bdi>.</div></div>
+  </section>
+
+  <section id="framework">
+    <h2><span class="n">9</span>الإطار الاستراتيجي متعدد السنوات</h2>
+    <p>لكل مبادرة أولوية وهدف وميزانية ومخرجات مستهدفة، حتى تُقاس كل مبادرة بما وُضعت له.</p>
+    <div class="table-scroll"><table><thead><tr><th>المبادرة</th><th>الأولوية</th><th>الهدف</th><th>الميزانية (ريال)</th><th>المخرجات المستهدفة</th></tr></thead><tbody>
+<tr><td class="tier">مؤتمر WEC 2027</td><td>عالية</td><td>الوصول للجهات التنظيمية وصنّاع القرار في الطاقة</td><td class="num"><bdi>4,289,580</bdi></td><td><bdi>5+</bdi> اجتماعات تنظيمية، و<bdi>20–30</bdi> اجتماعًا مؤهلًا، و<bdi>1–3</bdi> مذكرات تفاهم</td></tr>
+<tr><td class="tier">رعاية ملعب أرامكو</td><td>عالية</td><td>حضور مستمر للعلامة لدى الجمهور الواسع</td><td class="dim">تُحدد لاحقًا</td><td>مؤشرات الظهور والوعي بالعلامة سنويًا</td></tr>
+<tr><td class="tier">فعالية كاشن</td><td>متوسطة</td><td>تعزيز العلاقة مع العملاء والشركاء، والتمهيد للمؤتمر</td><td class="dim">تُحدد لاحقًا</td><td>حضور العملاء، والفرص البيعية بعد الفعالية</td></tr>
+<tr><td class="tier">حلقة صفر لواحد</td><td>متوسطة</td><td>قصة كاشن وقيادتها للجمهور الأوسع</td><td class="dim">تُحدد لاحقًا</td><td>المشاهدات والتفاعل</td></tr>
+</tbody></table></div>
+    <p class="note" style="margin-top:12px">الأولويات والمخرجات مقترحة للنقاش، والميزانيات غير المحددة تُستكمل مع الإدارة.</p>
+  </section>
+
+  <section id="recommendation" class="summary">
+    <h2><span class="n">10</span>التوصية</h2>
+    <p class="lead">الموافقة على المشاركة في WEC 2027 بباقة «شريك المؤتمر» مع جناح العرض، بتكلفة إجمالية <bdi>4,289,580</bdi> ريال، على أن يُستكمل قبل التوقيع ما يلي:</p>
+    <div class="points"><div class="point"><b>تأكيد الجناح</b>رقم الجناح ومساحته وسعره النهائي مع المنظم، وحسم المساحة المناسبة.</div><div class="point"><b>التفاوض</b>طلب تمديد السعر المبكر، والتفاوض على مزايا إضافية ضمن باقة الشريك.</div><div class="point"><b>استكمال الدراسة</b>طلب تقرير ما بعد الحدث لنسخة <bdi>2024</bdi> وقوائم الرعاة السابقين من المنظم.</div><div class="point"><b>الربط بالتقويم</b>اعتماد المؤتمر ضمن تقويم <bdi>2027</bdi>–<bdi>2029</bdi>، وربطه بفعالية كاشن في يناير كحملة واحدة.</div><div class="point"><b>القياس</b>متابعة النتائج مقابل المستهدفات بعد <bdi>30</bdi> يومًا ثم بعد <bdi>6</bdi> و<bdi>12</bdi> شهرًا من المؤتمر.</div></div>
+  </section>
+
   <section class="sources" id="sources">
     <h2>المصادر</h2>
     <ul>
@@ -486,6 +562,15 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
       <li><a href="https://www.worldenergy.org/assets/downloads/World_Energy_Congress_2024_Event_at_a_glance.pdf" target="_blank" rel="noopener">مجلس الطاقة العالمي: ملخص مؤتمر <bdi>2024</bdi></a></li>
       <li><a href="https://english.aawsat.com/business/4978366-world-energy-congress-convenes-rotterdam-saudi-arabia-host-27th-edition" target="_blank" rel="noopener">الشرق الأوسط: تغطية مؤتمر روتردام <bdi>2024</bdi></a></li>
       <li><a href="https://www.pwc.com/gx/en/issues/esg/the-energy-transition/world-energy-congress-2024.html" target="_blank" rel="noopener">PwC: المشاركة في مؤتمر <bdi>2024</bdi></a></li>
+      <li><a href="https://www.worldenergy.org/events/entry/berlin-energy-day" target="_blank" rel="noopener">مجلس الطاقة العالمي: صفحة المؤتمر السادس والعشرين</a></li>
+      <li><a href="https://www.arabnews.pk/node/1547986/corporate-news" target="_blank" rel="noopener">عرب نيوز: الحضور المتوقع لمؤتمر أبوظبي 2019</a></li>
+      <li><a href="https://www.worldenergy.org/assets/downloads/04._World_Energy_Congress_presentation_.pdf" target="_blank" rel="noopener">مجلس الطاقة العالمي: عرض المؤتمر ونتائج أبوظبي 2019 الإعلامية</a></li>
+      <li><a href="https://www.zawya.com/mena/en/story/ZAWYA20190703083952/" target="_blank" rel="noopener">زاوية: عقد وزارة الطاقة السعودية للمشاركة في أبوظبي 2019</a></li>
+      <li><a href="https://www.zawya.com/mena/en/story/ZAWYA20190203092832/" target="_blank" rel="noopener">زاوية: SENAAT راعٍ مستضيف مشارك لنسخة 2019</a></li>
+      <li><a href="https://alainclub.ae/?p=6674" target="_blank" rel="noopener">تغطية افتتاح مؤتمر أبوظبي 2019</a></li>
+      <li><a href="https://worldenergy.org/experiences-events/world-energy-congress/24th-world-energy-congress-energy-for-prosperity/day-1-new-visions-of-energy-for-prosperity" target="_blank" rel="noopener">مجلس الطاقة العالمي: اليوم الأول في أبوظبي 2019</a></li>
+      <li><a href="https://english.aawsat.com/business/5330183-25th-wpc-energy-riyadh-draws-record-attendance-more-33000-visitors" target="_blank" rel="noopener">الشرق الأوسط: حضور مؤتمر WPC في الرياض 2026</a></li>
+      <li><a href="https://pemedianetwork.com/petroleum-economist/articles/sponsored-content/2026/new-dates-for-the-25th-wpc-energy-congress-to-be-announced-shortly" target="_blank" rel="noopener">Petroleum Economist: رعاة مؤتمر WPC 2026</a></li>
     </ul>
   </section>
 
