@@ -86,15 +86,27 @@
     },
     {
       "title": "WEC 2027 — Sponsorship & Exhibiting Report",
-      "description": "Sponsorship tiers, booth pricing, and every exhibitor on the floor plan — with fuel station operators flagged.",
+      "description": "Past-editions study, sponsorship tiers, total cost, booth space review and the 2027–2029 calendar — with a Congress Partner recommendation.",
       "link": "wec-2027.html",
       "status": "live",
       "status_label": "Ready for review",
       "cta_label": "Open report",
       "title_ar": "WEC 2027 — تقرير الرعاية والمشاركة",
-      "description_ar": "مستويات الرعاية، وأسعار الأجنحة، وكل العارضين في مخطط المعرض، مع تمييز مشغّلي محطات الوقود.",
+      "description_ar": "دراسة النسخ السابقة، وباقات الرعاية، والتكلفة الإجمالية، ومراجعة المساحة، وتقويم 2027–2029، مع توصية بباقة شريك المؤتمر.",
       "status_label_ar": "جاهز للمراجعة",
       "cta_label_ar": "افتح التقرير"
+    },
+    {
+      "title": "Marketing Initiatives & Events Summary 2027–2029",
+      "description": "CASHIN's major initiatives — CASHIN Event, WEC 2027, Aramco Stadium and Zero to One — with priority, goal, budget and target outputs for each.",
+      "link": "marketing-initiatives.html",
+      "status": "live",
+      "status_label": "Ready for review",
+      "cta_label": "Open summary",
+      "title_ar": "ملخص المبادرات والفعاليات التسويقية 2027–2029",
+      "description_ar": "مبادرات كاشن الكبرى — فعالية كاشن، وWEC 2027، وملعب أرامكو، وصفر لواحد — مع الأولوية والهدف والميزانية والمخرجات المستهدفة لكل مبادرة.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح الملخص"
     },
     {
       "title": "\"A Day With Omar Alrammah\" Episode Evaluation",
