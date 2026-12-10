@@ -1235,6 +1235,18 @@
   [
    "WEC 2027 وملعب أرامكو",
    "WEC 2027 and Aramco Stadium"
+  ],
+  [
+   "حضور العملاء والشركاء، والتغطية الإعلامية، وزيادة الفرص البيعية بعد الفعالية",
+   "Client and partner attendance, media coverage, and more sales opportunities after the event"
+  ],
+  [
+   "المشاهدات والتفاعل، وزيادة الوعي بالعلامة والحضور الإعلامي",
+   "Views and engagement, plus greater brand awareness and media presence"
+  ],
+  [
+   "كل المبادرات عدا فعالية كاشن",
+   "All initiatives except the CASHIN Event"
   ]
  ],
  "html": [
@@ -1749,6 +1761,14 @@
   [
    "تفاصيل المؤتمر وتكلفته في <a href=\"wec-2027.html\">تقرير WEC 2027</a>.",
    "Congress details and cost are in the <a href=\"wec-2027.html\">WEC 2027 report</a>."
+  ],
+  [
+   "<bdi>161,000</bdi><span class=\"sub\">شاملة الضريبة — <bdi>140,000</bdi> قبل الضريبة</span>",
+   "<bdi>161,000</bdi><span class=\"sub\">incl. VAT — <bdi>140,000</bdi> before VAT</span>"
+  ],
+  [
+   "ميزانيتا WEC وحلقة صفر لواحد شاملتان الضريبة، والتفاصيل في <a href=\"yawm-maa-evaluation.html\">تقييم حلقة «يوم مع عمر الرماح»</a>. ميزانية الملعب غير شاملة الضريبة وتكاليف التفعيل، وتبلغ نحو <bdi>20.39</bdi> مليون ريال شاملة الضريبة، والتفاصيل في صفحة <a href=\"aramco-stadium.html\">كاشن × ملعب أرامكو</a>.",
+   "The WEC and Zero to One budgets include VAT; episode details are in the <a href=\"yawm-maa-evaluation.html\">“A Day With Omar Alrammah” evaluation</a>. The stadium budget excludes VAT and activation costs; including VAT it is about SAR <bdi>20.39</bdi> million. Details are on the <a href=\"aramco-stadium.html\">CASHIN × Aramco Stadium</a> page."
   ]
  ],
  "patterns": []
