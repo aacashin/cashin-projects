@@ -171,6 +171,10 @@
   [
    "إعادة النظر في منصة الرصد في مرحلة لاحقة.",
    "Revisit the Monitoring platform at a later stage."
+  ],
+  [
+   "القنوات المغطاة",
+   "Channels covered"
   ]
  ],
  "html": [
@@ -261,6 +265,10 @@
   [
    "<b>CORE:</b> الخصائص الأساسية للمنصة.<br><b>SL – Social Listening:</b> الاستماع الرقمي ورصد ما يُقال عن كاشن والمنافسين.<br><b>Profiles:</b> ملفات العملاء: ملف شامل لكل عميل يجمع بياناته من التواصل والاستبيانات وخدمة العملاء.<br><b>MM – Media Monitoring:</b> الرصد الإعلامي للمواقع الإخبارية والمصادر الرقمية.",
    "<b>CORE:</b> the platform’s core features.<br><b>SL – Social Listening:</b> digital listening and tracking what is said about CASHIN and its competitors.<br><b>Profiles:</b> customer profiles: one complete profile per customer, combining their data from social channels, surveys and customer service.<br><b>MM – Media Monitoring:</b> media monitoring of news sites and digital sources."
+  ],
+  [
+   "<b>X</b> (العام والخاص)<br><b>TikTok</b> (العام والخاص)<br><b>Instagram</b><br><b>Facebook</b><br><b>Google Maps</b><br><b>LinkedIn</b>: سيُضاف إلى النظام قريبًا",
+   "<b>X</b> (public and private)<br><b>TikTok</b> (public and private)<br><b>Instagram</b><br><b>Facebook</b><br><b>Google Maps</b><br><b>LinkedIn</b>: coming soon to the system"
   ]
  ],
  "patterns": []
