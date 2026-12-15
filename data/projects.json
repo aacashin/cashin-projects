@@ -143,6 +143,18 @@
       "description_ar": "مقارنة عرضَي Lucidya السنويين: الأسعار مع الضريبة، ووظيفة كل منصة، والشروط المهمة، والتوصية باعتماد OmniServe لتجميع ردود العملاء.",
       "status_label_ar": "جاهز للمراجعة",
       "cta_label_ar": "افتح التقرير"
+    },
+    {
+      "title": "360LIVE Technical Proposal",
+      "description": "The CASHIN launch event technical proposal from 360LIVE in pictures: concept, stage and entrance designs, branded materials, delivery plan and team, plus review notes. Financial proposal still pending.",
+      "link": "360live-technical-proposal.html",
+      "status": "concept",
+      "status_label": "Awaiting financial proposal",
+      "cta_label": "Open report",
+      "title_ar": "العرض الفني لشركة 360LIVE",
+      "description_ar": "العرض الفني لفعالية إطلاق كاشن من 360LIVE بالصور: الفكرة، وتصاميم المسرح والمدخل، ومواد الهوية، وخطة التنفيذ والفريق، مع ملاحظات المراجعة. ما زلنا بانتظار العرض المالي.",
+      "status_label_ar": "بانتظار العرض المالي",
+      "cta_label_ar": "افتح التقرير"
     }
   ]
 }
