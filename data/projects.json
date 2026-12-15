@@ -131,6 +131,18 @@
       "description_ar": "اتفاقية الشريك الرسمي المقترحة مع ملعب أرامكو لمدة 3 سنوات: الحقوق والمزايا، والضيافة، وجدول الرسوم كاملًا، والنقاط التي تحتاج إلى توضيح قبل اتخاذ القرار.",
       "status_label_ar": "جاهز للمراجعة",
       "cta_label_ar": "افتح المراجعة"
+    },
+    {
+      "title": "Lucidya Quotations — Monitoring & OmniServe",
+      "description": "Lucidya's two annual quotations compared: pricing with VAT, what each platform does, key terms, and the recommendation to approve OmniServe for collecting customer replies.",
+      "link": "lucidya-quotations.html",
+      "status": "live",
+      "status_label": "Ready for review",
+      "cta_label": "Open report",
+      "title_ar": "عروض Lucidya — الرصد وOmniServe",
+      "description_ar": "مقارنة عرضَي Lucidya السنويين: الأسعار مع الضريبة، ووظيفة كل منصة، والشروط المهمة، والتوصية باعتماد OmniServe لتجميع ردود العملاء.",
+      "status_label_ar": "جاهز للمراجعة",
+      "cta_label_ar": "افتح التقرير"
     }
   ]
 }
