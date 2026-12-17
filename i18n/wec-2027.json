@@ -105,8 +105,8 @@
    "A seat at the ministerial table + a seat at the CEO roundtable + a private room"
   ],
   [
-   "إضافة الجدار المقابل لقاعة 8A وعمود عرض حصري",
-   "Adds the wall facing Hall 8A and an exclusive display pillar"
+   "إضافة الشعار على الجدار المقابل لقاعة 8A، ولوحة إعلانية لكاشن وحدها في الممر الرئيسي",
+   "Adds the logo on the wall facing Hall 8A, plus a branded display for CASHIN alone in the main corridor"
   ],
   [
    "شريك المؤتمر",
@@ -117,8 +117,8 @@
    "Two seats at the ministerial table + two seats at the CEO roundtable + a private room"
   ],
   [
-   "أعلى ظهور: 6 إعلانات، و3 رسائل، وعمودان حصريان",
-   "Maximum visibility: 6 posts, 3 emails, and two exclusive pillars"
+   "أعلى ظهور: 6 إعلانات على وسائل التواصل، و3 رسائل بريدية للحضور، ولوحتان إعلانيتان لكاشن وحدها في الممر الرئيسي",
+   "Maximum visibility: 6 social media posts, 3 attendee emails, and two branded displays for CASHIN alone in the main corridor"
   ],
   [
    "البند",
@@ -177,8 +177,8 @@
    "Attendee emails sent on the sponsor’s behalf"
   ],
   [
-   "أعمدة عرض حصرية في الممر الرئيسي",
-   "Exclusive display pillars in the main corridor"
+   "لوحات إعلانية خاصة بالراعي في الممر الرئيسي",
+   "Dedicated branded displays in the main corridor"
   ],
   [
    "الشعار على الأعلام الخارجية",
@@ -589,8 +589,8 @@
    "The attendee list (title, organisation, and country) before and after the congress, and the media list"
   ],
   [
-   "الشعار على الواجهة الخارجية والممرات والمداخل والتسجيل والشاشات الرقمية وأعمدة المعرض",
-   "Logo on the outdoor facade, corridors, entrances, registration, digital screens, and exhibition pillars"
+   "الشعار على الواجهة الخارجية والممرات والمداخل ومنطقة التسجيل والشاشات الرقمية واللوحات المشتركة في المعرض",
+   "Logo on the outdoor facade, corridors, entrances, registration area, digital screens, and shared exhibition displays"
   ],
   [
    "الشعار في حفل الافتتاح والجلسات العامة والقاعات",
@@ -649,8 +649,8 @@
    "All sponsorship benefits: logo, passes, speaking opportunities, and posts"
   ],
   [
-   "موقعًا للشعار + أعمدة حصرية",
-   "logo placements + exclusive pillars"
+   "موقعًا للشعار + لوحات إعلانية خاصة",
+   "logo placements + dedicated branded displays"
   ],
   [
    "الغداء التنفيذي ومواقف الرعاة لـ شخصين",
@@ -685,8 +685,8 @@
    "Logo at the executive lunch entrance"
   ],
   [
-   "أعمدة عرض حصرية في الممر الرئيسي",
-   "Exclusive display pillars in the main corridor"
+   "لوحات إعلانية خاصة بالراعي في الممر الرئيسي",
+   "Dedicated branded displays in the main corridor"
   ],
   [
    "لا شيء، الباقة تشمل كل المزايا",
@@ -1231,6 +1231,14 @@
   [
    "أرامكو: مشاركة الرئيس التنفيذي في مؤتمر 2024",
    "Aramco: CEO participation at the 2024 congress"
+  ],
+  [
+   "لوحة إعلانية خاصة بكاشن في الممر الرئيسي",
+   "A dedicated branded display for CASHIN in the main corridor"
+  ],
+  [
+   "لوحتان إعلانيتان خاصتان بكاشن في الممر الرئيسي",
+   "Two dedicated branded displays for CASHIN in the main corridor"
   ]
  ],
  "html": [
@@ -1283,8 +1291,8 @@
    "<bdi>15%</bdi> discount on exhibition space"
   ],
   [
-   "<b>مشترك بين جميع الباقات</b> الشعار في الكتيّبات والموقع والنشرات البريدية والتطبيق، والإشارة في البيانات الصحفية، وقائمة الحضور (المسمى والجهة والدولة) وقائمة الإعلام، وصالة الرعاة، ومقاعد مميزة في الحفلات، ودرع تذكاري، والشعار على لوحات الواجهة والمداخل والتسجيل والجلسات العامة والقاعات والشاشات الرقمية وأعمدة المعرض.",
-   "<b>Common to all packages</b> Logo in brochures, on the website, in newsletters, and in the app; mentions in press releases; the attendee list (title, organisation, and country) and media list; the sponsors’ lounge; premium seating at receptions; a commemorative plaque; and the logo on facade signage, entrances, registration, plenary sessions, halls, digital screens, and exhibition pillars."
+   "<b>مشترك بين جميع الباقات</b> الشعار في الكتيّبات والموقع والنشرات البريدية والتطبيق، والإشارة في البيانات الصحفية، وقائمة الحضور (المسمى والجهة والدولة) وقائمة الإعلام، وصالة الرعاة، ومقاعد مميزة في الحفلات، ودرع تذكاري، والشعار على لوحات الواجهة والمداخل والتسجيل والجلسات العامة والقاعات والشاشات الرقمية واللوحات المشتركة في المعرض.",
+   "<b>Common to all packages</b> Logo in brochures, on the website, in newsletters, and in the app; mentions in press releases; the attendee list (title, organisation, and country) and media list; the sponsors’ lounge; premium seating at receptions; a commemorative plaque; and the logo on facade signage, entrances, registration, plenary sessions, halls, digital screens, and shared exhibition displays."
   ],
   [
    "<span class=\"n\">2</span>المشاركة كجناح عارض",
@@ -1737,8 +1745,8 @@
    "CEO roundtable and ministerial table invitations ($1 of each)"
   ],
   [
-   "(\\d+) أعمدة عرض حصرية في الممر الرئيسي",
-   "$1 exclusive display pillars in the main corridor"
+   "(\\d+) لوحات إعلانية خاصة بالراعي في الممر الرئيسي",
+   "$1 dedicated branded displays in the main corridor"
   ],
   [
    "عقد \\(الدقيق: ([\\d.]+)\\)",
