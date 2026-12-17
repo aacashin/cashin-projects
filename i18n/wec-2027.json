@@ -1243,6 +1243,30 @@
   [
    "الفئة غير معلنة، وكان لها جناح في المعرض",
    "Tier not disclosed; it had an exhibition stand"
+  ],
+  [
+   "كانت تصف نفسها قبل المؤتمر بالراعي البلاتيني الوحيد، وشاركت على المنصة وفي المعرض طوال أيام المؤتمر الأربعة",
+   "Described itself before the congress as the sole Platinum sponsor; it took part on stage and at the exhibition across all four days"
+  ],
+  [
+   "غير محسومة",
+   "Unconfirmed"
+  ],
+  [
+   "وُصفت براعٍ بلاتيني جديد (السنة غير محسومة)",
+   "Described as a new Platinum sponsor (year unconfirmed)"
+  ],
+  [
+   "وُصفت براعٍ بلاتيني جديد (السنة غير محسومة)، وشارك رئيسها التنفيذي في جلسة حوارية",
+   "Described as a new Platinum sponsor (year unconfirmed); its CEO took part in a fireside chat"
+  ],
+  [
+   "PwC ألمانيا: مشاركة PwC في مؤتمر 2024",
+   "PwC Germany: PwC at the 2024 congress"
+  ],
+  [
+   "المسجّلون",
+   "Registrations"
   ]
  ],
  "html": [
@@ -1511,12 +1535,12 @@
    "<bdi>33,000</bdi>+"
   ],
   [
-   "<b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. كان الحضور المتوقع <bdi>25,000</bdi>، وتجاوزه الحضور الفعلي. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.",
-   "<b>Same venue, same audience</b>It was held at the same Riyadh Front venue as part of Riyadh Energy Week. Expected attendance was <bdi>25,000</bdi>, and actual attendance exceeded it. Its sponsors included SABIC, Saudi Energy, GASCO, Shell, Baker Hughes, Halliburton and TAQA."
+   "<b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. وتجاوز عدد المسجلين <bdi>33,000</bdi> مقابل <bdi>25,000</bdi> زائر متوقع. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.",
+   "<b>Same venue, same audience</b>It was held at the same Riyadh Front venue as part of Riyadh Energy Week. Registrations passed <bdi>33,000</bdi> against <bdi>25,000</bdi> expected visitors. Its sponsors included SABIC, Saudi Energy, GASCO, Shell, Baker Hughes, Halliburton and TAQA."
   ],
   [
-   "<b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب حضورًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.",
-   "<b>What this means for CASHIN</b>Energy congresses in Riyadh draw more attendees than expected, and most WPC sponsors are also reserved on the WEC 2027 floor plan, so the same target audience will be there."
+   "<b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب تسجيلًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.",
+   "<b>What this means for CASHIN</b>Energy congresses in Riyadh draw more registrations than expected, and most WPC sponsors are also reserved on the WEC 2027 floor plan, so the same target audience will be there."
   ],
   [
    "أبوظبي <bdi>2019</bdi>",
@@ -1687,8 +1711,8 @@
    "Not a sponsor in <bdi>2024</bdi>"
   ],
   [
-   "<b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية: البلاتينية والذهبية والفضية والبرونزية، وكانت PwC الراعي البلاتيني الوحيد. و«شريك المؤتمر» فئة جديدة في نسخة الرياض. وأعلنت أرامكو ووزارة الطاقة من منصة روتردام رعايتهما البلاتينية لنسخة الرياض، أي أن كبرى الجهات السعودية ستكون بين رعاة <bdi>2027</bdi>.",
-   "<b>What this means for CASHIN:</b> The <bdi>2024</bdi> edition used four sponsorship tiers: Platinum, Gold, Silver and Bronze, and PwC was the sole Platinum sponsor. Congress Partner is a new tier for the Riyadh edition. Aramco and the Ministry of Energy announced their Platinum sponsorship of the Riyadh edition from the Rotterdam stage, so the leading Saudi organisations will be among the <bdi>2027</bdi> sponsors."
+   "<b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية: البلاتينية والذهبية والفضية والبرونزية، وكانت PwC راعيًا بلاتينيًا. و«شريك المؤتمر» فئة جديدة في نسخة الرياض. ووصف المجلس أرامكو ووزارة الطاقة بأنهما راعيان بلاتينيان جديدان، أي أن كبرى الجهات السعودية تختار الرعاية البلاتينية مع المجلس. وللتأكد من سنة رعايتهما يُسأل المنظّم مباشرة.",
+   "<b>What this means for CASHIN:</b> The <bdi>2024</bdi> edition used four sponsorship tiers: Platinum, Gold, Silver and Bronze, and PwC was a Platinum sponsor. Congress Partner is a new tier for the Riyadh edition. The Council described Aramco and the Ministry of Energy as new Platinum sponsors, so the leading Saudi organisations choose Platinum sponsorship with the Council. To confirm the year of their sponsorship, ask the organizer directly."
   ],
   [
    "<bdi>8,500</bdi> (رسمي)",
@@ -1709,6 +1733,26 @@
   [
    "تقويم المبادرات وأولوياتها وأهدافها في صفحة <a href=\"marketing-initiatives.html\">ملخص المبادرات والفعاليات</a>.",
    "The initiatives calendar, priorities and goals are on the <a href=\"marketing-initiatives.html\">Initiatives &amp; Events Summary</a> page."
+  ],
+  [
+   "وصفها والوزارة مجلس الطاقة العالمي أثناء مؤتمر روتردام بأنهما راعيان بلاتينيان جديدان، دون تحديد إن كانت الرعاية لنسخة <bdi>2024</bdi> أم لنسخة الرياض. وشارك رئيسها التنفيذي في جلسة حوارية",
+   "The World Energy Council described Aramco and the Ministry, during the Rotterdam congress, as new Platinum sponsors, without saying whether this was for the <bdi>2024</bdi> edition or the Riyadh edition. Its CEO took part in a fireside chat"
+  ],
+  [
+   "وصفها وأرامكو مجلس الطاقة العالمي أثناء مؤتمر روتردام بأنهما راعيان بلاتينيان جديدان، دون تحديد إن كانت الرعاية لنسخة <bdi>2024</bdi> أم لنسخة الرياض",
+   "The World Energy Council described the Ministry and Aramco, during the Rotterdam congress, as new Platinum sponsors, without saying whether this was for the <bdi>2024</bdi> edition or the Riyadh edition"
+  ],
+  [
+   "مقابل <bdi>25,000</bdi> زائر متوقع",
+   "against <bdi>25,000</bdi> expected visitors"
+  ],
+  [
+   "<bdi>33,000+</bdi> مسجّل",
+   "<bdi>33,000+</bdi> registrations"
+  ],
+  [
+   "<bdi>50,000</bdi> م² (معلن قبل المؤتمر)",
+   "<bdi>50,000</bdi> m² (announced before the congress)"
   ]
  ],
  "patterns": [
