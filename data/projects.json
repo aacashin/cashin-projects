@@ -1,6 +1,18 @@
 {
   "projects": [
     {
+      "title": "Employee Certificates",
+      "description": "Bilingual CASHIN certificates — Attendance Excellence and Riyadh International Book Fair 2026 participation. HR types the names and downloads a print-ready PDF.",
+      "link": "certificates.html",
+      "status": "live",
+      "status_label": "Ready to use",
+      "cta_label": "Open tool",
+      "title_ar": "شهادات الموظفين",
+      "description_ar": "شهادات كاشن بالعربي والإنجليزي — التميّز في الحضور والانصراف، والمشاركة في معرض الرياض الدولي للكتاب 2026. يكتب موظف الموارد البشرية الأسماء ويحمّل ملف PDF جاهز للطباعة.",
+      "status_label_ar": "جاهزة للاستخدام",
+      "cta_label_ar": "افتح الأداة"
+    },
+    {
       "title": "Company Profile",
       "description": "The CASHIN company profile redesigned on the 2026 brand guidelines — view the PDF or download the editable PowerPoint.",
       "link": "company-profile.html",
