@@ -161,10 +161,10 @@ function fit(){
  for(const sc of document.querySelectorAll('.sc')){const s=Math.min(1,sc.clientWidth/1123);sc.style.height=794*s+'px';sc.firstElementChild.style.transform=`scale(${s})`}
 }
 function render(){
- const t=type(),ps=people();
+ const t=type(),real=people(),ps=real.length?real:[{ar:'',en:''}];
  $('periodRow').hidden=t!=='att';
- $('count').textContent=ps.length?`${ps.length} ${ps.length===1?'شهادة':ps.length===2?'شهادتان':ps.length<=10?'شهادات':'شهادة'}`:'';
- $('list').innerHTML=ps.length?ps.map(p=>`<div class="sc">${cert(p,t)}</div>`).join(''):'<div class="empty">اكتب اسم موظف واحد على الأقل عشان تظهر الشهادة هنا</div>';
+ $('count').textContent=real.length?`${real.length} ${real.length===1?'شهادة':real.length===2?'شهادتان':real.length<=10?'شهادات':'شهادة'}`:'نموذج فارغ — اكتب الأسماء لتعبئته';
+ $('list').innerHTML=ps.map(p=>`<div class="sc">${cert(p,t)}</div>`).join('');
  fit();
 }
 const ro=new ResizeObserver(fit);ro.observe($('list'));
@@ -177,7 +177,7 @@ if(window.claude?.use)window.claude.use('downloads').then(d=>{dls=d}).catch(()=>
 $('frm').addEventListener('submit',async e=>{
  e.preventDefault();
  const nodes=[...document.querySelectorAll('#list .cert')];
- if(!nodes.length){$('msg').textContent='أضف اسم موظف أولاً.';return}
+ 
  if(!dls&&window.claude?.use){try{dls=await window.claude.use('downloads')}catch(_){}}
  const btn=$('dl');btn.disabled=true;
  try{
