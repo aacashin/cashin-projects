@@ -1271,6 +1271,90 @@
   [
    "الباقة البلاتينية",
    "Platinum package"
+  ],
+  [
+   "توزيع ميزانية التسويق",
+   "Marketing budget allocation"
+  ],
+  [
+   "الميزانية المطلوبة",
+   "Requested budget"
+  ],
+  [
+   "دولار",
+   "USD"
+  ],
+  [
+   "المخصص لبنود محددة",
+   "Allocated to set items"
+  ],
+  [
+   "من الميزانية",
+   "of the budget"
+  ],
+  [
+   "رصيد احتياطي",
+   "Reserve balance"
+  ],
+  [
+   "المبلغ (ريال)",
+   "Amount (SAR)"
+  ],
+  [
+   "النسبة",
+   "Share"
+  ],
+  [
+   "مؤتمر WEC 2027 — الرعاية البلاتينية",
+   "WEC 2027 — Platinum sponsorship"
+  ],
+  [
+   "معارض ومشاركات أخرى",
+   "Other exhibitions and participations"
+  ],
+  [
+   "خلال السنة",
+   "During the year"
+  ],
+  [
+   "إعلانات ومحتوى وسائل التواصل",
+   "Social media ads and content"
+  ],
+  [
+   "طوال السنة",
+   "All year"
+  ],
+  [
+   "تجهيزات المشاركة في WEC",
+   "WEC participation setup"
+  ],
+  [
+   "أبريل",
+   "April"
+  ],
+  [
+   "منصة Lucidya OmniServe",
+   "Lucidya OmniServe platform"
+  ],
+  [
+   "اشتراك سنوي",
+   "Annual subscription"
+  ],
+  [
+   "الباقة البلاتينية تشمل التذاكر وفرص التحدث وغرفة الاجتماعات الخاصة، ولا تشمل تجهيز الغرفة للعرض الحي للمنتجات، ولا تصميم العرض، ولا المطبوعات والهدايا والتصوير.",
+   "The Platinum package covers passes, speaking slots and a private meeting room. It does not cover fitting out the room for live product demos, presentation design, print materials, gifts or photography."
+  ],
+  [
+   "خارج هذه الميزانية، وتُعرض قرارًا مستقلًا.",
+   "Outside this budget; presented as a separate decision."
+  ],
+  [
+   "المبالغ شاملة الضريبة، والتحويل بسعر",
+   "Amounts include VAT; converted at"
+  ],
+  [
+   "ريال للدولار.",
+   "SAR per USD."
   ]
  ],
  "html": [
@@ -1821,6 +1905,54 @@
   [
    "<bdi>2,156,250</bdi><span class=\"sub\">الباقة البلاتينية</span>",
    "<bdi>2,156,250</bdi><span class=\"sub\">Platinum package</span>"
+  ],
+  [
+   "توزيع ميزانية التسويق <bdi>2027</bdi>",
+   "Marketing budget allocation <bdi>2027</bdi>"
+  ],
+  [
+   "الميزانية المطلوبة للاعتماد تغطي جميع المبادرات والفعاليات التسويقية خلال <bdi>2027</bdi>.",
+   "The budget requested for approval covers all marketing initiatives and events during <bdi>2027</bdi>."
+  ],
+  [
+   "<bdi>1,500,000</bdi> دولار",
+   "USD <bdi>1,500,000</bdi>"
+  ],
+  [
+   "<bdi>5,625,000</bdi> ريال",
+   "SAR <bdi>5,625,000</bdi>"
+  ],
+  [
+   "<bdi>2,980,188</bdi> ريال",
+   "SAR <bdi>2,980,188</bdi>"
+  ],
+  [
+   "<bdi>2,644,812</bdi> ريال",
+   "SAR <bdi>2,644,812</bdi>"
+  ],
+  [
+   "<bdi>53%</bdi> من الميزانية",
+   "<bdi>53%</bdi> of the budget"
+  ],
+  [
+   "<bdi>47%</bdi> من الميزانية",
+   "<bdi>47%</bdi> of the budget"
+  ],
+  [
+   "أبريل <bdi>2027</bdi>",
+   "April <bdi>2027</bdi>"
+  ],
+  [
+   "المبالغ شاملة الضريبة، والتحويل بسعر <bdi>3.75</bdi> ريال للدولار.",
+   "Amounts include VAT; converted at <bdi>3.75</bdi> SAR per USD."
+  ],
+  [
+   "<b>رعاية ملعب أرامكو</b>خارج هذه الميزانية، وتُعرض قرارًا مستقلًا.",
+   "<b>Aramco Stadium sponsorship</b>Outside this budget; presented as a separate decision."
+  ],
+  [
+   "<b>تجهيزات المشاركة في WEC</b>الباقة البلاتينية تشمل التذاكر وفرص التحدث وغرفة الاجتماعات الخاصة، ولا تشمل تجهيز الغرفة للعرض الحي للمنتجات، ولا تصميم العرض، ولا المطبوعات والهدايا والتصوير.",
+   "<b>WEC participation setup</b>The Platinum package covers passes, speaking slots and a private meeting room. It does not cover fitting out the room for live product demos, presentation design, print materials, gifts or photography."
   ]
  ],
  "patterns": []
