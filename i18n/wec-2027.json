@@ -1279,6 +1279,26 @@
   [
    "ريال، شامل الضريبة",
    "SAR, including VAT"
+  ],
+  [
+   "تكلفة المساحة (ريال)",
+   "Space cost (SAR)"
+  ],
+  [
+   "الإجمالي مع الباقة البلاتينية (ريال)",
+   "Total with Platinum package (SAR)"
+  ],
+  [
+   "المساحة المقترحة",
+   "Proposed space"
+  ],
+  [
+   "المساحة المقترحة سابقًا",
+   "Previously proposed space"
+  ],
+  [
+   "البلاتينية + جناح 70 م²",
+   "Platinum + 70 m² booth"
   ]
  ],
  "html": [
@@ -1781,6 +1801,46 @@
   [
    "خصم <bdi>15%</bdi> على المساحة خاص بباقة «شريك المؤتمر»، لذلك حُسب الجناح مع البلاتينية بالسعر العادي كاملًا. توفر مساحة <bdi>70</bdi> م² وموقعها بحاجة إلى تأكيد المنظّم.",
    "The <bdi>15%</bdi> space discount applies only to the Congress Partner package, so the booth with Platinum is priced at the full standard rate. Availability and location of a <bdi>70</bdi> m² space need to be confirmed by the organiser."
+  ],
+  [
+   "<small>مساحة الجناح المقترحة</small><strong><bdi>70</bdi> م²</strong>",
+   "<small>Proposed booth size</small><strong><bdi>70</bdi> m²</strong>"
+  ],
+  [
+   "<span class=\"star\" aria-label=\"توصية\">★</span> <b>الخلاصة:</b> الخيار الموصى به هو الباقة البلاتينية مع جناح <bdi>70</bdi> م². تتيح الباقة مقعدًا على الطاولة الوزارية ومقعدًا على طاولة الرؤساء التنفيذيين، وفرصتي تحدث ومقابلة للرئيس التنفيذي، وغرفة اجتماعات خاصة، ولوحة إعلانية لكاشن وحدها في الممر الرئيسي. ويضيف الجناح حضورًا داخل المعرض. أما الجناح وحده فلا يحقق هذا الهدف، لأنه لا يشمل أي ظهور أو وصول خارج قاعة المعرض.",
+   "<span class=\"star\" aria-label=\"Recommended\">★</span> <b>Bottom line:</b> The recommended option is the Platinum package with a <bdi>70</bdi> m² booth. The package includes a seat at the ministerial table and one at the CEO roundtable, two speaking opportunities, a CEO interview, a private meeting room, and a billboard exclusive to CASHIN in the main corridor. The booth adds a presence inside the exhibition. A booth on its own does not meet this goal, because it includes no visibility or access outside the exhibition hall."
+  ],
+  [
+   "يقارن الجدول المساحة المقترحة بمساحات بديلة مع الباقة البلاتينية، بالسعر العادي. خصم <bdi>15%</bdi> على المساحة خاص بباقة «شريك المؤتمر».",
+   "The table compares the proposed space with alternatives, with the Platinum package and at the standard rate. The <bdi>15%</bdi> space discount applies only to the Congress Partner package."
+  ],
+  [
+   "إذا وافق المنظم على تمديد السعر المبكر، تنخفض تكلفة <bdi>70</bdi> م² إلى <bdi>211,313</bdi> ريال.",
+   "If the organiser agrees to extend the early-bird rate, the cost of <bdi>70</bdi> m² falls to SAR <bdi>211,313</bdi>."
+  ],
+  [
+   "البلاتينية + الجناح<span class=\"sub\">جناح <bdi>70</bdi> م² بالسعر العادي</span>",
+   "Platinum + booth<span class=\"sub\"><bdi>70</bdi> m² booth at the standard rate</span>"
+  ],
+  [
+   "للمقارنة: شريك المؤتمر مع جناح <bdi>184</bdi> م²",
+   "For comparison: Congress Partner with a <bdi>184</bdi> m² booth"
+  ],
+  [
+   "<b>التفاوض:</b> يمكن التفاوض مع المنظم للحصول على مزايا إضافية ضمن الباقة البلاتينية.",
+   "<b>Negotiation:</b> We can negotiate with the organiser for additional benefits within the Platinum package."
+  ],
+  [
+   "<span class=\"star\" aria-label=\"توصية\">★</span> الموافقة على المشاركة في WEC 2027 بالباقة البلاتينية مع جناح <bdi>70</bdi> م²، بتكلفة إجمالية <bdi>2,397,750</bdi> ريال شاملة الضريبة، ولا تشمل تصميم الجناح وتنفيذه، على أن يُستكمل قبل التوقيع ما يلي:",
+   "<span class=\"star\" aria-label=\"Recommended\">★</span> Approve participation in WEC 2027 with the Platinum package and a <bdi>70</bdi> m² booth, at a total cost of SAR <bdi>2,397,750</bdi> including VAT and excluding booth design and build, subject to completing the following before signing:"
+  ],
+  [
+   "<b>تأكيد الجناح</b>توفر مساحة <bdi>70</bdi> م² ورقم الجناح وموقعه وسعره النهائي مع المنظم.",
+   "<b>Confirm the booth</b>Confirm with the organiser that a <bdi>70</bdi> m² space is available, along with the booth number, location and final price."
+  ],
+  [
+   "<b>التفاوض</b>طلب تمديد السعر المبكر، والتفاوض على مزايا إضافية ضمن الباقة البلاتينية.",
+   "<b>Negotiate</b>Request an extension of the early-bird rate and negotiate additional benefits within the Platinum package."
   ]
  ],
  "patterns": [
