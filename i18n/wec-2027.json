@@ -1267,6 +1267,18 @@
   [
    "المسجّلون",
    "Registrations"
+  ],
+  [
+   "مساحة أصغر مقترحة",
+   "Proposed smaller space"
+  ],
+  [
+   "الباقة البلاتينية",
+   "Platinum package"
+  ],
+  [
+   "ريال، شامل الضريبة",
+   "SAR, including VAT"
   ]
  ],
  "html": [
@@ -1749,6 +1761,26 @@
   [
    "<bdi>50,000</bdi> م² (معلن قبل المؤتمر)",
    "<bdi>50,000</bdi> m² (announced before the congress)"
+  ],
+  [
+   "<bdi>70</bdi> م²",
+   "<bdi>70</bdi> m²"
+  ],
+  [
+   "الباقة البلاتينية مع جناح <bdi>70</bdi> م²",
+   "Platinum package with a <bdi>70</bdi> m² booth"
+  ],
+  [
+   "جناح <bdi>70</bdi> م²",
+   "<bdi>70</bdi> m² booth"
+  ],
+  [
+   "ريال، <bdi>70</bdi> × <bdi>3,450</bdi> بالسعر العادي",
+   "SAR, <bdi>70</bdi> × <bdi>3,450</bdi> at the standard rate"
+  ],
+  [
+   "خصم <bdi>15%</bdi> على المساحة خاص بباقة «شريك المؤتمر»، لذلك حُسب الجناح مع البلاتينية بالسعر العادي كاملًا. توفر مساحة <bdi>70</bdi> م² وموقعها بحاجة إلى تأكيد المنظّم.",
+   "The <bdi>15%</bdi> space discount applies only to the Congress Partner package, so the booth with Platinum is priced at the full standard rate. Availability and location of a <bdi>70</bdi> m² space need to be confirmed by the organiser."
   ]
  ],
  "patterns": [

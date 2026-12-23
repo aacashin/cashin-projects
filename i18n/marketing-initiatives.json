@@ -1355,6 +1355,14 @@
   [
    "ريال للدولار.",
    "SAR per USD."
+  ],
+  [
+   "بدون تكلفة",
+   "No cost"
+  ],
+  [
+   "الأولويات والمخرجات مقترحة للنقاش.",
+   "Priorities and outputs are proposed for discussion."
   ]
  ],
  "html": [
@@ -1953,6 +1961,42 @@
   [
    "<b>تجهيزات المشاركة في WEC</b>الباقة البلاتينية تشمل التذاكر وفرص التحدث وغرفة الاجتماعات الخاصة، ولا تشمل تجهيز الغرفة للعرض الحي للمنتجات، ولا تصميم العرض، ولا المطبوعات والهدايا والتصوير.",
    "<b>WEC participation setup</b>The Platinum package covers passes, speaking slots and a private meeting room. It does not cover fitting out the room for live product demos, presentation design, print materials, gifts or photography."
+  ],
+  [
+   "بداية <bdi>2027</bdi><span class=\"sub\">بدأت الإجراءات</span>",
+   "Early <bdi>2027</bdi><span class=\"sub\">Procedures under way</span>"
+  ],
+  [
+   "<b>تركّز في بداية <bdi>2027</bdi></b>فعالية كاشن في يناير ومؤتمر WEC في أبريل يفصل بينهما نحو ثلاثة أشهر. وحلقة صفر لواحد في بداية السنة أيضًا، وقد بدأت إجراءاتها. نوصي بأن تمهّد الفعالية للمؤتمر، بالإعلان عن المشاركة وإطلاق رسائل كاشن، ليكونا حملة واحدة متصلة بدل مبادرتين منفصلتين.",
+   "<b>Concentration in early <bdi>2027</bdi></b>The CASHIN Event in January and WEC in April are about three months apart. The Zero to One episode is also planned for early in the year, and its procedures are under way. We recommend the event pave the way for the congress, announcing the participation and launching CASHIN’s messages, so the two work as one connected campaign rather than two separate initiatives."
+  ],
+  [
+   "<bdi>2,397,750</bdi><span class=\"sub\">الباقة البلاتينية <bdi>2,156,250</bdi> + جناح <bdi>70</bdi> م² <bdi>241,500</bdi></span>",
+   "<bdi>2,397,750</bdi><span class=\"sub\">Platinum package <bdi>2,156,250</bdi> + <bdi>70</bdi> m² booth <bdi>241,500</bdi></span>"
+  ],
+  [
+   "مؤتمر WEC 2027<span class=\"sub\">الباقة البلاتينية <bdi>2,156,250</bdi> + جناح <bdi>70</bdi> م² <bdi>241,500</bdi></span>",
+   "WEC 2027 congress<span class=\"sub\">Platinum package <bdi>2,156,250</bdi> + <bdi>70</bdi> m² booth <bdi>241,500</bdi></span>"
+  ],
+  [
+   "<bdi>3,221,688</bdi> ريال",
+   "SAR <bdi>3,221,688</bdi>"
+  ],
+  [
+   "<bdi>2,403,312</bdi> ريال",
+   "SAR <bdi>2,403,312</bdi>"
+  ],
+  [
+   "<bdi>57%</bdi> من الميزانية",
+   "<bdi>57%</bdi> of the budget"
+  ],
+  [
+   "<bdi>43%</bdi> من الميزانية",
+   "<bdi>43%</bdi> of the budget"
+  ],
+  [
+   "<b>جناح WEC</b>السعر يخص مساحة <bdi>70</bdi> م² وحدها، ولا يشمل تصميم الجناح وتنفيذه.",
+   "<b>WEC booth</b>The price covers the <bdi>70</bdi> m² space only, excluding booth design and build."
   ]
  ],
  "patterns": []
