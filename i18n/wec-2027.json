@@ -1299,6 +1299,82 @@
   [
    "البلاتينية + جناح 70 م²",
    "Platinum + 70 m² booth"
+  ],
+  [
+   "المستضيف",
+   "Host"
+  ],
+  [
+   "المستضيف المشارك",
+   "Co-host"
+  ],
+  [
+   "الشركات والجهات الوطنية الرائدة",
+   "National Champions"
+  ],
+  [
+   "المشتري الرئيس (Principal Buyer)",
+   "Principal Buyer"
+  ],
+  [
+   "شركاء الطاقة",
+   "Energy Partners"
+  ],
+  [
+   "شركاء المؤتمر",
+   "Congress Partners"
+  ],
+  [
+   "سيمنس للطاقة",
+   "Siemens Energy"
+  ],
+  [
+   "الرعاة البلاتينيون",
+   "Platinum Sponsors"
+  ],
+  [
+   "الرعاة الذهبيون",
+   "Gold Sponsors"
+  ],
+  [
+   "جهة ثالثة يُستكمل اسمها",
+   "Third sponsor, name to be added"
+  ],
+  [
+   "الرعاة الفضيون",
+   "Silver Sponsors"
+  ],
+  [
+   "إنجي (ENGIE)",
+   "ENGIE"
+  ],
+  [
+   "هواوي",
+   "Huawei"
+  ],
+  [
+   "الرعاة البرونزيون",
+   "Bronze Sponsors"
+  ],
+  [
+   "جهة يُستكمل اسمها",
+   "Sponsor name to be added"
+  ],
+  [
+   "الرعاة المعتمدون",
+   "Confirmed sponsors"
+  ],
+  [
+   "الجهات",
+   "Organisations"
+  ],
+  [
+   "قيمة الباقة (ريال)",
+   "Package value (SAR)"
+  ],
+  [
+   "راعٍ فضي",
+   "Silver sponsor"
   ]
  ],
  "html": [
@@ -1841,6 +1917,26 @@
   [
    "<b>التفاوض</b>طلب تمديد السعر المبكر، والتفاوض على مزايا إضافية ضمن الباقة البلاتينية.",
    "<b>Negotiate</b>Request an extension of the early-bird rate and negotiate additional benefits within the Platinum package."
+  ],
+  [
+   "الرعاة المعتمدون لنسخة الرياض <bdi>2027</bdi>",
+   "Confirmed sponsors for Riyadh <bdi>2027</bdi>"
+  ],
+  [
+   "حسب عرض المنظّم بتاريخ <bdi>15</bdi> ديسمبر <bdi>2026</bdi>. قيم الباقات محوّلة من الدولار بسعر <bdi>3.75</bdi>.",
+   "Per the organiser’s presentation dated <bdi>15</bdi> December <bdi>2026</bdi>. Package values are converted from US dollars at <bdi>3.75</bdi>."
+  ],
+  [
+   "مستضيف، وجناح مؤكد <bdi>1,000</bdi> م²",
+   "Host, with a confirmed <bdi>1,000</bdi> m² booth"
+  ],
+  [
+   "ضمن الجهات الوطنية الرائدة (National Champions)، وجناح محجوز مبدئيًا <bdi>552</bdi> م²",
+   "National Champion, with a provisionally reserved <bdi>552</bdi> m² booth"
+  ],
+  [
+   "عرض المنظّم: <bdi>WEC2027_General Presentation_15.12.26_V2</bdi>، الشريحة <bdi>13</bdi> (الرعاة المعتمدون)",
+   "Organiser’s presentation: <bdi>WEC2027_General Presentation_15.12.26_V2</bdi>, slide <bdi>13</bdi> (confirmed sponsors)"
   ]
  ],
  "patterns": [
