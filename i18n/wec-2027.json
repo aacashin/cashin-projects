@@ -241,8 +241,8 @@
    "The local entity represented needs to be confirmed"
   ],
   [
-   "الحجز المبدئي لا يعني مشاركة مؤكدة لأي من الجهتين.",
-   "A provisional booking does not mean confirmed participation for either company."
+   "الحجز المبدئي لا يعني مشاركة مؤكدة لأي من هذه الجهات.",
+   "A provisional booking does not mean confirmed participation for any of these companies."
   ],
   [
    "الجهة",
@@ -417,8 +417,8 @@
    "China Electricity Council (4 pavilions)"
   ],
   [
-   "الحالة مأخوذة من لون الجناح في المخطط: الأخضر مؤكد، والأصفر محجوز مبدئيًا ولا يعني مشاركة مؤكدة. الأسماء مكتوبة في المخطط بالإنجليزية، والأسماء العربية هنا ترجمة. لم تُدرج الأجنحة المكتوب عليها «RESERVED» دون اسم جهة، ولا مناطق الفعاليات.",
-   "Status is taken from each booth’s colour on the floor plan: green is confirmed, and yellow is provisionally reserved, which does not mean confirmed participation. Booths marked “RESERVED” without an organisation name, and event zones, are not listed."
+   "الحالة مأخوذة من لون الجناح في المخطط: الأخضر مؤكد، والأصفر محجوز مبدئيًا ولا يعني مشاركة مؤكدة. الأسماء مكتوبة في المخطط بالإنجليزية، والأسماء العربية هنا ترجمة. لم تُدرج الأجنحة المحجوزة دون اسم جهة، ولا مناطق الفعاليات.",
+   "Status is taken from each booth’s colour on the floor plan: green is confirmed, and yellow is provisionally reserved, which does not mean confirmed participation. Reserved booths without an organisation name, and event zones, are not listed."
   ],
   [
    "يوضح الجدول تكلفة كل خيار، والربح الذي تحتاج كاشن أن تحققه من عقود المؤتمر لتسترد التكلفة أو تحقق عائدًا. العائد = (الربح − التكلفة) ÷ التكلفة.",
@@ -1375,6 +1375,94 @@
   [
    "راعٍ فضي",
    "Silver sponsor"
+  ],
+  [
+   "مثل جناح محطات درب",
+   "Same as the Darb Stations booth"
+  ],
+  [
+   "فتح المخطط بالحجم الكامل",
+   "Open the floor plan at full size"
+  ],
+  [
+   "مخطط معرض WEC 2027 في واجهة الرياض، نسخة 24 ديسمبر 2026",
+   "WEC 2027 exhibition floor plan at Riyadh Front, 24 December 2026 version"
+  ],
+  [
+   "اضغط على المخطط لفتحه بالحجم الكامل.",
+   "Select the plan to open it at full size."
+  ],
+  [
+   "تحميل المخطط PDF",
+   "Download floor plan PDF"
+  ],
+  [
+   "الاتفاقيات للتحميل",
+   "Agreements to download"
+  ],
+  [
+   "نماذج المنظّم كما وردت، غير معبّأة وغير موقّعة.",
+   "The organiser’s forms as received, not filled in or signed."
+  ],
+  [
+   "عقد الرعاية",
+   "Sponsorship contract"
+  ],
+  [
+   "عقد المشاركة في المعرض",
+   "Exhibition contract"
+  ],
+  [
+   "تحميل",
+   "Download"
+  ],
+  [
+   "تحميل عقد الرعاية",
+   "Download the sponsorship contract"
+  ],
+  [
+   "تحميل عقد المشاركة في المعرض",
+   "Download the exhibition contract"
+  ],
+  [
+   "ليندي (Linde)",
+   "Linde"
+  ],
+  [
+   "نسما للبنية التحتية والتقنية (Nesma)",
+   "Nesma Infrastructure & Technology"
+  ],
+  [
+   "البابطين للطاقة والاتصالات (Al-Babtain Power & Telecom)",
+   "Al-Babtain Power & Telecom"
+  ],
+  [
+   "الزامل أوفشور (Zamil Offshore)",
+   "Zamil Offshore"
+  ],
+  [
+   "هنكل (Henkel)",
+   "Henkel"
+  ],
+  [
+   "محطات درب (Darb Stations)",
+   "Darb Stations"
+  ],
+  [
+   "مجموعة الشريف القابضة (جناحان)",
+   "Al Sharif Group Holding (2 booths)"
+  ],
+  [
+   "سير (CEER)",
+   "CEER"
+  ],
+  [
+   "ترشيد (Tarshid)",
+   "Tarshid"
+  ],
+  [
+   "مرافق (Marafiq)",
+   "Marafiq"
   ]
  ],
  "html": [
@@ -1403,8 +1491,8 @@
    "<b>A platform to show an existing partnership</b>The Ministry of Energy is one of CASHIN’s partners, and the congress lets us showcase that partnership on an international stage in front of <bdi>18,000+</bdi> attendees from <bdi>150</bdi> countries."
   ],
   [
-   "<b>قطاع المحطات شبه غائب</b>المشغّلان الوحيدان لمحطات الوقود في المخطط هما ساسكو وشل، وكلاهما محجوز مبدئيًا. حضور كاشن يجعلها من أبرز من يمثّل قطاع المحطات في المؤتمر.",
-   "<b>The station sector is nearly absent</b>The only fuel station operators on the floor plan are SASCO and Shell, and both are provisionally reserved. CASHIN’s presence would make it one of the most visible representatives of the station sector at the congress."
+   "<b>قطاع المحطات شبه غائب</b>في المخطط ثلاثة مشغّلين فقط لمحطات الوقود: ساسكو وشل ومحطات درب، وجميعهم محجوزون مبدئيًا. حضور كاشن يجعلها من أبرز من يمثّل قطاع المحطات في المؤتمر.",
+   "<b>The station sector is nearly absent</b>Only three fuel station operators are on the floor plan: SASCO, Shell and Darb Stations, all provisionally reserved. CASHIN’s presence would make it one of the most visible representatives of the station sector at the congress."
   ],
   [
    "<b>بجوار كبرى جهات الطاقة</b>ظهور علامة كاشن ضمن رعاة المؤتمر وعارضيه، إلى جانب أرامكو وسابك وأكوا ووزارة الطاقة، يعزّز صورتها جهةً موثوقة في القطاع.",
@@ -1471,8 +1559,8 @@
    "<span class=\"n\">4</span>All organisations on the floor plan"
   ],
   [
-   "<span><i class=\"g\"></i>أخضر: مؤكد (<bdi>19</bdi> جهة)</span> <span><i class=\"y\"></i>أصفر: محجوز مبدئيًا (<bdi>42</bdi> جهة)</span> <span><span class=\"star\">★</span> مشغّل محطات وقود</span>",
-   "<span><i class=\"g\"></i>Green: confirmed (<bdi>19</bdi> organisations)</span> <span><i class=\"y\"></i>Yellow: provisionally reserved (<bdi>42</bdi> organisations)</span> <span><span class=\"star\">★</span> Fuel station operator</span>"
+   "<span><i class=\"g\"></i>أخضر: مؤكد (<bdi>47</bdi> جهة)</span> <span><i class=\"y\"></i>أصفر: محجوز مبدئيًا (<bdi>38</bdi> جهة)</span> <span><span class=\"star\">★</span> مشغّل محطات وقود</span>",
+   "<span><i class=\"g\"></i>Green: confirmed (<bdi>47</bdi> organisations)</span> <span><i class=\"y\"></i>Yellow: provisionally reserved (<bdi>38</bdi> organisations)</span> <span><span class=\"star\">★</span> Fuel station operator</span>"
   ],
   [
    "<span class=\"n\">5</span>العائد المالي (ROI)",
@@ -1535,8 +1623,8 @@
    "Sponsorship brochure: <bdi>WEC2027_General_Sponsorship_Brochure_6.11.26.pdf</bdi> (updated <bdi>6</bdi> November <bdi>2026</bdi>)"
   ],
   [
-   "مخطط المعرض: <bdi>WEC (11-11-2026)-V.40.pdf</bdi>",
-   "Floor plan: <bdi>WEC (11-11-2026)-V.40.pdf</bdi>"
+   "مخطط المعرض: <bdi>WEC_ Exhibition Floor Plan (Dec.24th).pdf</bdi> (نسخة <bdi>24</bdi> ديسمبر <bdi>2026</bdi>)",
+   "Floor plan: <bdi>WEC_ Exhibition Floor Plan (Dec.24th).pdf</bdi> (<bdi>24</bdi> December <bdi>2026</bdi> version)"
   ],
   [
    "<span>سري وخاص — للاستخدام الداخلي</span> <span>كاشن <bdi>2026</bdi></span>",
@@ -1647,8 +1735,8 @@
    "<b>Same venue, same audience</b>It was held at the same Riyadh Front venue as part of Riyadh Energy Week. Registrations passed <bdi>33,000</bdi> against <bdi>25,000</bdi> expected visitors. Its sponsors included SABIC, Saudi Energy, GASCO, Shell, Baker Hughes, Halliburton and TAQA."
   ],
   [
-   "<b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب تسجيلًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.",
-   "<b>What this means for CASHIN</b>Energy congresses in Riyadh draw more registrations than expected, and most WPC sponsors are also reserved on the WEC 2027 floor plan, so the same target audience will be there."
+   "<b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب تسجيلًا أعلى من المتوقع، وأغلب رعاة WPC موجودون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.",
+   "<b>What this means for CASHIN</b>Energy congresses in Riyadh draw more registrations than expected, and most WPC sponsors also appear on the WEC 2027 floor plan, so the same target audience will be there."
   ],
   [
    "أبوظبي <bdi>2019</bdi>",
@@ -1937,6 +2025,18 @@
   [
    "عرض المنظّم: <bdi>WEC2027_General Presentation_15.12.26_V2</bdi>، الشريحة <bdi>13</bdi> (الرعاة المعتمدون)",
    "Organiser’s presentation: <bdi>WEC2027_General Presentation_15.12.26_V2</bdi>, slide <bdi>13</bdi> (confirmed sponsors)"
+  ],
+  [
+   "إضافة جديدة في نسخة <bdi>24</bdi> ديسمبر",
+   "New in the <bdi>24</bdi> December version"
+  ],
+  [
+   "المخطط المعتمد هنا هو نسخة المنظّم بتاريخ <bdi>24</bdi> ديسمبر <bdi>2026</bdi>.",
+   "This is the organiser’s <bdi>24</bdi> December <bdi>2026</bdi> version of the floor plan."
+  ],
+  [
+   "PDF، <bdi>4</bdi> صفحات",
+   "PDF, <bdi>4</bdi> pages"
   ]
  ],
  "patterns": [

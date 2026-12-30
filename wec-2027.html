@@ -187,6 +187,20 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .g-bar.wec{background:#5B8DEF}}
 .g-bar.rec{background:transparent; border:2px dashed var(--teal)}
 .g-bar.stad{background:var(--teal); opacity:.55}
+.plan{margin:14px 0 20px}
+.plan-view{display:block; overflow-x:auto; background:#fff; border:1px solid var(--border); border-radius:10px; padding:10px; direction:ltr}
+.plan-view img{display:block; width:100%; min-width:900px; height:auto}
+.plan figcaption{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-top:12px; font-size:15px; color:var(--muted)}
+.dl{display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 22px; border-radius:999px; background:var(--navy); color:#fff; font-size:15px; font-weight:600; text-decoration:none; white-space:nowrap}
+.dl:hover{background:var(--navy2)}
+.dl:focus-visible{outline:2px solid var(--teal); outline-offset:2px}
+:root[data-theme="dark"] .dl{background:#5B8DEF; color:#001B4D}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .dl{background:#5B8DEF; color:#001B4D}}
+.docs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.doc{display:flex; align-items:center; justify-content:space-between; gap:14px; background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px 18px}
+.doc b{display:block; color:var(--text); font-size:17px}
+.doc span{color:var(--muted); font-size:14px}
+@media (max-width:760px){.docs{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -214,7 +228,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <div class="points">
       <div class="point"><b>الجهات التنظيمية في مكان واحد</b>وزارة الطاقة هي المستضيف المشارك للمؤتمر مع مجلس الطاقة العالمي، وجناحها مؤكد بمساحة <bdi>1,000</bdi> م²، ويحضر المؤتمر أكثر من <bdi>100</bdi> وزير. ومن الجهات الحكومية المحجوزة مبدئيًا: وزارة النقل، ووزارة الاقتصاد، ووزارة البيئة والمياه والزراعة، وصندوق الاستثمارات العامة، والهيئة الملكية لمدينة الرياض.</div>
       <div class="point"><b>منصة لإظهار شراكة قائمة</b>وزارة الطاقة من شركاء كاشن، والمؤتمر يتيح إبراز هذه الشراكة على منصة دولية أمام <bdi>18,000+</bdi> مشارك من <bdi>150</bdi> دولة.</div>
-      <div class="point"><b>قطاع المحطات شبه غائب</b>المشغّلان الوحيدان لمحطات الوقود في المخطط هما ساسكو وشل، وكلاهما محجوز مبدئيًا. حضور كاشن يجعلها من أبرز من يمثّل قطاع المحطات في المؤتمر.</div>
+      <div class="point"><b>قطاع المحطات شبه غائب</b>في المخطط ثلاثة مشغّلين فقط لمحطات الوقود: ساسكو وشل ومحطات درب، وجميعهم محجوزون مبدئيًا. حضور كاشن يجعلها من أبرز من يمثّل قطاع المحطات في المؤتمر.</div>
       <div class="point"><b>بجوار كبرى جهات الطاقة</b>ظهور علامة كاشن ضمن رعاة المؤتمر وعارضيه، إلى جانب أرامكو وسابك وأكوا ووزارة الطاقة، يعزّز صورتها جهةً موثوقة في القطاع.</div>
     </div>
     <h3 class="subh">ما يحققه كل خيار لهذا الهدف</h3>
@@ -286,7 +300,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     </div>
     <p class="note" style="margin-top:12px">الذهبي والفضي والبرونزي غير مذكورين بالاسم في المصادر النصية، والملخص الرسمي يعرضهم شعارات فقط.</p>
     <p class="confirm" style="margin-top:14px"><b>الدلالة لكاشن:</b> اعتمدت نسخة <bdi>2024</bdi> أربع فئات رعاية: البلاتينية والذهبية والفضية والبرونزية، وكانت PwC راعيًا بلاتينيًا. و«شريك المؤتمر» فئة جديدة في نسخة الرياض. ووصف المجلس أرامكو ووزارة الطاقة بأنهما راعيان بلاتينيان جديدان، أي أن كبرى الجهات السعودية تختار الرعاية البلاتينية مع المجلس. وللتأكد من سنة رعايتهما يُسأل المنظّم مباشرة.</p>
-    <h3 class="subh">مقارنة سعودية: مؤتمر WPC للطاقة، الرياض، <bdi>11</bdi>–<bdi>15</bdi> أكتوبر <bdi>2026</bdi></h3><div class="booth"><div class="cell"><small>المسجّلون</small><strong>أكثر من <bdi>33,000</bdi></strong><span>مقابل <bdi>25,000</bdi> زائر متوقع</span></div><div class="cell"><small>الدول</small><strong><bdi>135</bdi></strong><span>دولة مشاركة</span></div><div class="cell"><small>الإعلام</small><strong><bdi>489</bdi></strong><span>ممثلًا إعلاميًا</span></div></div><div class="points"><div class="point"><b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. وتجاوز عدد المسجلين <bdi>33,000</bdi> مقابل <bdi>25,000</bdi> زائر متوقع. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.</div><div class="point"><b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب تسجيلًا أعلى من المتوقع، وأغلب رعاة WPC محجوزون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.</div></div>
+    <h3 class="subh">مقارنة سعودية: مؤتمر WPC للطاقة، الرياض، <bdi>11</bdi>–<bdi>15</bdi> أكتوبر <bdi>2026</bdi></h3><div class="booth"><div class="cell"><small>المسجّلون</small><strong>أكثر من <bdi>33,000</bdi></strong><span>مقابل <bdi>25,000</bdi> زائر متوقع</span></div><div class="cell"><small>الدول</small><strong><bdi>135</bdi></strong><span>دولة مشاركة</span></div><div class="cell"><small>الإعلام</small><strong><bdi>489</bdi></strong><span>ممثلًا إعلاميًا</span></div></div><div class="points"><div class="point"><b>نفس المكان والجمهور</b>أقيم في مركز واجهة الرياض نفسه ضمن أسبوع الرياض للطاقة. وتجاوز عدد المسجلين <bdi>33,000</bdi> مقابل <bdi>25,000</bdi> زائر متوقع. ومن رعاته: سابك، وSaudi Energy، وغازكو، وشل، وبيكر هيوز، وهاليبرتون، وطاقة.</div><div class="point"><b>الدلالة لكاشن</b>مؤتمرات الطاقة في الرياض تجذب تسجيلًا أعلى من المتوقع، وأغلب رعاة WPC موجودون أيضًا في مخطط WEC 2027، أي أن الجمهور المستهدف نفسه سيكون حاضرًا.</div></div>
     <h3 class="subh">مقارنة النسخ</h3><div class="table-scroll"><table><thead><tr><th>النسخة</th><th>الحضور</th><th>الوزراء</th><th>العارضون</th><th>مساحة المعرض</th></tr></thead><tbody>
 <tr><td class="tier">أبوظبي <bdi>2019</bdi></td><td><bdi>15,000+</bdi> (معلن مسبقًا)</td><td class="num"><bdi>66</bdi></td><td class="num"><bdi>200+</bdi></td><td><bdi>35,000</bdi> م²</td></tr>
 <tr><td class="tier">روتردام <bdi>2024</bdi></td><td><bdi>8,500</bdi> (رسمي)</td><td><bdi>74</bdi> في الطاولة الوزارية</td><td>—</td><td>—</td></tr>
@@ -371,7 +385,7 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <h3 class="subh">مراجعة المساحة المقترحة</h3><p>يقارن الجدول المساحة المقترحة بمساحات بديلة مع الباقة البلاتينية، بالسعر العادي. خصم <bdi>15%</bdi> على المساحة خاص بباقة «شريك المؤتمر».</p><div class="table-scroll"><table><thead><tr><th>المساحة</th><th>للمقارنة</th><th>تكلفة المساحة (ريال)</th><th>الإجمالي مع الباقة البلاتينية (ريال)</th></tr></thead><tbody>
 <tr class="top"><td class="tier"><bdi>70</bdi> م²</td><td>المساحة المقترحة</td><td class="num"><bdi>241,500</bdi></td><td class="num"><bdi>2,397,750</bdi></td></tr>
 <tr><td class="tier"><bdi>100</bdi> م²</td><td>مثل جناح ساسكو</td><td class="num"><bdi>345,000</bdi></td><td class="num"><bdi>2,501,250</bdi></td></tr>
-<tr><td class="tier"><bdi>150</bdi> م²</td><td>—</td><td class="num"><bdi>517,500</bdi></td><td class="num"><bdi>2,673,750</bdi></td></tr>
+<tr><td class="tier"><bdi>150</bdi> م²</td><td>مثل جناح محطات درب</td><td class="num"><bdi>517,500</bdi></td><td class="num"><bdi>2,673,750</bdi></td></tr>
 <tr><td class="tier"><bdi>184</bdi> م²</td><td>المساحة المقترحة سابقًا</td><td class="num"><bdi>634,800</bdi></td><td class="num"><bdi>2,791,050</bdi></td></tr>
 <tr><td class="tier"><bdi>213.75</bdi> م²</td><td>مثل جناح شل</td><td class="num"><bdi>737,438</bdi></td><td class="num"><bdi>2,893,688</bdi></td></tr>
 </tbody></table></div><p class="note" style="margin-top:12px">إذا وافق المنظم على تمديد السعر المبكر، تنخفض تكلفة <bdi>70</bdi> م² إلى <bdi>211,313</bdi> ريال.</p>
@@ -389,88 +403,118 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
         <tbody>
           <tr><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> ساسكو (SASCO)</td><td><span class="chip held">محجوز مبدئيًا</span></td><td><bdi>H3-C40</bdi></td><td><bdi>100</bdi> م²</td><td class="dim">—</td></tr>
           <tr><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> شل (Shell)</td><td><span class="chip held">محجوز مبدئيًا</span></td><td><bdi>H1-G10</bdi></td><td><bdi>213.75</bdi> م²</td><td>الجهة المحلية الممثلة بحاجة إلى تأكيد</td></tr>
+          <tr><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> محطات درب (Darb Stations)</td><td><span class="chip held">محجوز مبدئيًا</span></td><td><bdi>H4-A30</bdi></td><td><bdi>150</bdi> م²</td><td>إضافة جديدة في نسخة <bdi>24</bdi> ديسمبر</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note" style="margin-top:12px">الحجز المبدئي لا يعني مشاركة مؤكدة لأي من الجهتين.</p>
+    <p class="note" style="margin-top:12px">الحجز المبدئي لا يعني مشاركة مؤكدة لأي من هذه الجهات.</p>
   </section>
 
   <section id="entities">
     <h2><span class="n">4</span>جميع الجهات الواردة في المخطط</h2>
+    <p>المخطط المعتمد هنا هو نسخة المنظّم بتاريخ <bdi>24</bdi> ديسمبر <bdi>2026</bdi>.</p>
+    <figure class="plan">
+      <a class="plan-view" href="img/wec-2027-floor-plan.webp" target="_blank" rel="noopener" aria-label="فتح المخطط بالحجم الكامل"><img src="img/wec-2027-floor-plan.webp" width="5200" height="1196" loading="lazy" alt="مخطط معرض WEC 2027 في واجهة الرياض، نسخة 24 ديسمبر 2026"></a>
+      <figcaption><span>اضغط على المخطط لفتحه بالحجم الكامل.</span> <a class="dl" href="files/wec-2027/WEC2027-Floor-Plan-24-Dec-2026.pdf" download>تحميل المخطط PDF</a></figcaption>
+    </figure>
     <div class="legend">
-      <span><i class="g"></i>أخضر: مؤكد (<bdi>19</bdi> جهة)</span>
-      <span><i class="y"></i>أصفر: محجوز مبدئيًا (<bdi>42</bdi> جهة)</span>
+      <span><i class="g"></i>أخضر: مؤكد (<bdi>47</bdi> جهة)</span>
+      <span><i class="y"></i>أصفر: محجوز مبدئيًا (<bdi>38</bdi> جهة)</span>
       <span><span class="star">★</span> مشغّل محطات وقود</span>
     </div>
     <div class="table-scroll">
       <table>
         <thead><tr><th>الجهة</th><th>الفئة</th><th>الجناح</th><th class="c">المساحة م²</th><th>الحالة</th></tr></thead>
         <tbody>
-          <tr><td class="tier">وزارة الطاقة</td><td class="dim">جهة حكومية</td><td><bdi>H2-D40</bdi></td><td class="c"><bdi>1000.5</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">وزارة الطاقة</td><td class="dim">جهة حكومية</td><td><bdi>H2-D40</bdi></td><td class="c"><bdi>1000.5</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">كابسارك</td><td class="dim">جهة حكومية</td><td><bdi>H2-C40</bdi></td><td class="c"><bdi>230</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">غازكو (GASCO)</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-D20</bdi></td><td class="c"><bdi>440</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">SSEM</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-H10</bdi></td><td class="c"><bdi>285</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">SLB</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-F40</bdi></td><td class="c"><bdi>216</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">بن عميرة (Bin Omairah)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-C10</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">البحري (Bahri)</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-A20</bdi></td><td class="c"><bdi>190</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">اليمامة (Yamamah)</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-B20</bdi></td><td class="c"><bdi>190</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">SSEM</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-H10</bdi></td><td class="c"><bdi>285</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">Transit</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-C20</bdi></td><td class="c"><bdi>190</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">Chint Electric</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D30</bdi></td><td class="c"><bdi>95</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">Fluor</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A25</bdi></td><td class="c"><bdi>42</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">كابلات الرياض</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-F30</bdi></td><td class="c"><bdi>160</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">MEMF</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-G30</bdi></td><td class="c"><bdi>150</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">الصناعات الكهربائية (EIC)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E20</bdi></td><td class="c"><bdi>84</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">إمكان القابضة (Emkan Holding)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-H40</bdi></td><td class="c"><bdi>130</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">TDP</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E40</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">دار مصادر (Dar Massader)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-A40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">مصنع تيناس (Tenas Factory)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A40</bdi></td><td class="c"><bdi>60</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">ليندي (Linde)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-D15</bdi></td><td class="c"><bdi>120.75</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">المزروعي (Mazrui)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-C40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
-<tr><td class="tier">البابطين (Babtain)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D50</bdi></td><td class="c"><bdi>35</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">دار مصادر (Dar Massader)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-A40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">نسما للبنية التحتية والتقنية (Nesma)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E30</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">البابطين للطاقة والاتصالات (Al-Babtain Power &amp; Telecom)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-F20</bdi></td><td class="c"><bdi>112</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Petrogen</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B35</bdi></td><td class="c"><bdi>110</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">TDP</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E40</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Chint Electric</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D30</bdi></td><td class="c"><bdi>95</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Energy Tech</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B10</bdi></td><td class="c"><bdi>90</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">الصناعات الكهربائية (EIC)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E20</bdi></td><td class="c"><bdi>84</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">ميتسوبيشي باور</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D40</bdi></td><td class="c"><bdi>80</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">GCIR – Gulf Chemical &amp; Oils</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B25</bdi></td><td class="c"><bdi>77</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">UTEC</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B15</bdi></td><td class="c"><bdi>66</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">الزامل أوفشور (Zamil Offshore)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B30</bdi></td><td class="c"><bdi>61.75</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">مصنع تيناس (Tenas Factory)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A40</bdi></td><td class="c"><bdi>60</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Saudi Diesel</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-A50</bdi></td><td class="c"><bdi>60</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">الشرهان للطاقة</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D10</bdi></td><td class="c"><bdi>57</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Sieyuan</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-C10</bdi></td><td class="c"><bdi>57</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">Solar Arabia</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B40</bdi></td><td class="c"><bdi>55</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">EDF</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-E50</bdi></td><td class="c"><bdi>50</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">CEPCO</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-C50</bdi></td><td class="c"><bdi>50</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">SIRC</td><td class="dim">طاقة وصناعة</td><td><bdi>H5-E40</bdi></td><td class="c"><bdi>48</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Fluor</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A25</bdi></td><td class="c"><bdi>42</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">البابطين (Babtain)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D50</bdi></td><td class="c"><bdi>35</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">MAPA Group</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-A20</bdi></td><td class="c"><bdi>35</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">هنكل (Henkel)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B50</bdi></td><td class="c"><bdi>27.5</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">ADS</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-EQ-12</bdi></td><td class="c"><bdi>27</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">EGI</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-EQ-9</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">Yellow Door Energy</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-EQ-10</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Alpha Sense</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-EQ-27</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Electric Power Engineers</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-EQ-6</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">Dar Engineering</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-EQ-29</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr><td class="tier">Euro Group E&amp;C</td><td class="dim">طاقة وصناعة</td><td><bdi>H5-EQ-19</bdi></td><td class="c"><bdi>9</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">TSL</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-EQ-58</bdi></td><td class="c"><bdi>9</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
+<tr><td class="tier">FAIST</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-EQ-52</bdi></td><td class="c"><bdi>9</bdi></td><td><span class="chip ok">مؤكد</span></td></tr>
 <tr class="station"><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> ساسكو (SASCO)</td><td class="dim">مشغّل محطات وقود</td><td><bdi>H3-C40</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr class="station"><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> شل (Shell)</td><td class="dim">مشغّل محطات وقود</td><td><bdi>H1-G10</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr class="station"><td class="tier"><span class="star" aria-label="مشغّل محطات وقود">★</span> محطات درب (Darb Stations)</td><td class="dim">مشغّل محطات وقود</td><td><bdi>H4-A30</bdi></td><td class="c"><bdi>150</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">Saudi Energy</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-G40</bdi></td><td class="c"><bdi>612</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">أرامكو السعودية</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-E40</bdi></td><td class="c"><bdi>552</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">مجموعة الشريف القابضة (جناحان)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-E40 / H3-A10</bdi></td><td class="c"><bdi>719</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">سير (CEER)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-G20</bdi></td><td class="c"><bdi>260</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">سابك</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-H10</bdi></td><td class="c"><bdi>258.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">أكوا</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-B40</bdi></td><td class="c"><bdi>252</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">الفنار</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-E15</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">غازكو (GASCO)</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-D20</bdi></td><td class="c"><bdi>440</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">طاقة (TAQA)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-D40</bdi></td><td class="c"><bdi>216</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">هيوماين (HUMAIN)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-E10</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">OSP</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-B40</bdi></td><td class="c"><bdi>241.5</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Saudi Energy</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-G40</bdi></td><td class="c"><bdi>612</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">Principal Buyer</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B45</bdi></td><td class="c"><bdi>252</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">ميتسوبيشي باور</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-D40</bdi></td><td class="c"><bdi>80</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">ترشيد (Tarshid)</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-B20</bdi></td><td class="c"><bdi>250</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">OSP</td><td class="dim">طاقة وصناعة</td><td><bdi>H2-B40</bdi></td><td class="c"><bdi>241.5</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">الفنار</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-E15</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">هيوماين (HUMAIN)</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-E10</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">KJO</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-C30</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">Tecnicas Reunidas</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B40</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">الشرهان للطاقة</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-G10</bdi></td><td class="c"><bdi>240</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">الجميح للطاقة والمياه</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-F20</bdi></td><td class="c"><bdi>112</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">بن عميرة (Bin Omairah)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-F30</bdi></td><td class="c"><bdi>160</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">كابلات الرياض</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A30</bdi></td><td class="c"><bdi>150</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Bright Wires</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-B50</bdi></td><td class="c"><bdi>60</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Saudi Diesel</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-A50</bdi></td><td class="c"><bdi>60</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Setra</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B10</bdi></td><td class="c"><bdi>90</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">SADA</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-B30</bdi></td><td class="c"><bdi>61.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">UTEC</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B15</bdi></td><td class="c"><bdi>66</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Lucy Electric</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B35</bdi></td><td class="c"><bdi>95</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">WEG</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B30</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">Alpha Sense</td><td class="dim">طاقة وصناعة</td><td><bdi>H1-EQ-27</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">بيكر هيوز</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-F10</bdi></td><td class="c"><bdi>213.75</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">هاليبرتون</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-G40</bdi></td><td class="c"><bdi>126</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">SLB</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-F40</bdi></td><td class="c"><bdi>216</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">مرافق (Marafiq)</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-G10</bdi></td><td class="c"><bdi>90</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">WEG</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-B30</bdi></td><td class="c"><bdi>90</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">Desert Energy</td><td class="dim">طاقة وصناعة</td><td><bdi>H5-E45</bdi></td><td class="c"><bdi>56</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">Energy Key</td><td class="dim">طاقة وصناعة</td><td><bdi>H4-A15</bdi></td><td class="c"><bdi>36</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">LAPP</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-EQ-8</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">Dar Engineering</td><td class="dim">طاقة وصناعة</td><td><bdi>H3-EQ-4</bdi></td><td class="c"><bdi>18</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">ABB</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-D40</bdi></td><td class="c"><bdi>216</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">بيكر هيوز</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-F10</bdi></td><td class="c"><bdi>180</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">هيتاشي</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-C40</bdi></td><td class="c"><bdi>180</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">هاليبرتون</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H1-G40</bdi></td><td class="c"><bdi>126</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">CEC (Huawei)</td><td class="dim">خدمات وتقنية عالمية</td><td><bdi>H3-H50</bdi></td><td class="c"><bdi>70</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">صندوق الاستثمارات العامة</td><td class="dim">جهة حكومية</td><td><bdi>H5-F40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">كابسارك</td><td class="dim">جهة حكومية</td><td><bdi>H4-G40</bdi></td><td class="c"><bdi>252</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">وزارة النقل</td><td class="dim">جهة حكومية</td><td><bdi>H4-H30</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">وزارة الاقتصاد</td><td class="dim">جهة حكومية</td><td><bdi>H5-H40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">وزارة البيئة والمياه والزراعة</td><td class="dim">جهة حكومية</td><td><bdi>H5-D30</bdi></td><td class="c"><bdi>95</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">الهيئة الملكية لمدينة الرياض</td><td class="dim">جهة حكومية</td><td><bdi>H5-D40</bdi></td><td class="c"><bdi>120</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">وزارة النقل</td><td class="dim">جهة حكومية</td><td><bdi>H4-H30</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">NRRC</td><td class="dim">جهة حكومية</td><td><bdi>H4-D30</bdi></td><td class="c"><bdi>100</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">وزارة البيئة والمياه والزراعة</td><td class="dim">جهة حكومية</td><td><bdi>H5-D30</bdi></td><td class="c"><bdi>95</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">مجلس الكهرباء الصيني (4 أجنحة)</td><td class="dim">جناح دولة</td><td><bdi>H2-G20 / F20 / G30 / F30</bdi></td><td class="c"><bdi>595</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">مصر</td><td class="dim">جناح دولة</td><td><bdi>H2-F40</bdi></td><td class="c"><bdi>345</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
+<tr><td class="tier">الهند</td><td class="dim">جناح دولة</td><td><bdi>H2-G40</bdi></td><td class="c"><bdi>299</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">روسيا (3 أجنحة)</td><td class="dim">جناح دولة</td><td><bdi>H3-H10 / H20 / H30</bdi></td><td class="c"><bdi>230</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
 <tr><td class="tier">تركيا (جناحان)</td><td class="dim">جناح دولة</td><td><bdi>H2-D10 / C10</bdi></td><td class="c"><bdi>180</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">الهند</td><td class="dim">جناح دولة</td><td><bdi>H2-G40</bdi></td><td class="c"><bdi>299</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">مصر</td><td class="dim">جناح دولة</td><td><bdi>H2-F40</bdi></td><td class="c"><bdi>345</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
-<tr><td class="tier">مجلس الكهرباء الصيني (4 أجنحة)</td><td class="dim">جناح دولة</td><td><bdi>H2-G20 / F20 / G30 / F30</bdi></td><td class="c"><bdi>595</bdi></td><td><span class="chip held">محجوز مبدئيًا</span></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note" style="margin-top:12px">الحالة مأخوذة من لون الجناح في المخطط: الأخضر مؤكد، والأصفر محجوز مبدئيًا ولا يعني مشاركة مؤكدة. الأسماء مكتوبة في المخطط بالإنجليزية، والأسماء العربية هنا ترجمة. لم تُدرج الأجنحة المكتوب عليها «RESERVED» دون اسم جهة، ولا مناطق الفعاليات.</p>
+    <p class="note" style="margin-top:12px">الحالة مأخوذة من لون الجناح في المخطط: الأخضر مؤكد، والأصفر محجوز مبدئيًا ولا يعني مشاركة مؤكدة. الأسماء مكتوبة في المخطط بالإنجليزية، والأسماء العربية هنا ترجمة. لم تُدرج الأجنحة المحجوزة دون اسم جهة، ولا مناطق الفعاليات.</p>
   </section>
 
   <section id="roi">
@@ -564,13 +608,22 @@ footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wr
     <div class="points"><div class="point"><b>تأكيد الجناح</b>توفر مساحة <bdi>70</bdi> م² ورقم الجناح وموقعه وسعره النهائي مع المنظم.</div><div class="point"><b>التفاوض</b>طلب تمديد السعر المبكر، والتفاوض على مزايا إضافية ضمن الباقة البلاتينية.</div><div class="point"><b>استكمال الدراسة</b>طلب تقرير ما بعد الحدث لنسخة <bdi>2024</bdi> وقوائم الرعاة السابقين من المنظم.</div><div class="point"><b>الربط بالتقويم</b>اعتماد المؤتمر ضمن تقويم <bdi>2027</bdi>–<bdi>2029</bdi>، وربطه بفعالية كاشن في يناير كحملة واحدة.</div><div class="point"><b>القياس</b>متابعة النتائج مقابل المستهدفات بعد <bdi>30</bdi> يومًا ثم بعد <bdi>6</bdi> و<bdi>12</bdi> شهرًا من المؤتمر.</div></div>
   </section>
 
+  <section id="documents">
+    <h2>الاتفاقيات للتحميل</h2>
+    <p>نماذج المنظّم كما وردت، غير معبّأة وغير موقّعة.</p>
+    <div class="docs">
+      <div class="doc"><div><b>عقد الرعاية</b><span>PDF، <bdi>4</bdi> صفحات</span></div><a class="dl" href="files/wec-2027/WEC2027-Sponsorship-Contract.pdf" download aria-label="تحميل عقد الرعاية">تحميل</a></div>
+      <div class="doc"><div><b>عقد المشاركة في المعرض</b><span>PDF، <bdi>4</bdi> صفحات</span></div><a class="dl" href="files/wec-2027/WEC2027-Exhibition-Contract.pdf" download aria-label="تحميل عقد المشاركة في المعرض">تحميل</a></div>
+    </div>
+  </section>
+
   <section class="sources" id="sources">
     <h2>المصادر</h2>
     <ul>
       <li>كتيّب المؤتمر: <bdi>WEC2027_Event_Brochure_6.11.26.pdf</bdi> (تحديث <bdi>6</bdi> نوفمبر <bdi>2026</bdi>)</li>
       <li>كتيّب الرعاية: <bdi>WEC2027_General_Sponsorship_Brochure_6.11.26.pdf</bdi> (تحديث <bdi>6</bdi> نوفمبر <bdi>2026</bdi>)</li>
       <li>عرض المنظّم: <bdi>WEC2027_General Presentation_15.12.26_V2</bdi>، الشريحة <bdi>13</bdi> (الرعاة المعتمدون)</li>
-      <li>مخطط المعرض: <bdi>WEC (11-11-2026)-V.40.pdf</bdi></li>
+      <li>مخطط المعرض: <bdi>WEC_ Exhibition Floor Plan (Dec.24th).pdf</bdi> (نسخة <bdi>24</bdi> ديسمبر <bdi>2026</bdi>)</li>
       <li><a href="https://worldenergycongress.org/welcome/world-energy-congress" target="_blank" rel="noopener">الموقع الرسمي للمؤتمر: صفحة «About us»</a></li>
       <li><a href="https://www.worldenergy.org/assets/downloads/World_Energy_Congress_2024_Event_at_a_glance.pdf" target="_blank" rel="noopener">مجلس الطاقة العالمي: ملخص مؤتمر <bdi>2024</bdi> (الأرقام الرسمية)</a></li>
       <li><a href="https://blogs.pwc.de/en/sustainability/article/242701/pwc-auf-dem-world-energy-congress-2024/?func=pdf" target="_blank" rel="noopener">PwC ألمانيا: مشاركة PwC في مؤتمر 2024</a></li>
